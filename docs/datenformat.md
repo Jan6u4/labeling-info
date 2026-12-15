@@ -42,3 +42,8 @@ und markiert abgehakte Angaben, die sich seitdem geändert haben.
 
 Die enthaltenen Angaben (AT, NO, CH, UK) stammen aus dem Konzept. Einträge mit `zu_pruefen`
 sind noch gegen die aktuelle Quelle zu prüfen. Links sind noch nicht eingetragen.
+
+## Allgemeine Informationen
+
+`daten/allgemein.json`: Abschnitte für die Ansicht „Allgemeines“ (Rechtsgrundlagen, Leitlinien) mit
+Titel, Kurzfassung, Stichpunkten, Herkunft, Quelle (mit Link), Stand und Prüfstatus.
