@@ -1,0 +1,50 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "NO",
+    "name": "Norwegen",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Nordics"
+    ],
+    "behoerde": "DMP"
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Fassung gültig ab Oktober 2026 – Abgleich noch offen"
+  },
+  "angaben": [
+    {
+      "id": "NO-vnr",
+      "thema": "Blue Box",
+      "packmittel": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordische Artikelnummer (Vnr)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
+      "details": "Vergabe über das Nordic Number Center (FI). EAN erlaubt, aber nicht gefordert.",
+      "textvorgabe": "Vnr XX XX XX",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements",
+        "abschnitt": "Norway",
+        "link": null
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "zu_pruefen"
+    }
+  ]
+}

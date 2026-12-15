@@ -1,0 +1,40 @@
+{
+  "format": "labeling-info-laenderliste",
+  "format_version": 1,
+  "laender": [
+    {
+      "code": "AT",
+      "name": "Österreich",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/AT.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "NO",
+      "name": "Norwegen",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/NO.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "CH",
+      "name": "Schweiz",
+      "region": "Nicht EU/EWR",
+      "gruppen": [],
+      "datei": "laender/CH.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "UK",
+      "name": "Vereinigtes Königreich",
+      "region": "Nicht EU/EWR",
+      "gruppen": [],
+      "datei": "laender/UK.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    }
+  ]
+}

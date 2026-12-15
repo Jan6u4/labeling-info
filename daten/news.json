@@ -1,0 +1,20 @@
+{
+  "format": "labeling-info-news",
+  "format_version": 1,
+  "eintraege": [
+    {
+      "id": "2026-12-02-CH-amzv",
+      "datum": "2026-12-02",
+      "land": "CH",
+      "behoerde": "Swissmedic",
+      "thema": "Kennzeichnung",
+      "titel": "AMZV-Revision: 2D-Code, Braille, Hinweis Kategorie B",
+      "kurz": "In Kraft ab 21.12.2026: 2D-Code zur elektronischen Patienteninformation, Name in Braille auf der äußeren Packung, Hinweis für Kategorie B ohne Rezept.",
+      "herkunft": "authority_notice",
+      "inkrafttreten": "2026-12-21",
+      "uebergangsfrist": "1 bis 7 Jahre",
+      "quelle": { "dokument": "Swissmedic Journal 11/2026", "abschnitt": null, "link": null },
+      "lexikon_ids": ["CH-braille-name"]
+    }
+  ]
+}

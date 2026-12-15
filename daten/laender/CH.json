@@ -1,0 +1,44 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "CH",
+    "name": "Schweiz",
+    "region": "Nicht EU/EWR",
+    "gruppen": [],
+    "behoerde": "Swissmedic"
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "Swissmedic Journal 11/2026"
+  },
+  "angaben": [
+    {
+      "id": "CH-braille-name",
+      "thema": "Braille",
+      "packmittel": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Name in Braille",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name in Braille auf der äußeren Packung (AMZV-Revision, in Kraft ab 21.12.2026).",
+      "details": "Übergangsfristen 1 bis 7 Jahre.",
+      "textvorgabe": null,
+      "herkunft": "authority_notice",
+      "quelle": {
+        "dokument": "Swissmedic Journal 11/2026",
+        "abschnitt": "AMZV-Revision",
+        "link": null
+      },
+      "stand": "2026-12-02",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    }
+  ]
+}
