@@ -1,0 +1,292 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "IS",
+    "name": "Island",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Nordics"
+    ],
+    "behoerde": "Lyfjastofnun (IMA)",
+    "sprachen": [
+      "is"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+  },
+  "angaben": [
+    {
+      "id": "IS-preis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Price, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-erstattung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Erstattungsbedingungen",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Erstattungsbedingungen auf der Packung zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Reimbursement, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-dosisdispensierung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hinweis für Packungen zur Dosisdispensierung",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Packungen, die für die Dosisdispensierung bestimmt sind, müssen diesen Hinweis tragen.",
+      "details": "",
+      "textvorgabe": "Þessi pakkning er eingöngu ætluð til skömmtunar",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Legal Status, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-vnr",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordische Artikelnummer (Vnr)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
+      "details": "Ausnahmen: Radiopharmaka, homöopathische und traditionelle pflanzliche Arzneimittel.",
+      "textvorgabe": "Vnr xx xx xx",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Identification and Authenticity, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-ean",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EAN-Code (Barcode)",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "EAN-Code (Barcode) zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Identification and Authenticity, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-warndreieck",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
+      "details": "Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge in der Regel 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Symbols and Pictograms, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-pl-abschnitt2-verordnung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Hinweis auf abweichende ärztliche Verordnung (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext in Abschnitt 2 „Was Sie vor der <Einnahme> <Anwendung> beachten müssen“.",
+      "details": "",
+      "textvorgabe": "Verið getur að læknirinn hafi ávísað lyfinu við öðrum sjúkdómi eða í öðrum skömmtum en tiltekið er í þessum fylgiseðli. Ávallt skal fylgja fyrirmælum læknis og leiðbeiningum á merkimiða frá lyfjabúð.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 32",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-pl-fahrtuechtigkeit",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text zur Verkehrstüchtigkeit (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext unter „Verkehrstüchtigkeit und Fähigkeit zum Bedienen von Maschinen“.",
+      "details": "",
+      "textvorgabe": "Hver og einn verður að leggja mat á getu sína til aksturs og starfa sem krefjast óskertrar árvekni. Eitt af því sem getur haft áhrif á slíkt er lyf, vegna verkunar sinnar eða aukaverkana. Lýsing á verkun og aukaverkunum er í öðrum köflum fylgiseðilsins. Lesið því allan fylgiseðilinn. Ef þörf er á skal ræða þetta við lækni eða lyfjafræðing.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 33",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=33"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-pl-ueberdosierung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text bei Überdosierung mit Giftnotruf (Abschnitt 3)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“ (Giftinformationszentrum, Tel. 543 2222).",
+      "details": "",
+      "textvorgabe": "Ef of stór skammtur af lyfinu hefur verið notaður, eða ef barn hefur í ógáti tekið inn lyfið skal hafa samband við lækni, sjúkrahús eða eitrunarmiðstöð (sími 543 2222).",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 33",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=33"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    }
+  ]
+}

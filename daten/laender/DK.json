@@ -1,0 +1,351 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "DK",
+    "name": "Dänemark",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Nordics"
+    ],
+    "behoerde": "Lægemiddelstyrelsen (DKMA)",
+    "sprachen": [
+      "da"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+  },
+  "angaben": [
+    {
+      "id": "DK-preis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Price, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-erstattung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Erstattungsbedingungen",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Erstattungsbedingungen auf der Packung nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Reimbursement, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-abgabestatus",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Abgabestatus",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Keine besondere Vorgabe zum Abgabestatus.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Legal Status, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-vnr",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordische Artikelnummer (Vnr)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
+      "details": "Ausnahmen: Radiopharmaka, bestimmte Vitamin- und Mineralstoffprodukte, homöopathische, pflanzliche und traditionelle pflanzliche Arzneimittel.",
+      "textvorgabe": "Vnr XX XX XX",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Identification and Authenticity, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-ean",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Barcode",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "Barcode zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Identification and Authenticity, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-warndreieck",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
+      "details": "Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge mindestens 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Symbols and Pictograms, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-weitere-warnhinweise",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Weitere Warnhinweise nach dänischer Kennzeichnungsverordnung",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "Weitere Warnhinweise gemäß § 29 Abs. 3–5 und § 31 Abs. 2–6 der Bekendtgørelse nr. 869 af 21. juli 2011 (mit Änderungen).",
+      "details": "Die einzelnen Warnhinweise stehen in der dänischen Verordnung selbst, nicht im CMDh-Dokument.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Other requirements, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-pl-abschnitt2-verordnung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Hinweis auf abweichende ärztliche Verordnung (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext in Abschnitt 2 „Was Sie vor der <Einnahme> <Anwendung> beachten müssen“.",
+      "details": "",
+      "textvorgabe": "Lægen kan have foreskrevet anden anvendelse eller dosering end angivet i denne information. Følg altid lægens anvisning og oplysningerne på doseringsetiketten.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 14",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-pl-warndreieck",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text zum Warndreieck (Abschnitt 2, Verkehrstüchtigkeit)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Nur für Arzneimittel mit rotem Warndreieck: einer von drei vorgegebenen Texten.",
+      "details": "Variante 1: wirkt sedierend. Variante 2: Nebenwirkungen können beeinträchtigen. Variante 3: besonders zu Behandlungsbeginn und bei Dosiserhöhung sedierend.",
+      "textvorgabe": "Pakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\neller\nPakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” kan give bivirkninger, som kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\neller\nPakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” især i begyndelsen af behandlingen og ved stigning i dosis virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 15",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-pl-ueberdosierung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text bei Überdosierung (Abschnitt 3)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“.",
+      "details": "",
+      "textvorgabe": "Kontakt lægen, skadestuen eller apoteket, hvis De/du har taget mere af ”X”, end der står i denne information, eller mere end lægen har foreskrevet (og De/du føler Dem/dig utilpas).",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 15",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-pl-warnhinweise-anlage2",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Warnhinweise nach Anlage 2 der dänischen Kennzeichnungsverordnung (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Abschnitt 2 „Warnhinweise und Vorsichtsmaßnahmen“ muss die Warnhinweise aus Anlage 2 (Schedule 2) der Bekendtgørelse nr. 869/2011 enthalten (gemäß § 35 Abs. 1 Nr. 4d).",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet – Other requirements, S. 15",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    }
+  ]
+}

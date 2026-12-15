@@ -8,17 +8,80 @@
     "gruppen": [
       "Nordics"
     ],
-    "behoerde": "DMP"
+    "behoerde": "Direktoratet for medisinske produkter (DMP)",
+    "sprachen": [
+      "no"
+    ]
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
+    "kennung": "2026-12-15b",
     "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Fassung gültig ab Oktober 2026 – Abgleich noch offen"
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026 – ergänzt um DMP-Seite „Packaging“ (zu prüfen)"
   },
   "angaben": [
     {
+      "id": "NO-preis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Price, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-erstattung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Erstattungsbedingungen",
+      "anforderung": "nicht_erwuenscht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Erstattungsbedingungen auf der Packung soll nicht angegeben werden.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Reimbursement, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
       "id": "NO-vnr",
-      "thema": "Blue Box",
+      "thema": "Blue Box – Identifikation",
       "bereich": [
         "aeussere_umhuellung"
       ],
@@ -33,15 +96,215 @@
       "abgabestatus": null,
       "multipack": "einmal_fuer_alle",
       "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
-      "details": "Vergabe über das Nordic Number Center (FI). EAN erlaubt, aber nicht gefordert.",
+      "details": "Laut CMDh keine Ausnahmen genannt.",
       "textvorgabe": "Vnr XX XX XX",
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements",
-        "abschnitt": "Norway",
-        "link": null
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Identification and Authenticity, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
       },
       "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-2d-code",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "2D-Matrixcode ohne Sicherheitsmerkmale-Pflicht",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "2D-Matrixcode zulässig, aber nicht gefordert für Arzneimittel, die keine Sicherheitsmerkmale nach Verordnung (EU) 2016/161 tragen müssen.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Identification and Authenticity, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-brennbar",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warnsymbol „entzündlich“",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Arzneimittel mit entzündlichen Bestandteilen müssen das internationale Warnsymbol mit dem Text „Brannfarlig“ tragen.",
+      "details": "",
+      "textvorgabe": "Brannfarlig + Symbol",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Symbols and Pictograms, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-warndreieck",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Rotes Warndreieck auf äußerer Umhüllung und Primärpackmittel bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen.",
+      "details": "Welche Arzneimittel betroffen sind, legt die norwegische Behörde fest. Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge in der Regel 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Symbols and Pictograms, S. 47",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-otc-anpassung",
+      "thema": "Blue Box – OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nationale Anpassung bei OTC-Status",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "besonderheit",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "kurz": "Bei abweichendem Abgabestatus (OTC) dürfen national Angaben zu Indikationen, Dosierung und wichtigen Warnhinweisen ergänzt oder gestrichen werden.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Norway (NO) – Additional Requirements regarding OTC for the Package Leaflet and Labelling, S. 48",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=48"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-vnr-vergabe",
+      "thema": "Nationale Leitlinie – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Vnr: Vergabe und Neuvergabe",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr wird vom Nordic Number Centre (Finnland) vergeben; neue Vnr u. a. bei Namensänderung und Änderung der Packung.",
+      "details": "Laut DMP ausgenommen: Radiopharmaka und pflanzliche Arzneimittel. Neue Vnr ist in Farmalogg zu registrieren; höchstens zwei Artikelnummern gleichzeitig im Verkehr.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+      },
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "NO-dosedispensering",
+      "thema": "Nationale Leitlinie – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hinweis für Packungen zur Dosisdispensierung",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Packungen zur Dosisdispensierung tragen den norwegischen Hinweis.",
+      "details": "",
+      "textvorgabe": "Kun til dosedispensering",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+      },
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "NO-nordische-packung",
+      "thema": "Nationale Leitlinie – Mehrländerpackung",
+      "bereich": [
+        "aeussere_umhuellung",
+        "packungsbeilage"
+      ],
+      "angabe": "Gemeinsame nordische Packung",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "besonderheit",
+      "verfahren": null,
+      "abgabestatus": null,
+      "kurz": "Zulassungsinhaber können gemeinsame nordische Packungen beantragen (nach der Guideline on Nordic Packages).",
+      "details": "Zusätzlich laut DMP: Pilotprojekt Englisch für bestimmte Arzneimittel (DK, FI, IS, NO, SE) seit 01.01.2025 für fünf Jahre.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+      },
+      "stand": "2026-12",
       "zuletzt_geprueft": "2026-12-15",
       "geaendert_am": "2026-12-15",
       "status": "zu_pruefen"
