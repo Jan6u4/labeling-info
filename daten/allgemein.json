@@ -4,26 +4,26 @@
   "datenstand": {
     "kennung": "2026-12-15a",
     "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "Erster Entwurf aus dem Konzept; Links und Inhalte noch gemeinsam zu prüfen"
+    "basis": "First draft from the concept; links and content still to be reviewed"
   },
   "abschnitte": [
     {
       "id": "allg-rl-2001-83",
-      "titel": "Richtlinie 2001/83/EG – Titel V (Etikettierung und Packungsbeilage)",
-      "kurz": "Rechtsgrundlage für die Angaben auf äußerer Umhüllung, Primärpackmittel und in der Packungsbeilage.",
+      "titel": "Directive 2001/83/EC – Title V (labelling and package leaflet)",
+      "kurz": "Legal basis for the particulars on outer packaging, inner packaging and in the package leaflet.",
       "punkte": [
-        "Art. 54: Angaben auf der äußeren Umhüllung (bzw. dem Primärpackmittel, wenn es keine äußere Umhüllung gibt)",
-        "Art. 55: Mindestangaben auf Blisterpackungen und kleinen Primärpackmitteln",
-        "Art. 56a: Name des Arzneimittels in Braille auf der äußeren Umhüllung",
-        "Art. 57: Nationale Zusatzangaben (Preis, Erstattung, Abgabestatus, Identifikation/Echtheit) – Grundlage der Blue Box",
-        "Art. 59: Inhalt und Reihenfolge der Packungsbeilage",
-        "Art. 62: Symbole und Piktogramme",
-        "Art. 63: Sprache(n) der Angaben"
+        "Art. 54: particulars on the outer packaging (or on the immediate packaging where there is no outer packaging)",
+        "Art. 55: minimum particulars on blisters and small immediate packaging units",
+        "Art. 56a: name of the medicinal product in Braille on the outer packaging",
+        "Art. 57: additional national particulars (price, reimbursement, legal status, identification/authenticity) – basis of the blue box",
+        "Art. 59: content and order of the package leaflet",
+        "Art. 62: symbols and pictograms",
+        "Art. 63: language(s) of the particulars"
       ],
       "herkunft": "legislation",
       "quelle": {
-        "dokument": "Richtlinie 2001/83/EG (konsolidierte Fassung)",
-        "abschnitt": "Titel V, Art. 54–69",
+        "dokument": "Directive 2001/83/EC (consolidated version)",
+        "abschnitt": "Title V, Art. 54–69",
         "link": "https://eur-lex.europa.eu/eli/dir/2001/83/oj"
       },
       "stand": "2026-12",
@@ -31,11 +31,11 @@
     },
     {
       "id": "allg-blue-box",
-      "titel": "CMDh Blue-box requirements",
-      "kurz": "Übersicht der nationalen Zusatzangaben je Land (Art. 57) für NP, MRP und DCP. Für zentral zugelassene Arzneimittel (CP) gilt stattdessen die Packaging-Guideline der EU-Kommission.",
+      "titel": "CMDh blue-box requirements",
+      "kurz": "Overview of the additional national particulars per country (Art. 57) for NP, MRP and DCP. For centrally authorised products (CP), the European Commission packaging guideline applies instead.",
       "punkte": [
-        "Aktuelle Fassung: Rev. 28, gültig ab Oktober 2026",
-        "Grundlage der Länderangaben in diesem Tool"
+        "Current version: Rev. 28, valid from October 2026",
+        "Basis of the country items in this tool"
       ],
       "herkunft": "authority_guidance",
       "quelle": {
@@ -48,8 +48,8 @@
     },
     {
       "id": "allg-qrd",
-      "titel": "QRD-Templates inkl. Appendix V",
-      "kurz": "Vorlagen für SmPC, Etikettierung und Packungsbeilage in allen Amtssprachen. Appendix V listet die nationalen Meldesysteme für Nebenwirkungen.",
+      "titel": "QRD templates incl. Appendix V",
+      "kurz": "Templates for SmPC, labelling and package leaflet in all official languages. Appendix V lists the national adverse reaction reporting systems.",
       "punkte": [],
       "herkunft": "authority_guidance",
       "quelle": {
@@ -62,8 +62,8 @@
     },
     {
       "id": "allg-readability",
-      "titel": "Readability Guideline",
-      "kurz": "Leitlinie der EU-Kommission zur Lesbarkeit von Etikettierung und Packungsbeilage (Schriftgröße, Gestaltung, Lesbarkeitstest).",
+      "titel": "Readability guideline",
+      "kurz": "European Commission guideline on the readability of the labelling and package leaflet (font size, layout, user testing).",
       "punkte": [],
       "herkunft": "authority_guidance",
       "quelle": {
@@ -76,15 +76,15 @@
     },
     {
       "id": "allg-safety-features",
-      "titel": "Sicherheitsmerkmale (Fälschungsschutz)",
-      "kurz": "Individuelles Erkennungsmerkmal (Unique Identifier, 2D-Data-Matrix-Code) und Vorrichtung gegen Manipulation (ATD) auf der äußeren Umhüllung.",
+      "titel": "Safety features (falsified medicines)",
+      "kurz": "Unique identifier (2D Data Matrix code) and anti-tampering device (ATD) on the outer packaging.",
       "punkte": [
-        "Gilt grundsätzlich für verschreibungspflichtige Arzneimittel; Ausnahmen in Anhang I und II der Verordnung",
-        "Nationale Besonderheiten siehe Länderlexikon"
+        "Applies in principle to prescription-only medicines; exceptions in Annexes I and II of the regulation",
+        "National specifics: see country reference"
       ],
       "herkunft": "legislation",
       "quelle": {
-        "dokument": "Delegierte Verordnung (EU) 2016/161",
+        "dokument": "Commission Delegated Regulation (EU) 2016/161",
         "abschnitt": null,
         "link": "https://eur-lex.europa.eu/eli/reg_del/2016/161/oj"
       },
@@ -93,14 +93,14 @@
     },
     {
       "id": "allg-multilingual",
-      "titel": "Mehrländerpackungen (Multilingual Packs)",
-      "kurz": "Eine Packung für mehrere Länder. Gemeinsame Angaben stehen einmal, länderspezifische Angaben (z. B. Zulassungsnummer, Abgabestatus) je Land in einem eigenen Feld.",
+      "titel": "Multi-country packs (multilingual packs)",
+      "kurz": "One pack for several countries. Shared particulars appear once; country-specific particulars (e.g. marketing authorisation number, legal status) go in a separate field per country.",
       "punkte": [
-        "Siehe Ansicht „Multipack“ für die Prüfung einer Ländergruppe"
+        "See the Multipack view to check a group of countries"
       ],
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh – Leitlinie zu Mehrländerpackungen (Fundstelle noch zu ergänzen)",
+        "dokument": "CMDh – guidance on multilingual packaging (reference still to be added)",
         "abschnitt": null,
         "link": null
       },
@@ -109,8 +109,8 @@
     },
     {
       "id": "allg-excipients",
-      "titel": "Hilfsstoffe in Etikettierung und Packungsbeilage (Excipients-Annex)",
-      "kurz": "Anhang zur Leitlinie der EU-Kommission: welche Hilfsstoffe mit welchem Warnhinweis anzugeben sind.",
+      "titel": "Excipients in the labelling and package leaflet (excipients annex)",
+      "kurz": "Annex to the European Commission guideline: which excipients must be declared and with which warning.",
       "punkte": [],
       "herkunft": "authority_guidance",
       "quelle": {
@@ -123,12 +123,12 @@
     },
     {
       "id": "allg-ausblick-pharmapaket",
-      "titel": "Ausblick: EU-Pharmapaket und elektronische Produktinformation (ePI)",
-      "kurz": "Die Reform des EU-Arzneimittelrechts sieht u. a. die elektronische Packungsbeilage vor. Stand des Gesetzgebungsverfahrens und Übergangsfristen noch zu prüfen.",
+      "titel": "Outlook: EU pharma package and electronic product information (ePI)",
+      "kurz": "The reform of the EU pharmaceutical legislation includes, among other things, the electronic package leaflet. Status of the legislative procedure and transition periods still to be checked.",
       "punkte": [],
       "herkunft": "authority_notice",
       "quelle": {
-        "dokument": "EU-Kommission – Reform der EU-Arzneimittelgesetzgebung",
+        "dokument": "European Commission – reform of the EU pharmaceutical legislation",
         "abschnitt": null,
         "link": "https://health.ec.europa.eu/medicinal-products/pharmaceutical-strategy-europe/reform-eu-pharmaceutical-legislation_en"
       },

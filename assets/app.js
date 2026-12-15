@@ -1,23 +1,21 @@
-/* Labeling-Info (EU) – statische Seite, kein Server, keine Build-Tools.
-   Datenformat: siehe docs/datenformat.md.
-   Arbeitsstand wird NICHT im Browser gespeichert, nur als Datei (Speichern/Öffnen). */
+/* Labeling-Info (EU) – static page, no server, no build tools.
+   Data format: see docs/datenformat.md (field names are German, the user interface is English).
+   The working state is NOT stored in the browser, only as a file (Open/Save). */
 'use strict';
 
-/* ---------- Feste Listen ---------- */
+/* ---------- Fixed lists ---------- */
 
 const LAENDER_ALLE = [
-  ['BE', 'Belgien'], ['BG', 'Bulgarien'], ['DK', 'Dänemark'], ['DE', 'Deutschland'], ['EE', 'Estland'],
-  ['FI', 'Finnland'], ['FR', 'Frankreich'], ['GR', 'Griechenland'], ['IE', 'Irland'], ['IS', 'Island'],
-  ['IT', 'Italien'], ['HR', 'Kroatien'], ['LV', 'Lettland'], ['LI', 'Liechtenstein'], ['LT', 'Litauen'],
-  ['LU', 'Luxemburg'], ['MT', 'Malta'], ['NL', 'Niederlande'], ['NO', 'Norwegen'], ['AT', 'Österreich'],
-  ['PL', 'Polen'], ['PT', 'Portugal'], ['RO', 'Rumänien'], ['SE', 'Schweden'], ['SK', 'Slowakei'],
-  ['SI', 'Slowenien'], ['ES', 'Spanien'], ['CZ', 'Tschechien'], ['HU', 'Ungarn'], ['CY', 'Zypern'],
-  ['CH', 'Schweiz'], ['UK', 'Vereinigtes Königreich']
-].map(([code, name]) => ({
-  code, name,
+  'AT', 'BE', 'BG', 'CY', 'CZ', 'DE', 'DK', 'EE', 'ES', 'FI', 'FR', 'GR', 'HR', 'HU', 'IE',
+  'IS', 'IT', 'LI', 'LT', 'LU', 'LV', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SE', 'SI', 'SK',
+  'CH', 'UK'
+].map(code => ({
+  code,
   region: (code === 'CH' || code === 'UK') ? 'Nicht EU/EWR' : 'EU/EWR',
   gruppen: ['SE', 'DK', 'NO', 'FI', 'IS'].includes(code) ? ['Nordics'] : ['BE', 'NL', 'LU'].includes(code) ? ['Benelux'] : []
 }));
+
+const REGION_TXT = { 'EU/EWR': 'EU/EEA', 'Nicht EU/EWR': 'Non-EU/EEA' };
 
 const GRUPPEN_VORLAGEN = {
   Nordics: ['SE', 'DK', 'NO', 'FI', 'IS'],
@@ -25,34 +23,34 @@ const GRUPPEN_VORLAGEN = {
 };
 
 const VERFAHREN = [
-  { id: 'NP', name: 'NP', titel: 'Nationales Verfahren' },
-  { id: 'MRP', name: 'MRP', titel: 'Verfahren der gegenseitigen Anerkennung' },
-  { id: 'DCP', name: 'DCP', titel: 'Dezentrales Verfahren' },
-  { id: 'CP', name: 'CP', titel: 'Zentrales Verfahren – Inhalte folgen' }
+  { id: 'NP', titel: 'National procedure' },
+  { id: 'MRP', titel: 'Mutual recognition procedure' },
+  { id: 'DCP', titel: 'Decentralised procedure' },
+  { id: 'CP', titel: 'Centralised procedure – content to follow' }
 ];
 
 const BEREICHE = [
-  { id: 'aeussere_umhuellung', name: 'Äußere Umhüllung', en: 'outer packaging' },
-  { id: 'primaerpackmittel', name: 'Primärpackmittel', en: 'inner packaging' },
-  { id: 'packungsbeilage', name: 'Packungsbeilage', en: 'PL' },
-  { id: 'smpc', name: 'Fachinformation', en: 'SmPC' }
+  { id: 'aeussere_umhuellung', name: 'Outer packaging' },
+  { id: 'primaerpackmittel', name: 'Inner packaging' },
+  { id: 'packungsbeilage', name: 'Package leaflet (PL)' },
+  { id: 'smpc', name: 'SmPC' }
 ];
 
 const TXT = {
-  anforderung: { pflicht: 'Pflicht', nicht_gefordert: 'Nicht gefordert', nicht_erwuenscht: 'Nicht erwünscht' },
-  kategorie: { eu_standard: 'EU-Standard', nationale_vorgabe: 'Nationale Vorgabe', besonderheit: 'Besonderheit', offen: 'Offen' },
+  anforderung: { pflicht: 'Mandatory', nicht_gefordert: 'Not required', nicht_erwuenscht: 'Not wanted' },
+  kategorie: { eu_standard: 'EU standard', nationale_vorgabe: 'National requirement', besonderheit: 'Special case', offen: 'Open' },
   herkunft: { legislation: 'Legislation', authority_guidance: 'Authority Guidance', authority_notice: 'Authority Notice', experience: 'Experience' },
-  status: { belegt: 'Belegt', zu_pruefen: 'Zu prüfen', platzhalter: 'Platzhalter' },
-  abgabe: { rx: 'Verschreibungspflichtig (Rx)', otc: 'Nicht verschreibungspflichtig (OTC)', '': 'Noch offen' },
-  abgabeKurz: { rx: 'Rx', otc: 'OTC', '': 'offen' },
-  multipack: { einmal_fuer_alle: 'Einmal für alle', je_land: 'Je Land eigenes Feld' }
+  status: { belegt: 'Verified', zu_pruefen: 'To be checked', platzhalter: 'Placeholder' },
+  abgabe: { rx: 'Prescription only (Rx)', otc: 'Non-prescription (OTC)', '': 'Not yet set' },
+  abgabeKurz: { rx: 'Rx', otc: 'OTC', '': 'not set' },
+  multipack: { einmal_fuer_alle: 'Once for all', je_land: 'Separate field per country' }
 };
 
-/* ---------- Zustand ---------- */
+/* ---------- State ---------- */
 
 const daten = {
-  laender: new Map(),      // code -> Länderdatei (geladen)
-  uebersicht: [],          // aus laender.json
+  laender: new Map(),      // code -> country file (loaded)
+  uebersicht: [],          // from laender.json
   news: [],
   allgemein: null,
   fehler: []
@@ -72,7 +70,7 @@ let stand = leererArbeitsstand();
 let ungespeichert = false;
 const ui = {
   aktivLand: null,
-  markiert: new Set(),       // Angaben, die sich seit dem Speichern geändert haben
+  markiert: new Set(),       // items changed since the working state was saved
   markiertLaender: new Set(),
   dateiName: null,
   vergleichNurUnterschiede: false,
@@ -87,7 +85,7 @@ const ui = {
   newsNurNeu: false
 };
 
-/* ---------- Hilfen ---------- */
+/* ---------- Helpers ---------- */
 
 const $ = sel => document.querySelector(sel);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -96,8 +94,8 @@ function datum(s) {
   if (!s) return '–';
   const m = String(s).match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
   if (!m) return esc(s);
-  if (m[3]) return `${m[3]}.${m[2]}.${m[1]}`;
-  if (m[2]) return `${m[2]}/${m[1]}`;
+  if (m[3]) return `${m[1]}-${m[2]}-${m[3]}`;
+  if (m[2]) return `${m[1]}-${m[2]}`;
   return m[1];
 }
 
@@ -113,7 +111,7 @@ function isoMitZone(d = new Date()) {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}${sign}${p(Math.floor(Math.abs(off) / 60))}:${p(Math.abs(off) % 60)}`;
 }
 
-/* Datum JJJJ, JJJJ-MM oder JJJJ-MM-TT auf vergleichbare Form bringen */
+/* YYYY, YYYY-MM or YYYY-MM-DD to a comparable form */
 function datumsSchluessel(s, ende) {
   if (!s) return '';
   const t = String(s).slice(0, 10);
@@ -131,22 +129,22 @@ function monateSeit(s) {
 
 const landInfo = code => {
   const d = daten.laender.get(code);
-  const basis = LAENDER_ALLE.find(l => l.code === code) || { code, name: code, region: '', gruppen: [] };
-  return d ? { ...basis, ...d.land } : basis;
+  const basis = LAENDER_ALLE.find(l => l.code === code) || { code, region: '', gruppen: [] };
+  return d ? { ...basis, ...d.land, code } : basis;
 };
-const landName = code => landInfo(code).name;
 const hatDaten = code => daten.laender.has(code);
 const angabenVon = code => (daten.laender.get(code)?.angaben) || [];
 const schluessel = a => a.id.replace(/^[A-Z]{2}-/, '');
 const landAusId = id => id.slice(0, 2);
 const gewaehlt = code => stand.laender.find(l => l.code === code);
+const bereichName = id => BEREICHE.find(b => b.id === id)?.name || id;
 
 function markiereUngespeichert(wert = true) {
   ungespeichert = wert;
   $('#ungespeichert').hidden = !wert;
 }
 
-/* Gilt eine Angabe für den aktuellen Arbeitsstand? */
+/* Does an item apply to the current working state? */
 function gilt(a, code) {
   if (a.verfahren && !a.verfahren.includes(stand.verfahren)) return false;
   const l = gewaehlt(code);
@@ -157,56 +155,54 @@ function gilt(a, code) {
 }
 const geltendeAngaben = code => angabenVon(code).filter(a => gilt(a, code));
 
-/* ---------- Bausteine für die Anzeige ---------- */
+/* ---------- Building blocks ---------- */
 
 const badge = (klasse, text, titel) => `<span class="badge ${klasse}"${titel ? ` title="${esc(titel)}"` : ''}>${esc(text)}</span>`;
-const herkunftBadge = h => badge('h-' + h, TXT.herkunft[h] || h, 'Herkunft der Angabe');
+const herkunftBadge = h => badge('h-' + h, TXT.herkunft[h] || h, 'Origin of the information');
 const anforderungBadge = a => badge('a-' + a, TXT.anforderung[a] || a);
-const statusBadge = s => s === 'belegt' ? '' : badge('s-' + s, TXT.status[s] || s, 'Prüfstatus der Angabe');
+const statusBadge = s => s === 'belegt' ? '' : badge('s-' + s, TXT.status[s] || s, 'Review status');
 const kategorieBadge = k => k ? badge('k-' + k, TXT.kategorie[k] || k) : '';
 
 function quelleHtml(q, stand_, geprueft) {
-  if (!q) return '<div class="quelle quelle-fehlt">Quelle fehlt</div>';
+  if (!q) return '<div class="quelle quelle-fehlt">Source missing</div>';
   const teile = [esc(q.dokument)];
   if (q.abschnitt) teile.push(esc(q.abschnitt));
   const link = q.link
-    ? ` · <a href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">Quelle öffnen ↗</a>`
-    : ' · <span class="quelle-fehlt">Link fehlt noch</span>';
+    ? ` · <a href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">Open source ↗</a>`
+    : ' · <span class="quelle-fehlt">Link missing</span>';
   const zeit = [];
-  if (stand_) zeit.push('Stand ' + datum(stand_));
-  if (geprueft) zeit.push('geprüft ' + datum(geprueft));
-  return `<div class="quelle">Quelle: ${teile.join(', ')}${link}${zeit.length ? ' · ' + zeit.join(' · ') : ''}</div>`;
+  if (stand_) zeit.push('as of ' + datum(stand_));
+  if (geprueft) zeit.push('checked ' + datum(geprueft));
+  return `<div class="quelle">Source: ${teile.join(', ')}${link}${zeit.length ? ' · ' + zeit.join(' · ') : ''}</div>`;
 }
 
-function angabeHtml(a, { haken = false, landZeigen = false } = {}) {
+function angabeHtml(a, { haken = false } = {}) {
   const erledigt = stand.haekchen.has(a.id);
   const markiert = ui.markiert.has(a.id);
-  const bereiche = a.bereich.map(b => BEREICHE.find(x => x.id === b)).filter(Boolean)
-    .map(b => badge('b-neutral', `${b.name} (${b.en})`)).join(' ');
+  const bereiche = a.bereich.map(b => badge('b-neutral', bereichName(b))).join(' ');
   const details = [];
   if (a.details) details.push(`<p>${esc(a.details)}</p>`);
   const fuer = [];
-  fuer.push('Verfahren: ' + (a.verfahren ? a.verfahren.join(', ') : 'alle'));
-  fuer.push('Abgabestatus: ' + (a.abgabestatus ? a.abgabestatus.map(x => TXT.abgabeKurz[x]).join(', ') : 'alle'));
-  if (a.multipack) fuer.push('Mehrländerpackung: ' + TXT.multipack[a.multipack]);
+  fuer.push('Procedure: ' + (a.verfahren ? a.verfahren.join(', ') : 'all'));
+  fuer.push('Legal status: ' + (a.abgabestatus ? a.abgabestatus.map(x => TXT.abgabeKurz[x]).join(', ') : 'all'));
+  if (a.multipack) fuer.push('Multi-country pack: ' + TXT.multipack[a.multipack]);
   details.push(`<p class="klein grau">${esc(fuer.join(' · '))}</p>`);
   if (a.herkunft === 'experience') {
-    details.push(`<p class="klein">Erfahrung${a.bestaetigt ? ', zuletzt bestätigt ' + datum(a.bestaetigt) : ''}${a.kontext ? ': ' + esc(a.kontext) : ''}</p>`);
+    details.push(`<p class="klein">Experience${a.bestaetigt ? ', last confirmed ' + datum(a.bestaetigt) : ''}${a.kontext ? ': ' + esc(a.kontext) : ''}</p>`);
   }
   return `
   <div class="angabe${erledigt && haken ? ' erledigt' : ''}${markiert ? ' markiert' : ''}" id="a-${esc(a.id)}">
-    ${haken ? `<input type="checkbox" data-aktion="haken" data-id="${esc(a.id)}" ${erledigt ? 'checked' : ''} aria-label="Erledigt: ${esc(a.angabe)}">` : '<span></span>'}
+    ${haken ? `<input type="checkbox" data-aktion="haken" data-id="${esc(a.id)}" ${erledigt ? 'checked' : ''} aria-label="Done: ${esc(a.angabe)}">` : '<span></span>'}
     <div>
       <div class="angabe-kopf">
-        ${landZeigen ? badge('b-neutral', a.id.slice(0, 2)) : ''}
         <span class="angabe-titel">${esc(a.angabe)}</span>
         ${anforderungBadge(a.anforderung)}
         ${herkunftBadge(a.herkunft)}
         ${statusBadge(a.status)}
-        ${markiert ? badge('geaendert', 'Geändert seit dem Speichern') : ''}
+        ${markiert ? badge('geaendert', 'Changed since saving') : ''}
       </div>
       <div class="angabe-text">${esc(a.kurz)}</div>
-      ${a.textvorgabe ? `<div class="klein">Textvorgabe: <span class="textvorgabe">${esc(a.textvorgabe)}</span></div>` : ''}
+      ${a.textvorgabe ? `<div class="klein">Required text: <span class="textvorgabe">${esc(a.textvorgabe)}</span></div>` : ''}
       <details class="mehr"><summary>Details</summary>${details.join('')}<div class="klein">${bereiche}</div></details>
       ${quelleHtml(a.quelle, a.stand, a.zuletzt_geprueft)}
     </div>
@@ -214,93 +210,93 @@ function angabeHtml(a, { haken = false, landZeigen = false } = {}) {
 }
 
 function keineLaenderHinweis() {
-  return `<div class="leer">Noch keine Länder ausgewählt. <a href="#/einstellungen">Zu den Einstellungen</a></div>`;
+  return `<div class="leer">No countries selected yet. <a href="#/einstellungen">Go to Settings</a></div>`;
 }
 
 function cpHinweis() {
   return stand.verfahren === 'CP'
-    ? `<div class="info"><p><strong>Zentrales Verfahren (CP):</strong> Die Blue-Box-Angaben der CMDh gelten nur für NP, MRP und DCP. Für CP gilt die Packaging-Guideline der EU-Kommission. Eigene Inhalte für CP folgen; angezeigt werden nur Angaben, die für alle Verfahren gelten.</p></div>`
+    ? `<div class="info"><p><strong>Centralised procedure (CP):</strong> The CMDh blue-box requirements apply only to NP, MRP and DCP. For CP, the European Commission packaging guideline applies. CP-specific content will follow; only items that apply to all procedures are shown.</p></div>`
     : '';
 }
 
-/* ---------- Ansicht: Einstellungen ---------- */
+/* ---------- View: Settings ---------- */
 
 function viewEinstellungen() {
   const nachRegion = r => LAENDER_ALLE.filter(l => l.region === r);
   const chip = l => {
     const an = !!gewaehlt(l.code);
-    return `<label class="chip${an ? ' an' : ''}" title="${hatDaten(l.code) ? 'Angaben vorhanden' : 'Noch keine Angaben hinterlegt'}">
+    return `<label class="chip${an ? ' an' : ''}" title="${hatDaten(l.code) ? 'Data available' : 'No data yet'}">
       <input type="checkbox" data-aktion="land" data-code="${l.code}" ${an ? 'checked' : ''}>
-      ${esc(l.name)} <span class="ohne-daten">${l.code}${hatDaten(l.code) ? '' : ' · ohne Daten'}</span></label>`;
+      ${l.code}${hatDaten(l.code) ? '' : ' <span class="ohne-daten">no data</span>'}</label>`;
   };
   const tabelle = stand.laender.length ? `
     <div class="tabelle-wrap"><table>
-      <thead><tr><th>Land</th><th>Abgabestatus</th><th>Angaben</th><th>Datenstand</th><th></th></tr></thead>
+      <thead><tr><th>Country</th><th>Legal status</th><th>Items</th><th>Data version</th><th></th></tr></thead>
       <tbody>${stand.laender.map(l => {
         const d = daten.laender.get(l.code);
         return `<tr>
-          <td>${esc(landName(l.code))} <span class="grau klein">${l.code}</span></td>
+          <td><strong>${l.code}</strong></td>
           <td><select class="feld" data-aktion="abgabe" data-code="${l.code}">
             ${['', 'rx', 'otc'].map(v => `<option value="${v}" ${l.abgabestatus === v ? 'selected' : ''}>${TXT.abgabe[v]}</option>`).join('')}
           </select></td>
-          <td>${d ? geltendeAngaben(l.code).length : '<span class="grau">keine Daten</span>'}</td>
+          <td>${d ? geltendeAngaben(l.code).length : '<span class="grau">no data</span>'}</td>
           <td class="klein">${d ? esc(d.datenstand.kennung) + ' · ' + datum(d.datenstand.zuletzt_aktualisiert) : '–'}</td>
-          <td><button class="knopf klein" data-aktion="land-weg" data-code="${l.code}" type="button">Entfernen</button></td>
+          <td><button class="knopf klein" data-aktion="land-weg" data-code="${l.code}" type="button">Remove</button></td>
         </tr>`;
       }).join('')}</tbody>
     </table></div>
     <div class="zeile" style="margin-top:10px">
-      <span class="klein grau">Abgabestatus für alle setzen:</span>
+      <span class="klein grau">Set legal status for all:</span>
       <button class="knopf klein" type="button" data-aktion="abgabe-alle" data-wert="rx">Rx</button>
       <button class="knopf klein" type="button" data-aktion="abgabe-alle" data-wert="otc">OTC</button>
-      <button class="knopf klein" type="button" data-aktion="abgabe-alle" data-wert="">offen</button>
-    </div>` : '<p class="grau">Noch keine Länder ausgewählt.</p>';
+      <button class="knopf klein" type="button" data-aktion="abgabe-alle" data-wert="">not set</button>
+    </div>` : '<p class="grau">No countries selected yet.</p>';
 
   return `
-  <h1>Einstellungen</h1>
-  <p class="lead">Verfahren, Bereiche und Länder wählen. Das Tool fragt keine produktbezogenen Daten ab.
-    Den Arbeitsstand sichern Sie über <strong>Speichern</strong> als Datei.</p>
+  <h1>Settings</h1>
+  <p class="lead">Choose the procedure, the documents and the countries. The tool does not ask for any product-related data.
+    Use <strong>Save</strong> to keep your working state as a file.</p>
   ${cpHinweis()}
   <div class="karte">
     <div class="feldgruppe">
-      <span class="label">Verfahren</span>
-      <div class="segment" role="group" aria-label="Verfahren">
-        ${VERFAHREN.map(v => `<button type="button" title="${esc(v.titel)}" data-aktion="verfahren" data-wert="${v.id}" class="${stand.verfahren === v.id ? 'an' : ''}">${v.name}${v.id === 'CP' ? ' <span class="klein">(folgt)</span>' : ''}</button>`).join('')}
+      <span class="label">Procedure</span>
+      <div class="segment" role="group" aria-label="Procedure">
+        ${VERFAHREN.map(v => `<button type="button" title="${esc(v.titel)}" data-aktion="verfahren" data-wert="${v.id}" class="${stand.verfahren === v.id ? 'an' : ''}">${v.id}${v.id === 'CP' ? ' <span class="klein">(to follow)</span>' : ''}</button>`).join('')}
       </div>
     </div>
     <div class="feldgruppe">
-      <span class="label">Bereiche</span>
+      <span class="label">Documents</span>
       <div class="chips">${BEREICHE.map(b => {
         const an = stand.bereiche.includes(b.id);
-        return `<label class="chip${an ? ' an' : ''}"><input type="checkbox" data-aktion="bereich" data-wert="${b.id}" ${an ? 'checked' : ''}>${esc(b.name)} <span class="ohne-daten">${esc(b.en)}</span></label>`;
+        return `<label class="chip${an ? ' an' : ''}"><input type="checkbox" data-aktion="bereich" data-wert="${b.id}" ${an ? 'checked' : ''}>${esc(b.name)}</label>`;
       }).join('')}</div>
     </div>
   </div>
   <div class="karte">
-    <div class="zeile-zwischen"><h2>Länder</h2>
+    <div class="zeile-zwischen"><h2>Countries</h2>
       <div class="zeile">
         <button class="knopf klein" type="button" data-aktion="laender-gruppe" data-wert="Nordics">+ Nordics</button>
         <button class="knopf klein" type="button" data-aktion="laender-gruppe" data-wert="Benelux">+ Benelux</button>
-        <button class="knopf klein" type="button" data-aktion="laender-mit-daten">+ Alle mit Daten</button>
-        <button class="knopf klein" type="button" data-aktion="laender-keine">Auswahl leeren</button>
+        <button class="knopf klein" type="button" data-aktion="laender-mit-daten">+ All with data</button>
+        <button class="knopf klein" type="button" data-aktion="laender-keine">Clear selection</button>
       </div>
     </div>
-    <h4>EU/EWR</h4><div class="chips">${nachRegion('EU/EWR').map(chip).join('')}</div>
-    <h4 style="margin-top:14px">Nicht EU/EWR</h4><div class="chips">${nachRegion('Nicht EU/EWR').map(chip).join('')}</div>
+    <h4>EU/EEA</h4><div class="chips">${nachRegion('EU/EWR').map(chip).join('')}</div>
+    <h4 style="margin-top:14px">Non-EU/EEA</h4><div class="chips">${nachRegion('Nicht EU/EWR').map(chip).join('')}</div>
   </div>
   <div class="karte">
-    <h2>Ausgewählte Länder (${stand.laender.length})</h2>
-    <p class="klein grau">Der Abgabestatus kann je Land abweichen (z. B. im DCP).</p>
-    ${stand.verfahren === 'NP' && stand.laender.length > 1 ? '<div class="hinweis">Beim nationalen Verfahren ist meist nur ein Land beteiligt.</div>' : ''}
+    <h2>Selected countries (${stand.laender.length})</h2>
+    <p class="klein grau">The legal status can differ per country (e.g. in a DCP).</p>
+    ${stand.verfahren === 'NP' && stand.laender.length > 1 ? '<div class="hinweis">A national procedure usually involves only one country.</div>' : ''}
     ${tabelle}
-    ${stand.laender.length ? '<p style="margin-top:14px"><a class="knopf primaer" href="#/ergebnis">Zum Ergebnis</a></p>' : ''}
+    ${stand.laender.length ? '<p style="margin-top:14px"><a class="knopf primaer" href="#/ergebnis">Go to results</a></p>' : ''}
   </div>`;
 }
 
-/* ---------- Ansicht: Ergebnis ---------- */
+/* ---------- View: Results ---------- */
 
 function viewErgebnis() {
-  if (!stand.laender.length) return `<h1>Ergebnis je Land</h1>${keineLaenderHinweis()}`;
+  if (!stand.laender.length) return `<h1>Results per country</h1>${keineLaenderHinweis()}`;
   if (!ui.aktivLand || !gewaehlt(ui.aktivLand)) ui.aktivLand = stand.laender[0].code;
   const code = ui.aktivLand;
 
@@ -309,9 +305,9 @@ function viewErgebnis() {
     const fertig = ang.filter(a => stand.haekchen.has(a.id)).length;
     const pct = ang.length ? Math.round(100 * fertig / ang.length) : 0;
     return `<button type="button" data-aktion="aktiv-land" data-code="${l.code}" class="${l.code === code ? 'an' : ''}">
-      <span style="flex:1">${esc(landName(l.code))}
-        <span class="klein grau">${hatDaten(l.code) ? `${fertig}/${ang.length}` : 'keine Daten'}</span>
-        ${ui.markiertLaender.has(l.code) ? badge('geaendert', 'Quelle geändert') : ''}
+      <span style="flex:1"><strong>${l.code}</strong>
+        <span class="klein grau">${hatDaten(l.code) ? `${fertig}/${ang.length}` : 'no data'}</span>
+        ${ui.markiertLaender.has(l.code) ? badge('geaendert', 'Source changed') : ''}
         ${hatDaten(l.code) && ang.length ? `<div class="fortschritt"><div style="width:${pct}%"></div></div>` : ''}
       </span></button>`;
   }).join('');
@@ -320,45 +316,45 @@ function viewErgebnis() {
   const l = gewaehlt(code);
   let inhalt;
   if (!d) {
-    inhalt = `<div class="leer">Für ${esc(landName(code))} sind noch keine Angaben hinterlegt.</div>`;
+    inhalt = `<div class="leer">No data available for ${code} yet.</div>`;
   } else {
     const ang = geltendeAngaben(code);
     const gezeigt = new Set();
     const bloecke = BEREICHE.filter(b => stand.bereiche.includes(b.id)).map(b => {
       const hier = ang.filter(a => !gezeigt.has(a.id) && a.bereich.includes(b.id));
       hier.forEach(a => gezeigt.add(a.id));
-      return `<h3 class="bereich-titel">${esc(b.name)} <span class="grau">${esc(b.en)} · ${hier.length}</span></h3>
-        ${hier.length ? hier.map(a => angabeHtml(a, { haken: true })).join('') : '<div class="leer klein">Keine nationalen Angaben für diesen Bereich hinterlegt.</div>'}`;
+      return `<h3 class="bereich-titel">${esc(b.name)} <span class="grau">${hier.length}</span></h3>
+        ${hier.length ? hier.map(a => angabeHtml(a, { haken: true })).join('') : '<div class="leer klein">No national items for this document.</div>'}`;
     }).join('');
     const fertig = ang.filter(a => stand.haekchen.has(a.id)).length;
     inhalt = `
       <div class="karte">
         <div class="zeile-zwischen">
           <div>
-            <h2 style="margin-bottom:2px">${esc(d.land.name)}</h2>
-            <div class="klein grau">${esc(d.land.behoerde || '')} · ${stand.verfahren} · Abgabestatus ${TXT.abgabeKurz[l.abgabestatus || '']} · ${fertig} von ${ang.length} erledigt</div>
+            <h2 style="margin-bottom:2px">${code}</h2>
+            <div class="klein grau">${esc(d.land.behoerde || '')} · ${stand.verfahren} · Legal status ${TXT.abgabeKurz[l.abgabestatus || '']} · ${fertig} of ${ang.length} done</div>
           </div>
           <div class="zeile nicht-drucken">
-            <button class="knopf klein" type="button" data-aktion="csv">CSV-Export</button>
-            <button class="knopf klein" type="button" data-aktion="drucken">Drucken / PDF</button>
+            <button class="knopf klein" type="button" data-aktion="csv">CSV export</button>
+            <button class="knopf klein" type="button" data-aktion="drucken">Print / PDF</button>
           </div>
         </div>
-        <p class="klein grau" style="margin:8px 0 0">Datenstand ${esc(d.datenstand.kennung)} vom ${datum(d.datenstand.zuletzt_aktualisiert)}${d.datenstand.basis ? ' · Basis: ' + esc(d.datenstand.basis) : ''}</p>
+        <p class="klein grau" style="margin:8px 0 0">Data version ${esc(d.datenstand.kennung)} of ${datum(d.datenstand.zuletzt_aktualisiert)}${d.datenstand.basis ? ' · Basis: ' + esc(d.datenstand.basis) : ''}</p>
       </div>
-      ${ui.markiertLaender.has(code) ? '<div class="hinweis">Seit dem Speichern dieses Arbeitsstands haben sich Angaben geändert. Sie sind orange umrandet.</div>' : ''}
+      ${ui.markiertLaender.has(code) ? '<div class="hinweis">Items have changed since this working state was saved. They are outlined in orange.</div>' : ''}
       ${bloecke}`;
   }
 
   return `
-  <h1>Ergebnis je Land</h1>
+  <h1>Results per country</h1>
   ${cpHinweis()}
   <div class="ergebnis">
-    <nav class="laenderliste" aria-label="Länder">${liste}</nav>
+    <nav class="laenderliste" aria-label="Countries">${liste}</nav>
     <section>${inhalt}</section>
   </div>`;
 }
 
-/* ---------- Ansicht: Ländervergleich ---------- */
+/* ---------- View: Comparison ---------- */
 
 function vergleichsZeilen(codes) {
   const zeilen = new Map();
@@ -373,61 +369,60 @@ function vergleichsZeilen(codes) {
   for (const z of zeilen.values()) {
     z.unterschied = new Set(codes.map(c => sig(z.zellen[c]))).size > 1;
   }
-  return [...zeilen.values()].sort((x, y) => x.thema.localeCompare(y.thema, 'de') || x.angabe.localeCompare(y.angabe, 'de'));
+  return [...zeilen.values()].sort((x, y) => x.thema.localeCompare(y.thema, 'en') || x.angabe.localeCompare(y.angabe, 'en'));
 }
 
 function viewVergleich() {
   const codes = stand.laender.map(l => l.code).filter(hatDaten);
-  if (!stand.laender.length) return `<h1>Ländervergleich</h1>${keineLaenderHinweis()}`;
-  if (codes.length < 2) return `<h1>Ländervergleich</h1><div class="leer">Für den Vergleich mindestens zwei Länder mit hinterlegten Angaben auswählen.</div>`;
+  if (!stand.laender.length) return `<h1>Country comparison</h1>${keineLaenderHinweis()}`;
+  if (codes.length < 2) return `<h1>Country comparison</h1><div class="leer">Select at least two countries with data to compare.</div>`;
   let zeilen = vergleichsZeilen(codes);
   const anzahlUnterschiede = zeilen.filter(z => z.unterschied).length;
   if (ui.vergleichNurUnterschiede) zeilen = zeilen.filter(z => z.unterschied);
 
-  // Gruppierungsvorschläge: bekannte Gruppen, die in der Auswahl vertreten sind
   const vorschlaege = Object.entries(GRUPPEN_VORLAGEN)
     .map(([name, ls]) => ({ name, laender: ls.filter(c => gewaehlt(c)) }))
     .filter(g => g.laender.length >= 2);
 
   const zelle = a => a
     ? `<td class="zelle" title="${esc(a.kurz)}">${anforderungBadge(a.anforderung)}${a.textvorgabe ? `<div class="klein"><span class="textvorgabe">${esc(a.textvorgabe)}</span></div>` : ''}${a.status !== 'belegt' ? '<div>' + statusBadge(a.status) + '</div>' : ''}</td>`
-    : '<td class="zelle zelle-leer" title="Keine Angabe hinterlegt">–</td>';
+    : '<td class="zelle zelle-leer" title="No item">–</td>';
 
   return `
-  <h1>Ländervergleich</h1>
-  <p class="lead">Angaben × Länder für Verfahren ${stand.verfahren} und die gewählten Bereiche. Fahren Sie über eine Zelle für die Kurzfassung.</p>
+  <h1>Country comparison</h1>
+  <p class="lead">Items × countries for procedure ${stand.verfahren} and the selected documents. Hover over a cell to see the summary.</p>
   ${cpHinweis()}
-  ${vorschlaege.length ? `<div class="info"><p><strong>Vorschlag für Mehrländerpackungen:</strong> ${vorschlaege.map(g => `${esc(g.name)} (${g.laender.join(', ')})`).join(' · ')} – <a href="#/multipack">im Multipack prüfen</a></p></div>` : ''}
+  ${vorschlaege.length ? `<div class="info"><p><strong>Suggestion for multi-country packs:</strong> ${vorschlaege.map(g => `${esc(g.name)} (${g.laender.join(', ')})`).join(' · ')} – <a href="#/multipack">check in Multipack</a></p></div>` : ''}
   <div class="zeile-zwischen" style="margin-bottom:10px">
-    <label class="chip${ui.vergleichNurUnterschiede ? ' an' : ''}"><input type="checkbox" data-aktion="nur-unterschiede" ${ui.vergleichNurUnterschiede ? 'checked' : ''}>Nur Unterschiede (${anzahlUnterschiede})</label>
-    <span class="klein grau">${codes.length} Länder · ${zeilen.length} Zeilen</span>
+    <label class="chip${ui.vergleichNurUnterschiede ? ' an' : ''}"><input type="checkbox" data-aktion="nur-unterschiede" ${ui.vergleichNurUnterschiede ? 'checked' : ''}>Differences only (${anzahlUnterschiede})</label>
+    <span class="klein grau">${codes.length} countries · ${zeilen.length} rows</span>
   </div>
   <div class="tabelle-wrap"><table class="matrix">
-    <thead><tr><th class="sticky">Angabe</th><th>Mehrländer&shy;packung</th>${codes.map(c => `<th>${esc(landName(c))}</th>`).join('')}</tr></thead>
+    <thead><tr><th class="sticky">Item</th><th>Multi-country pack</th>${codes.map(c => `<th>${c}</th>`).join('')}</tr></thead>
     <tbody>${zeilen.map(z => `<tr class="${z.unterschied ? 'unterschied' : ''}">
       <td class="sticky">${esc(z.angabe)}<div class="klein grau">${esc(z.thema)}</div></td>
       <td class="klein">${z.multipack ? esc(TXT.multipack[z.multipack]) : '–'}</td>
       ${codes.map(c => zelle(z.zellen[c])).join('')}
-    </tr>`).join('') || `<tr><td colspan="${codes.length + 2}" class="grau">Keine Zeilen.</td></tr>`}</tbody>
+    </tr>`).join('') || `<tr><td colspan="${codes.length + 2}" class="grau">No rows.</td></tr>`}</tbody>
   </table></div>
-  ${stand.laender.length > codes.length ? `<p class="klein grau" style="margin-top:8px">Ohne Daten und daher nicht im Vergleich: ${stand.laender.filter(l => !hatDaten(l.code)).map(l => esc(landName(l.code))).join(', ')}</p>` : ''}`;
+  ${stand.laender.length > codes.length ? `<p class="klein grau" style="margin-top:8px">No data, therefore not compared: ${stand.laender.filter(l => !hatDaten(l.code)).map(l => l.code).join(', ')}</p>` : ''}`;
 }
 
-/* ---------- Ansicht: Multipack ---------- */
+/* ---------- View: Multipack ---------- */
 
 function pruefeGruppe(g) {
   const ergebnisse = [];
   const ohne = g.laender.filter(c => !hatDaten(c));
   ergebnisse.push(ohne.length
-    ? { ok: false, text: `Keine Angaben hinterlegt für: ${ohne.map(landName).join(', ')}` }
-    : { ok: true, text: 'Für alle Länder der Gruppe sind Angaben hinterlegt.' });
+    ? { ok: false, text: `No data available for: ${ohne.join(', ')}` }
+    : { ok: true, text: 'Data is available for all countries in the group.' });
 
   const nichtGewaehlt = g.laender.filter(c => !gewaehlt(c));
-  if (nichtGewaehlt.length) ergebnisse.push({ ok: false, text: `Nicht in den Einstellungen ausgewählt (Abgabestatus offen): ${nichtGewaehlt.map(landName).join(', ')}` });
+  if (nichtGewaehlt.length) ergebnisse.push({ ok: false, text: `Not selected in Settings (legal status not set): ${nichtGewaehlt.join(', ')}` });
 
   const abgaben = new Set(g.laender.map(c => gewaehlt(c)?.abgabestatus || ''));
-  if (abgaben.size > 1) ergebnisse.push({ ok: false, text: 'Abgabestatus unterscheidet sich zwischen den Ländern – Angaben zum Abgabestatus je Land im eigenen Feld.' });
-  else ergebnisse.push({ ok: true, text: `Abgabestatus einheitlich (${TXT.abgabeKurz[[...abgaben][0]]}).` });
+  if (abgaben.size > 1) ergebnisse.push({ ok: false, text: 'Legal status differs between countries – legal status goes in a separate field per country.' });
+  else ergebnisse.push({ ok: true, text: `Legal status is the same everywhere (${TXT.abgabeKurz[[...abgaben][0]]}).` });
 
   const codes = g.laender.filter(hatDaten);
   const zeilen = vergleichsZeilen(codes);
@@ -436,17 +431,17 @@ function pruefeGruppe(g) {
     return anf.includes('pflicht') && anf.includes('nicht_erwuenscht');
   });
   ergebnisse.push(konflikte.length
-    ? { ok: false, text: `Widerspruch: in einem Land Pflicht, in einem anderen nicht erwünscht – ${konflikte.map(z => z.angabe).join(', ')}` }
-    : { ok: true, text: 'Keine Angabe ist in einem Land Pflicht und in einem anderen nicht erwünscht.' });
+    ? { ok: false, text: `Conflict: mandatory in one country, not wanted in another – ${konflikte.map(z => z.angabe).join(', ')}` }
+    : { ok: true, text: 'No item is mandatory in one country and not wanted in another.' });
 
   const textAbw = zeilen.filter(z => z.multipack === 'einmal_fuer_alle' &&
     new Set(codes.map(c => (z.zellen[c]?.textvorgabe || '').trim().toLowerCase()).filter(Boolean)).size > 1);
   ergebnisse.push(textAbw.length
-    ? { ok: false, text: `Gemeinsame Angaben mit unterschiedlicher Textvorgabe: ${textAbw.map(z => z.angabe).join(', ')}` }
-    : { ok: true, text: 'Gemeinsame Angaben haben keine abweichenden Textvorgaben.' });
+    ? { ok: false, text: `Shared items with different required text: ${textAbw.map(z => z.angabe).join(', ')}` }
+    : { ok: true, text: 'Shared items have no differing required text.' });
 
   const offen = codes.flatMap(c => geltendeAngaben(c)).filter(a => a.status !== 'belegt').length;
-  if (offen) ergebnisse.push({ ok: false, text: `${offen} Angaben der Gruppe sind noch nicht vollständig belegt (zu prüfen / Platzhalter).` });
+  if (offen) ergebnisse.push({ ok: false, text: `${offen} items in this group are not fully verified yet (to be checked / placeholder).` });
   return ergebnisse;
 }
 
@@ -457,17 +452,17 @@ function viewMultipack() {
 
   const auswahl = `
   <div class="karte">
-    <div class="zeile-zwischen"><h2>Packungsgruppen</h2>
+    <div class="zeile-zwischen"><h2>Pack groups</h2>
       <div class="zeile">
         ${Object.keys(GRUPPEN_VORLAGEN).map(n => `<button class="knopf klein" type="button" data-aktion="gruppe-neu" data-wert="${n}">+ ${n}</button>`).join('')}
-        <button class="knopf klein" type="button" data-aktion="gruppe-neu" data-wert="">+ Eigene Gruppe</button>
+        <button class="knopf klein" type="button" data-aktion="gruppe-neu" data-wert="">+ Custom group</button>
       </div>
     </div>
     ${gruppen.length ? `<div class="segment" role="tablist">${gruppen.map((x, i) => `<button type="button" data-aktion="gruppe-wahl" data-wert="${i}" class="${i === ui.multipackGruppe ? 'an' : ''}">${esc(x.name)} (${x.laender.length})</button>`).join('')}</div>`
-      : '<p class="grau">Noch keine Packungsgruppe angelegt. Wählen Sie eine Vorlage oder legen Sie eine eigene Gruppe an. Die Gruppen werden mit dem Arbeitsstand gespeichert.</p>'}
+      : '<p class="grau">No pack group yet. Pick a template or create a custom group. Groups are saved with the working state.</p>'}
   </div>`;
 
-  if (!g) return `<h1>Multipack</h1><p class="lead">Mehrländerpackung: eine Packung für mehrere Länder.</p>${auswahl}`;
+  if (!g) return `<h1>Multipack</h1><p class="lead">Multi-country pack: one pack for several countries.</p>${auswahl}`;
 
   const codes = g.laender.filter(hatDaten);
   const relevant = c => geltendeAngaben(c).filter(a => a.bereich.includes('aeussere_umhuellung') || a.bereich.includes('primaerpackmittel'));
@@ -495,40 +490,40 @@ function viewMultipack() {
 
   return `
   <h1>Multipack</h1>
-  <p class="lead">Mehrländerpackung: eine Packung für mehrere Länder. Getrennt wird, was <strong>einmal für alle</strong> auf die Packung kommt, und was <strong>je Land</strong> in ein eigenes Feld gehört.
-    Berücksichtigt werden Pflichtangaben auf äußerer Umhüllung und Primärpackmittel.</p>
+  <p class="lead">Multi-country pack: one pack for several countries. It separates what appears <strong>once for all</strong> on the pack from what goes in a <strong>separate field per country</strong>.
+    Mandatory items on outer and inner packaging are considered.</p>
   ${cpHinweis()}
   ${auswahl}
   <div class="karte">
     <div class="zeile-zwischen">
       <div class="zeile">
         <label class="klein">Name <input class="feld" data-aktion="gruppe-name" value="${esc(g.name)}" maxlength="40"></label>
-        <label class="chip${g.nur_englisch ? ' an' : ''}"><input type="checkbox" data-aktion="gruppe-englisch" ${g.nur_englisch ? 'checked' : ''}>Variante „nur Englisch“ (Packungsbeilage)</label>
+        <label class="chip${g.nur_englisch ? ' an' : ''}"><input type="checkbox" data-aktion="gruppe-englisch" ${g.nur_englisch ? 'checked' : ''}>English-only variant (package leaflet)</label>
       </div>
-      <button class="knopf klein" type="button" data-aktion="gruppe-weg">Gruppe entfernen</button>
+      <button class="knopf klein" type="button" data-aktion="gruppe-weg">Remove group</button>
     </div>
-    <details class="mehr" style="margin-top:10px"><summary>Länder der Gruppe ändern</summary><div class="chips">${landChips}</div></details>
+    <details class="mehr" style="margin-top:10px"><summary>Change countries in this group</summary><div class="chips">${landChips}</div></details>
   </div>
 
   <div class="raster-2">
     <div class="karte">
-      <h3>Passt die Gruppe?</h3>
+      <h3>Does the group fit?</h3>
       <ul class="pruefliste">${pruefeGruppe(g).map(e => `<li><span class="${e.ok ? 'ok' : 'warn'}">${e.ok ? '✓' : '!'}</span> ${esc(e.text)}</li>`).join('')}</ul>
-      ${g.nur_englisch ? `<div class="info"><p><strong>Variante „nur Englisch“:</strong> ${sprachAngaben.length
-        ? 'Hinterlegte Angaben zu Sprache: ' + sprachAngaben.map(a => `<a href="#/lexikon/${a.id.slice(0, 2)}">${esc(a.id)}</a>`).join(', ')
-        : 'Zu den beteiligten Ländern sind noch keine Angaben zur Sprache hinterlegt.'} Bitte Zulässigkeit je Land in der Originalquelle prüfen.</p></div>` : ''}
+      ${g.nur_englisch ? `<div class="info"><p><strong>English-only variant:</strong> ${sprachAngaben.length
+        ? 'Items on language: ' + sprachAngaben.map(a => `<a href="#/lexikon/${a.id.slice(0, 2)}">${esc(a.id)}</a>`).join(', ')
+        : 'No items on language are available for these countries yet.'} Please check per country in the original source whether this is allowed.</p></div>` : ''}
     </div>
     <div class="karte">
-      <h3>Schema der Faltschachtel</h3>
+      <h3>Carton layout</h3>
       <div class="faltschachtel">
         <div class="feld-gemeinsam">
-          <h4>Einmal für alle</h4>
-          ${gemeinsam.size ? `<ul>${[...gemeinsam.values()].map(x => `<li>${esc(x.angabe)}${x.textvorgabe ? ` <span class="textvorgabe">${esc(x.textvorgabe)}</span>` : ''} <span class="grau klein">(${x.laender.join(', ')})</span></li>`).join('')}</ul>` : '<p class="klein grau">Keine gemeinsamen Pflichtangaben hinterlegt.</p>'}
+          <h4>Once for all</h4>
+          ${gemeinsam.size ? `<ul>${[...gemeinsam.values()].map(x => `<li>${esc(x.angabe)}${x.textvorgabe ? ` <span class="textvorgabe">${esc(x.textvorgabe)}</span>` : ''} <span class="grau klein">(${x.laender.join(', ')})</span></li>`).join('')}</ul>` : '<p class="klein grau">No shared mandatory items.</p>'}
         </div>
         <div class="felder-land">
-          ${g.laender.map(c => `<div class="feld-land"><h4>${esc(landName(c))} <span class="grau klein">${c}</span></h4>
-            ${!hatDaten(c) ? '<p class="klein grau">Keine Daten</p>' : jeLand[c].length ? `<ul>${jeLand[c].map(a => `<li>${esc(a.angabe)}${a.textvorgabe ? ` <span class="textvorgabe">${esc(a.textvorgabe)}</span>` : ''}</li>`).join('')}</ul>` : '<p class="klein grau">Keine eigenen Pflichtangaben hinterlegt.</p>'}
-            ${(landInfo(c).sprachen || []).length ? `<p class="klein grau" style="margin:4px 0 0">Sprache: ${esc(landInfo(c).sprachen.join(', '))}</p>` : ''}
+          ${g.laender.map(c => `<div class="feld-land"><h4>${c}</h4>
+            ${!hatDaten(c) ? '<p class="klein grau">No data</p>' : jeLand[c].length ? `<ul>${jeLand[c].map(a => `<li>${esc(a.angabe)}${a.textvorgabe ? ` <span class="textvorgabe">${esc(a.textvorgabe)}</span>` : ''}</li>`).join('')}</ul>` : '<p class="klein grau">No country-specific mandatory items.</p>'}
+            ${(landInfo(c).sprachen || []).length ? `<p class="klein grau" style="margin:4px 0 0">Language: ${esc(landInfo(c).sprachen.join(', '))}</p>` : ''}
           </div>`).join('')}
         </div>
       </div>
@@ -536,19 +531,19 @@ function viewMultipack() {
   </div>`;
 }
 
-/* ---------- Ansicht: Länderlexikon ---------- */
+/* ---------- View: Country reference ---------- */
 
 function viewLexikon() {
-  const umschalter = `<div class="segment" role="group" aria-label="Darstellung">
-    <button type="button" data-aktion="lexikon-modus" data-wert="seite" class="${ui.lexikonModus === 'seite' ? 'an' : ''}">Seite</button>
-    <button type="button" data-aktion="lexikon-modus" data-wert="tabelle" class="${ui.lexikonModus === 'tabelle' ? 'an' : ''}">Tabelle</button>
+  const umschalter = `<div class="segment" role="group" aria-label="View">
+    <button type="button" data-aktion="lexikon-modus" data-wert="seite" class="${ui.lexikonModus === 'seite' ? 'an' : ''}">Page</button>
+    <button type="button" data-aktion="lexikon-modus" data-wert="tabelle" class="${ui.lexikonModus === 'tabelle' ? 'an' : ''}">Table</button>
   </div>`;
-  const legende = `<div class="legende">Herkunft: ${Object.keys(TXT.herkunft).map(herkunftBadge).join(' ')}
-    <span>· Prüfstatus:</span> ${badge('s-belegt', 'Belegt')} ${badge('s-zu_pruefen', 'Zu prüfen')} ${badge('s-platzhalter', 'Platzhalter')}</div>`;
+  const legende = `<div class="legende">Origin: ${Object.keys(TXT.herkunft).map(herkunftBadge).join(' ')}
+    <span>· Review status:</span> ${badge('s-belegt', TXT.status.belegt)} ${badge('s-zu_pruefen', TXT.status.zu_pruefen)} ${badge('s-platzhalter', TXT.status.platzhalter)}</div>`;
 
   let inhalt;
   if (ui.lexikonModus === 'tabelle') {
-    const themen = [...new Set([...daten.laender.values()].flatMap(d => d.angaben.map(a => a.thema)))].sort((a, b) => a.localeCompare(b, 'de'));
+    const themen = [...new Set([...daten.laender.values()].flatMap(d => d.angaben.map(a => a.thema)))].sort((a, b) => a.localeCompare(b, 'en'));
     const laender = LAENDER_ALLE.filter(l => (!ui.lexikonRegion || l.region === ui.lexikonRegion) && (!ui.lexikonNurMitDaten || hatDaten(l.code)));
     const rang = { besonderheit: 3, nationale_vorgabe: 2, offen: 1, eu_standard: 0 };
     const zelle = (c, t) => {
@@ -562,37 +557,37 @@ function viewLexikon() {
     inhalt = `
       <div class="zeile" style="margin-bottom:10px">
         <select class="feld" data-aktion="lexikon-region">
-          <option value="">Alle Regionen</option>
-          ${['EU/EWR', 'Nicht EU/EWR'].map(r => `<option ${ui.lexikonRegion === r ? 'selected' : ''}>${r}</option>`).join('')}
+          <option value="">All regions</option>
+          ${['EU/EWR', 'Nicht EU/EWR'].map(r => `<option value="${r}" ${ui.lexikonRegion === r ? 'selected' : ''}>${REGION_TXT[r]}</option>`).join('')}
         </select>
-        <label class="chip${ui.lexikonNurAbweichung ? ' an' : ''}"><input type="checkbox" data-aktion="lexikon-abweichung" ${ui.lexikonNurAbweichung ? 'checked' : ''}>Nur Abweichungen vom EU-Standard</label>
-        <label class="chip${ui.lexikonNurMitDaten ? ' an' : ''}"><input type="checkbox" data-aktion="lexikon-mit-daten" ${ui.lexikonNurMitDaten ? 'checked' : ''}>Nur Länder mit Daten</label>
+        <label class="chip${ui.lexikonNurAbweichung ? ' an' : ''}"><input type="checkbox" data-aktion="lexikon-abweichung" ${ui.lexikonNurAbweichung ? 'checked' : ''}>Deviations from EU standard only</label>
+        <label class="chip${ui.lexikonNurMitDaten ? ' an' : ''}"><input type="checkbox" data-aktion="lexikon-mit-daten" ${ui.lexikonNurMitDaten ? 'checked' : ''}>Countries with data only</label>
       </div>
-      <div class="legende" style="margin-bottom:8px">Kategorie: ${Object.keys(TXT.kategorie).map(kategorieBadge).join(' ')}</div>
+      <div class="legende" style="margin-bottom:8px">Category: ${Object.keys(TXT.kategorie).map(kategorieBadge).join(' ')}</div>
       ${themen.length ? `<div class="tabelle-wrap"><table class="matrix">
-        <thead><tr><th class="sticky">Land</th>${themen.map(t => `<th>${esc(t)}</th>`).join('')}</tr></thead>
-        <tbody>${laender.map(l => `<tr><td class="sticky"><a href="#/lexikon/${l.code}">${esc(l.name)}</a></td>${themen.map(t => zelle(l.code, t)).join('')}</tr>`).join('')}</tbody>
-      </table></div>` : '<div class="leer">Noch keine Angaben hinterlegt.</div>'}`;
+        <thead><tr><th class="sticky">Country</th>${themen.map(t => `<th>${esc(t)}</th>`).join('')}</tr></thead>
+        <tbody>${laender.map(l => `<tr><td class="sticky"><a href="#/lexikon/${l.code}">${l.code}</a></td>${themen.map(t => zelle(l.code, t)).join('')}</tr>`).join('')}</tbody>
+      </table></div>` : '<div class="leer">No data yet.</div>'}`;
   } else {
     const code = ui.lexikonLand || stand.laender[0]?.code || [...daten.laender.keys()][0] || 'AT';
     ui.lexikonLand = code;
     const d = daten.laender.get(code);
     const info = landInfo(code);
-    const auswahl = `<select class="feld" data-aktion="lexikon-land">${LAENDER_ALLE.map(l => `<option value="${l.code}" ${l.code === code ? 'selected' : ''}>${esc(l.name)}${hatDaten(l.code) ? '' : ' (keine Daten)'}</option>`).join('')}</select>`;
+    const auswahl = `<select class="feld" data-aktion="lexikon-land">${LAENDER_ALLE.map(l => `<option value="${l.code}" ${l.code === code ? 'selected' : ''}>${l.code}${hatDaten(l.code) ? '' : ' (no data)'}</option>`).join('')}</select>`;
     let profil;
     if (!d) {
-      profil = `<div class="leer">Für ${esc(info.name)} sind noch keine Angaben hinterlegt.</div>`;
+      profil = `<div class="leer">No data available for ${code} yet.</div>`;
     } else {
       const themen = new Map();
       d.angaben.forEach(a => { if (!themen.has(a.thema)) themen.set(a.thema, []); themen.get(a.thema).push(a); });
       profil = `
         <div class="karte">
-          <h2>${esc(info.name)} <span class="grau klein">${code}</span></h2>
+          <h2>${code}</h2>
           <div class="profil-basis">
-            <div><span>Behörde</span>${esc(info.behoerde || '–')}</div>
-            <div><span>Sprachen</span>${esc((info.sprachen || []).join(', ') || '–')}</div>
-            <div><span>Region / Gruppen</span>${esc(info.region)}${info.gruppen?.length ? ' · ' + esc(info.gruppen.join(', ')) : ''}</div>
-            <div><span>Datenstand</span>${esc(d.datenstand.kennung)} vom ${datum(d.datenstand.zuletzt_aktualisiert)}</div>
+            <div><span>Authority</span>${esc(info.behoerde || '–')}</div>
+            <div><span>Languages</span>${esc((info.sprachen || []).join(', ') || '–')}</div>
+            <div><span>Region / groups</span>${esc(REGION_TXT[info.region] || info.region)}${info.gruppen?.length ? ' · ' + esc(info.gruppen.join(', ')) : ''}</div>
+            <div><span>Data version</span>${esc(d.datenstand.kennung)} of ${datum(d.datenstand.zuletzt_aktualisiert)}</div>
           </div>
           ${d.datenstand.basis ? `<p class="klein grau" style="margin:0">Basis: ${esc(d.datenstand.basis)}</p>` : ''}
         </div>
@@ -602,52 +597,52 @@ function viewLexikon() {
   }
 
   return `
-  <div class="zeile-zwischen"><h1>Länderlexikon</h1>${umschalter}</div>
-  <p class="lead">Alle hinterlegten Angaben je Land – unabhängig von Verfahren und Auswahl.</p>
+  <div class="zeile-zwischen"><h1>Country reference</h1>${umschalter}</div>
+  <p class="lead">All items per country – regardless of procedure and selection.</p>
   ${legende}
   <div style="margin-top:14px">${inhalt}</div>`;
 }
 
-/* ---------- Ansicht: News ---------- */
+/* ---------- View: News ---------- */
 
 function viewNews() {
   const alle = [...daten.news].sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
   const laender = [...new Set(alle.map(n => n.land))].sort();
-  const themen = [...new Set(alle.map(n => n.thema))].sort((a, b) => a.localeCompare(b, 'de'));
+  const themen = [...new Set(alle.map(n => n.thema))].sort((a, b) => a.localeCompare(b, 'en'));
   const liste = alle.filter(n =>
     (!ui.newsLand || n.land === ui.newsLand) &&
     (!ui.newsThema || n.thema === ui.newsThema) &&
     (!ui.newsNurNeu || monateSeit(n.datum) <= 2));
   return `
   <h1>News</h1>
-  <p class="lead">Neuigkeiten der Behörden zu Kennzeichnung und Packungsbeilage.</p>
+  <p class="lead">Authority news on labelling and package leaflets.</p>
   <div class="zeile" style="margin-bottom:12px">
-    <select class="feld" data-aktion="news-land"><option value="">Alle Länder</option>${laender.map(c => `<option value="${c}" ${ui.newsLand === c ? 'selected' : ''}>${esc(landName(c))}</option>`).join('')}</select>
-    <select class="feld" data-aktion="news-thema"><option value="">Alle Themen</option>${themen.map(t => `<option ${ui.newsThema === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
-    <label class="chip${ui.newsNurNeu ? ' an' : ''}"><input type="checkbox" data-aktion="news-neu" ${ui.newsNurNeu ? 'checked' : ''}>Nur neue (letzte 2 Monate)</label>
+    <select class="feld" data-aktion="news-land"><option value="">All countries</option>${laender.map(c => `<option value="${c}" ${ui.newsLand === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+    <select class="feld" data-aktion="news-thema"><option value="">All topics</option>${themen.map(t => `<option ${ui.newsThema === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+    <label class="chip${ui.newsNurNeu ? ' an' : ''}"><input type="checkbox" data-aktion="news-neu" ${ui.newsNurNeu ? 'checked' : ''}>New only (last 2 months)</label>
   </div>
   ${liste.length ? liste.map(n => `
     <article class="news-eintrag">
-      <div class="meta"><span>${datum(n.datum)}</span><span>${esc(landName(n.land))}</span><span>${esc(n.behoerde)}</span><span>${esc(n.thema)}</span>${herkunftBadge(n.herkunft)}</div>
+      <div class="meta"><span>${datum(n.datum)}</span><span><strong>${esc(n.land)}</strong></span><span>${esc(n.behoerde)}</span><span>${esc(n.thema)}</span>${herkunftBadge(n.herkunft)}</div>
       <h3>${esc(n.titel)}</h3>
       <p>${esc(n.kurz)}</p>
       <div class="meta">
-        ${n.inkrafttreten ? `<span>Inkrafttreten: <strong>${datum(n.inkrafttreten)}</strong></span>` : ''}
-        ${n.uebergangsfrist ? `<span>Übergangsfrist: ${esc(n.uebergangsfrist)}</span>` : ''}
-        ${(n.lexikon_ids || []).length ? `<span>Im Lexikon: ${n.lexikon_ids.map(id => `<a href="#/lexikon/${esc(landAusId(id))}">${esc(id)}</a>`).join(', ')}</span>` : ''}
+        ${n.inkrafttreten ? `<span>In force: <strong>${datum(n.inkrafttreten)}</strong></span>` : ''}
+        ${n.uebergangsfrist ? `<span>Transition period: ${esc(n.uebergangsfrist)}</span>` : ''}
+        ${(n.lexikon_ids || []).length ? `<span>In country reference: ${n.lexikon_ids.map(id => `<a href="#/lexikon/${esc(landAusId(id))}">${esc(id)}</a>`).join(', ')}</span>` : ''}
       </div>
       ${quelleHtml(n.quelle)}
-    </article>`).join('') : '<div class="leer">Keine Einträge für diese Auswahl.</div>'}`;
+    </article>`).join('') : '<div class="leer">No entries for this selection.</div>'}`;
 }
 
-/* ---------- Ansicht: Allgemeine Informationen ---------- */
+/* ---------- View: General information ---------- */
 
 function viewAllgemein() {
   const a = daten.allgemein;
-  if (!a) return '<h1>Allgemeine Informationen</h1><div class="leer">Die allgemeinen Informationen konnten nicht geladen werden.</div>';
+  if (!a) return '<h1>General information</h1><div class="leer">The general information could not be loaded.</div>';
   return `
-  <h1>Allgemeine Informationen</h1>
-  <p class="lead">Rechtsgrundlagen und Leitlinien, die für alle Länder gelten. Stand ${datum(a.datenstand.zuletzt_aktualisiert)}.</p>
+  <h1>General information</h1>
+  <p class="lead">Legislation and guidelines that apply to all countries. As of ${datum(a.datenstand.zuletzt_aktualisiert)}.</p>
   ${a.abschnitte.map(s => `
     <div class="karte">
       <div class="angabe-kopf" style="margin-bottom:6px"><h3 style="margin:0">${esc(s.titel)}</h3>${herkunftBadge(s.herkunft)}${statusBadge(s.status)}</div>
@@ -657,57 +652,59 @@ function viewAllgemein() {
     </div>`).join('')}`;
 }
 
-/* ---------- Ansicht: Pflege ---------- */
+/* ---------- View: Maintenance ---------- */
 
 function viewPflege() {
   const sortiert = [...LAENDER_ALLE].sort((a, b) => hatDaten(b.code) - hatDaten(a.code));
   const zeilen = sortiert.map(l => {
     const d = daten.laender.get(l.code);
-    if (!d) return `<tr><td>${esc(l.name)} <span class="grau klein">${l.code}</span></td><td colspan="7" class="grau">Keine Daten</td></tr>`;
+    if (!d) return `<tr><td><strong>${l.code}</strong></td><td colspan="7" class="grau">No data</td></tr>`;
     const ang = d.angaben;
     const z = s => ang.filter(a => a.status === s).length;
     const ohneLink = ang.filter(a => !a.quelle?.link).length;
     const alt = ang.filter(a => monateSeit(a.zuletzt_geprueft || a.stand) > 12).length;
     const aeltest = ang.map(a => a.zuletzt_geprueft || '').filter(Boolean).sort()[0];
     return `<tr>
-      <td><a href="#/lexikon/${l.code}">${esc(l.name)}</a> <span class="grau klein">${l.code}</span></td>
+      <td><a href="#/lexikon/${l.code}"><strong>${l.code}</strong></a></td>
       <td class="klein">${esc(d.datenstand.kennung)}<br><span class="grau">${datum(d.datenstand.zuletzt_aktualisiert)}</span></td>
       <td>${ang.length}</td>
       <td>${z('belegt')}</td>
       <td>${z('zu_pruefen') ? badge('s-zu_pruefen', z('zu_pruefen')) : 0}</td>
       <td>${z('platzhalter') ? badge('s-platzhalter', z('platzhalter')) : 0}</td>
       <td>${ohneLink ? badge('s-zu_pruefen', ohneLink) : 0}</td>
-      <td>${alt ? badge('s-zu_pruefen', alt) : 0}<span class="grau klein"> ${aeltest ? '· ältest ' + datum(aeltest) : ''}</span></td>
+      <td>${alt ? badge('s-zu_pruefen', alt) : 0}<span class="grau klein"> ${aeltest ? '· oldest ' + datum(aeltest) : ''}</span></td>
     </tr>`;
   }).join('');
 
   const offen = [...daten.laender.values()].flatMap(d => d.angaben).filter(a => a.status !== 'belegt' || !a.quelle?.link);
   const allgOffen = (daten.allgemein?.abschnitte || []).filter(s => s.status !== 'belegt' || !s.quelle?.link);
   const newsOffen = daten.news.filter(n => !n.quelle?.link);
+  const summe = offen.length + allgOffen.length + newsOffen.length;
+  const linkFehlt = q => q?.link ? '' : ' ' + badge('s-zu_pruefen', 'Link missing');
 
   return `
-  <h1>Pflege-Übersicht</h1>
-  <p class="lead">Stand der Daten je Land: was belegt ist, was noch zu prüfen ist und welche Angaben länger nicht geprüft wurden (älter als 12 Monate).
-    Änderungen laufen über eine Änderungsliste zur Freigabe und werden dann ins Repository übernommen.</p>
-  ${daten.fehler.length ? `<div class="hinweis"><p><strong>Ladefehler:</strong> ${daten.fehler.map(esc).join(' · ')}</p></div>` : ''}
+  <h1>Maintenance overview</h1>
+  <p class="lead">Data status per country: what is verified, what still needs checking and which items have not been checked for more than 12 months.
+    Changes go through a change list for approval and are then added to the repository.</p>
+  ${daten.fehler.length ? `<div class="hinweis"><p><strong>Loading errors:</strong> ${daten.fehler.map(esc).join(' · ')}</p></div>` : ''}
   <div class="tabelle-wrap"><table>
-    <thead><tr><th>Land</th><th>Datenstand</th><th>Angaben</th><th>Belegt</th><th>Zu prüfen</th><th>Platzhalter</th><th>Ohne Link</th><th>Prüfung &gt; 12 Monate</th></tr></thead>
+    <thead><tr><th>Country</th><th>Data version</th><th>Items</th><th>Verified</th><th>To be checked</th><th>Placeholder</th><th>No link</th><th>Checked &gt; 12 months ago</th></tr></thead>
     <tbody>${zeilen}</tbody>
   </table></div>
 
   <div class="karte" style="margin-top:16px">
-    <h2>Offene Punkte (${offen.length + allgOffen.length + newsOffen.length})</h2>
-    ${offen.length + allgOffen.length + newsOffen.length ? `<div class="tabelle-wrap"><table>
-      <thead><tr><th>ID</th><th>Angabe</th><th>Status</th><th>Quelle</th></tr></thead>
+    <h2>Open points (${summe})</h2>
+    ${summe ? `<div class="tabelle-wrap"><table>
+      <thead><tr><th>ID</th><th>Item</th><th>Status</th><th>Source</th></tr></thead>
       <tbody>
-        ${offen.map(a => `<tr><td class="klein"><a href="#/lexikon/${landAusId(a.id)}">${esc(a.id)}</a></td><td>${esc(a.angabe)}</td><td>${badge('s-' + a.status, TXT.status[a.status])}${a.quelle?.link ? '' : ' ' + badge('s-zu_pruefen', 'Link fehlt')}</td><td class="klein">${esc(a.quelle?.dokument || '')}</td></tr>`).join('')}
-        ${allgOffen.map(s => `<tr><td class="klein"><a href="#/allgemein">${esc(s.id)}</a></td><td>${esc(s.titel)}</td><td>${badge('s-' + s.status, TXT.status[s.status])}${s.quelle?.link ? '' : ' ' + badge('s-zu_pruefen', 'Link fehlt')}</td><td class="klein">${esc(s.quelle?.dokument || '')}</td></tr>`).join('')}
-        ${newsOffen.map(n => `<tr><td class="klein"><a href="#/news">${esc(n.id)}</a></td><td>${esc(n.titel)}</td><td>${badge('s-zu_pruefen', 'Link fehlt')}</td><td class="klein">${esc(n.quelle?.dokument || '')}</td></tr>`).join('')}
-      </tbody></table></div>` : '<p class="ok">Keine offenen Punkte.</p>'}
+        ${offen.map(a => `<tr><td class="klein"><a href="#/lexikon/${landAusId(a.id)}">${esc(a.id)}</a></td><td>${esc(a.angabe)}</td><td>${badge('s-' + a.status, TXT.status[a.status])}${linkFehlt(a.quelle)}</td><td class="klein">${esc(a.quelle?.dokument || '')}</td></tr>`).join('')}
+        ${allgOffen.map(s => `<tr><td class="klein"><a href="#/allgemein">${esc(s.id)}</a></td><td>${esc(s.titel)}</td><td>${badge('s-' + s.status, TXT.status[s.status])}${linkFehlt(s.quelle)}</td><td class="klein">${esc(s.quelle?.dokument || '')}</td></tr>`).join('')}
+        ${newsOffen.map(n => `<tr><td class="klein"><a href="#/news">${esc(n.id)}</a></td><td>${esc(n.titel)}</td><td>${badge('s-zu_pruefen', 'Link missing')}</td><td class="klein">${esc(n.quelle?.dokument || '')}</td></tr>`).join('')}
+      </tbody></table></div>` : '<p class="ok">No open points.</p>'}
   </div>`;
 }
 
-/* ---------- Routing und Darstellung ---------- */
+/* ---------- Routing and rendering ---------- */
 
 const VIEWS = {
   einstellungen: viewEinstellungen, ergebnis: viewErgebnis, vergleich: viewVergleich, multipack: viewMultipack,
@@ -733,7 +730,7 @@ window.addEventListener('hashchange', () => {
   render({ scroll: true });
 });
 
-/* ---------- Eingaben ---------- */
+/* ---------- Input ---------- */
 
 function setzeLand(code, an) {
   if (an && !gewaehlt(code)) {
@@ -757,11 +754,11 @@ document.addEventListener('click', e => {
     case 'laender-gruppe': GRUPPEN_VORLAGEN[wert].forEach(c => setzeLand(c, true)); break;
     case 'laender-mit-daten': [...daten.laender.keys()].forEach(c => setzeLand(c, true)); break;
     case 'laender-keine': stand.laender = []; break;
-    case 'aktiv-land': ui.aktivLand = code; aendert = false; render({ scroll: true }); return;
+    case 'aktiv-land': ui.aktivLand = code; render({ scroll: true }); return;
     case 'csv': exportCsv(); return;
     case 'drucken': window.print(); return;
     case 'gruppe-neu': {
-      const name = wert || 'Eigene Gruppe';
+      const name = wert || 'Custom group';
       const laender = wert ? [...GRUPPEN_VORLAGEN[wert]] : stand.laender.map(l => l.code);
       stand.packungsgruppen.push({ name, laender, nur_englisch: false });
       ui.multipackGruppe = stand.packungsgruppen.length - 1;
@@ -795,7 +792,7 @@ document.addEventListener('change', e => {
       break;
     }
     case 'gruppe-englisch': stand.packungsgruppen[ui.multipackGruppe].nur_englisch = el.checked; break;
-    case 'gruppe-name': stand.packungsgruppen[ui.multipackGruppe].name = el.value.trim() || 'Gruppe'; break;
+    case 'gruppe-name': stand.packungsgruppen[ui.multipackGruppe].name = el.value.trim() || 'Group'; break;
     case 'nur-unterschiede': ui.vergleichNurUnterschiede = el.checked; aendert = false; break;
     case 'lexikon-land': ui.lexikonLand = el.value; aendert = false; break;
     case 'lexikon-region': ui.lexikonRegion = el.value; aendert = false; break;
@@ -810,28 +807,28 @@ document.addEventListener('change', e => {
   render();
 });
 
-/* Warnung beim Schließen mit ungespeicherten Änderungen */
+/* Warn before closing with unsaved changes */
 window.addEventListener('beforeunload', e => {
   if (!ungespeichert) return;
   e.preventDefault();
   e.returnValue = '';
 });
 
-/* ---------- CSV-Export ---------- */
+/* ---------- CSV export ---------- */
 
 function exportCsv() {
-  const zeilen = [['Land', 'Bereich', 'Thema', 'Angabe', 'Anforderung', 'Textvorgabe', 'Kurzfassung', 'Herkunft', 'Prüfstatus', 'Quelle', 'Abschnitt', 'Link', 'Stand', 'Erledigt']];
+  const zeilen = [['Country', 'Document', 'Topic', 'Item', 'Requirement', 'Required text', 'Summary', 'Origin', 'Review status', 'Source', 'Section', 'Link', 'As of', 'Done']];
   for (const l of stand.laender) {
     for (const a of geltendeAngaben(l.code)) {
       zeilen.push([l.code,
-        a.bereich.map(b => BEREICHE.find(x => x.id === b)?.en || b).join(', '),
+        a.bereich.map(bereichName).join(', '),
         a.thema, a.angabe, TXT.anforderung[a.anforderung], a.textvorgabe || '', a.kurz,
         TXT.herkunft[a.herkunft], TXT.status[a.status], a.quelle?.dokument || '', a.quelle?.abschnitt || '', a.quelle?.link || '',
-        a.stand, stand.haekchen.has(a.id) ? 'ja' : 'nein']);
+        a.stand, stand.haekchen.has(a.id) ? 'yes' : 'no']);
     }
   }
   const csv = '﻿' + zeilen.map(z => z.map(v => `"${String(v).replace(/"/g, '""')}"`).join(';')).join('\r\n');
-  herunterladen(new Blob([csv], { type: 'text/csv;charset=utf-8' }), `labeling-checkliste-${heute()}.csv`);
+  herunterladen(new Blob([csv], { type: 'text/csv;charset=utf-8' }), `labeling-checklist-${heute()}.csv`);
 }
 
 function herunterladen(blob, name) {
@@ -842,7 +839,7 @@ function herunterladen(blob, name) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/* ---------- Arbeitsstand speichern / öffnen ---------- */
+/* ---------- Save / open working state ---------- */
 
 function arbeitsstandJson() {
   return {
@@ -863,10 +860,10 @@ function arbeitsstandJson() {
 
 async function speichern() {
   const inhalt = JSON.stringify(arbeitsstandJson(), null, 2);
-  const name = ui.dateiName || `labeling-arbeitsstand-${heute()}.json`;
+  const name = ui.dateiName || `labeling-working-state-${heute()}.json`;
   if (window.showSaveFilePicker) {
     try {
-      const handle = await window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Arbeitsstand (JSON)', accept: { 'application/json': ['.json'] } }] });
+      const handle = await window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Working state (JSON)', accept: { 'application/json': ['.json'] } }] });
       const w = await handle.createWritable();
       await w.write(inhalt); await w.close();
       ui.dateiName = handle.name;
@@ -874,7 +871,7 @@ async function speichern() {
       return;
     } catch (err) {
       if (err && err.name === 'AbortError') return;
-      // sonst auf normalen Download ausweichen
+      // otherwise fall back to a normal download
     }
   }
   herunterladen(new Blob([inhalt], { type: 'application/json' }), name);
@@ -889,7 +886,7 @@ function nachSpeichern() {
 }
 
 function oeffnen() {
-  if (ungespeichert && !confirm('Es gibt ungespeicherte Änderungen. Trotzdem einen anderen Arbeitsstand öffnen?')) return;
+  if (ungespeichert && !confirm('You have unsaved changes. Open another working state anyway?')) return;
   const input = $('#datei-input');
   input.value = '';
   input.click();
@@ -899,8 +896,8 @@ $('#datei-input').addEventListener('change', async e => {
   const datei = e.target.files[0];
   if (!datei) return;
   let j;
-  try { j = JSON.parse(await datei.text()); } catch { return zeigeDialog('<h2>Datei nicht lesbar</h2><p>Die Datei ist keine gültige JSON-Datei.</p>'); }
-  if (j.format !== 'labeling-info-arbeitsstand') return zeigeDialog('<h2>Falsches Dateiformat</h2><p>Die Datei ist kein Arbeitsstand dieses Tools.</p>');
+  try { j = JSON.parse(await datei.text()); } catch { return zeigeDialog('<h2>File cannot be read</h2><p>The file is not a valid JSON file.</p>'); }
+  if (j.format !== 'labeling-info-arbeitsstand') return zeigeDialog('<h2>Wrong file format</h2><p>The file is not a working state of this tool.</p>');
   ladeArbeitsstand(j, datei.name);
 });
 
@@ -925,9 +922,11 @@ function ladeArbeitsstand(j, dateiName) {
     verfahren: j.verfahren || 'DCP',
     bereiche: Array.isArray(j.bereiche) && j.bereiche.length ? j.bereiche : BEREICHE.map(b => b.id),
     laender: (j.laender || []).map(l => ({ code: l.code, abgabestatus: l.abgabestatus || '', datenstand_kennung: l.datenstand_kennung ?? null })),
-    packungsgruppen: (j.packungsgruppen || []).map(g => ({ name: g.name || 'Gruppe', laender: g.laender || [], nur_englisch: !!g.nur_englisch })),
+    packungsgruppen: (j.packungsgruppen || []).map(g => ({ name: g.name || 'Group', laender: g.laender || [], nur_englisch: !!g.nur_englisch })),
     haekchen: new Set([...haekchen].filter(id => alleIds.has(id)))
   };
+  const reihenfolge = LAENDER_ALLE.map(l => l.code);
+  stand.laender.sort((x, y) => reihenfolge.indexOf(x.code) - reihenfolge.indexOf(y.code));
   ui.dateiName = dateiName;
   ui.markiert = geaendert;
   ui.markiertLaender = new Set(abgleich.filter(x => !x.gleich && x.ids.length).map(x => x.code));
@@ -935,16 +934,16 @@ function ladeArbeitsstand(j, dateiName) {
   markiereUngespeichert(entfernt.length > 0);
 
   const geaenderteHaken = [...geaendert].filter(id => stand.haekchen.has(id));
-  const zeilen = abgleich.map(x => `<tr><td>${esc(landName(x.code))}</td><td class="klein">${esc(x.alt || '–')}</td><td class="klein">${esc(x.neu || '–')}</td>
-    <td>${x.gleich ? '<span class="ok">unverändert</span>' : `<span class="warn">${x.ids.length} Angabe(n) geändert</span>`}</td></tr>`).join('');
+  const zeilen = abgleich.map(x => `<tr><td><strong>${esc(x.code)}</strong></td><td class="klein">${esc(x.alt || '–')}</td><td class="klein">${esc(x.neu || '–')}</td>
+    <td>${x.gleich ? '<span class="ok">unchanged</span>' : `<span class="warn">${x.ids.length} item(s) changed</span>`}</td></tr>`).join('');
   const html = `
-    <h2>Arbeitsstand geöffnet</h2>
-    <p class="klein grau">${esc(dateiName)} · gespeichert am ${datum(j.gespeichert_am)}</p>
-    <h3>Abgleich mit dem aktuellen Datenstand</h3>
-    <div class="tabelle-wrap"><table><thead><tr><th>Land</th><th>Gespeichert</th><th>Aktuell</th><th>Ergebnis</th></tr></thead><tbody>${zeilen || '<tr><td colspan="4">Keine Länder</td></tr>'}</tbody></table></div>
-    ${entfernt.length ? `<div class="hinweis" style="margin-top:12px"><p>${entfernt.length} abgehakte Angabe(n) gibt es nicht mehr und wurden entfernt: ${entfernt.map(esc).join(', ')}</p></div>` : ''}
-    ${geaendert.size ? `<p style="margin-top:12px">Geänderte Angaben sind im Ergebnis orange umrandet.</p>` : '<p style="margin-top:12px" class="ok">Keine Änderungen seit dem Speichern.</p>'}
-    ${geaenderteHaken.length ? `<label class="chip an"><input type="checkbox" id="haken-zuruecksetzen" checked> Häkchen der ${geaenderteHaken.length} geänderten Angabe(n) zurücksetzen</label>` : ''}`;
+    <h2>Working state opened</h2>
+    <p class="klein grau">${esc(dateiName)} · saved on ${datum(j.gespeichert_am)}</p>
+    <h3>Comparison with the current data</h3>
+    <div class="tabelle-wrap"><table><thead><tr><th>Country</th><th>Saved</th><th>Current</th><th>Result</th></tr></thead><tbody>${zeilen || '<tr><td colspan="4">No countries</td></tr>'}</tbody></table></div>
+    ${entfernt.length ? `<div class="hinweis" style="margin-top:12px"><p>${entfernt.length} ticked item(s) no longer exist and were removed: ${entfernt.map(esc).join(', ')}</p></div>` : ''}
+    ${geaendert.size ? `<p style="margin-top:12px">Changed items are outlined in orange in the results.</p>` : '<p style="margin-top:12px" class="ok">No changes since saving.</p>'}
+    ${geaenderteHaken.length ? `<label class="chip an"><input type="checkbox" id="haken-zuruecksetzen" checked> Clear the ticks of the ${geaenderteHaken.length} changed item(s)</label>` : ''}`;
   zeigeDialog(html, () => {
     const box = document.getElementById('haken-zuruecksetzen');
     if (box && box.checked) {
@@ -970,7 +969,7 @@ document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); speichern(); }
 });
 
-/* ---------- Daten laden ---------- */
+/* ---------- Load data ---------- */
 
 async function ladeJson(pfad) {
   const r = await fetch(pfad, { cache: 'no-cache' });
@@ -983,7 +982,7 @@ async function start() {
     const uebersicht = await ladeJson('daten/laender.json');
     daten.uebersicht = uebersicht.laender || [];
     const ergebnisse = await Promise.allSettled(daten.uebersicht.map(l => ladeJson('daten/' + l.datei)));
-    ergebnisse.forEach((r, i) => {
+    ergebnisse.forEach(r => {
       if (r.status === 'fulfilled') daten.laender.set(r.value.land.code, r.value);
       else daten.fehler.push(String(r.reason?.message || r.reason));
     });
@@ -995,7 +994,7 @@ async function start() {
   if (allgemein.status === 'fulfilled') daten.allgemein = allgemein.value; else daten.fehler.push(String(allgemein.reason?.message || allgemein.reason));
 
   if (location.protocol === 'file:' && daten.laender.size === 0) {
-    $('#inhalt').innerHTML = `<div class="hinweis"><p>Die Seite muss über GitHub Pages (oder einen Webserver) geöffnet werden – direkt als Datei kann der Browser die Daten nicht laden.</p></div>`;
+    $('#inhalt').innerHTML = `<div class="hinweis"><p>Please open this page via GitHub Pages (or a web server). When opened directly as a file, the browser cannot load the data.</p></div>`;
     return;
   }
   const { view, param } = aktuelleView();
