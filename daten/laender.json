@@ -35,6 +35,46 @@
       "gruppen": [],
       "datei": "laender/UK.json",
       "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "DK",
+      "name": "Dänemark",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/DK.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "FI",
+      "name": "Finnland",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/FI.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "IS",
+      "name": "Island",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/IS.json",
+      "zuletzt_aktualisiert": "2026-12-15"
+    },
+    {
+      "code": "SE",
+      "name": "Schweden",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/SE.json",
+      "zuletzt_aktualisiert": "2026-12-15"
     }
   ]
 }

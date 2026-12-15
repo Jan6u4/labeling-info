@@ -1,0 +1,264 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "SE",
+    "name": "Schweden",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Nordics"
+    ],
+    "behoerde": "Läkemedelsverket",
+    "sprachen": [
+      "sv"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+  },
+  "angaben": [
+    {
+      "id": "SE-preis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Price, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-erstattung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Erstattungsbedingungen",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Erstattungsbedingungen auf der Packung nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Reimbursement, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-abgabestatus",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Abgabestatus",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Abgabestatus zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Legal Status, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-vnr",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordische Artikelnummer (Vnr)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
+      "details": "Ausnahmen: Radiopharmaka und homöopathische Arzneimittel.",
+      "textvorgabe": "Vnr XX XX XX",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Identification and Authenticity, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-ean",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EAN-Code (Barcode)",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "EAN-Code (Barcode) zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Identification and Authenticity, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-pl-fahrtuechtigkeit",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text zur Verkehrstüchtigkeit (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Für Arzneimittel, die die Verkehrstüchtigkeit beeinträchtigen können: Pflichttext unter „Verkehrstüchtigkeit und Fähigkeit zum Bedienen von Maschinen“.",
+      "details": "Empfehlung: als eigener Absatz.",
+      "textvorgabe": "Du är själv ansvarig för att bedöma om du är i kondition att framföra motorfordon eller utföra arbeten som kräver skärpt uppmärksamhet. En av faktorerna som kan påverka din förmåga i dessa avseenden är användning av läkemedel på grund av deras effekter och/eller biverkningar. Beskrivning av dessa effekter och biverkningar finns i andra avsnitt. Läs därför all information i denna bipacksedel för vägledning. Diskutera med din läkare eller apotekspersonal om du är osäker.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Additional Requirements for the Package Leaflet, S. 64",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-pl-ueberdosierung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text bei Überdosierung mit Giftnotruf (Abschnitt 3)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“ (Giftinformationscentralen, Tel. 112).",
+      "details": "Empfehlung: als eigener Absatz.",
+      "textvorgabe": "Om du fått i dig för stor mängd läkemedel eller om t.ex. ett barn fått i sig läkemedlet av misstag kontakta omedelbart läkare, sjukhus eller Giftinformationscentralen (tel. 112) för bedömning av risken samt rådgivning.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Additional Requirements for the Package Leaflet, S. 64–65",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=64"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "SE-otc-anpassung",
+      "thema": "Blue Box – OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nationale Anpassung bei OTC-Status",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "besonderheit",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "kurz": "Bei abweichendem Abgabestatus (OTC) dürfen national Angaben zu Indikationen, Dosierung und wichtigen Warnhinweisen ergänzt oder gestrichen werden.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Sweden (SE) – Additional Requirements regarding OTC for the Package Leaflet and Labelling, S. 65",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=65"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    }
+  ]
+}

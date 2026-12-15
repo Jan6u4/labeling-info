@@ -1,0 +1,295 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "FI",
+    "name": "Finnland",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Nordics"
+    ],
+    "behoerde": "Fimea",
+    "sprachen": [
+      "fi",
+      "sv"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+  },
+  "angaben": [
+    {
+      "id": "FI-preis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Price, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-erstattung",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Erstattungsbedingungen",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Erstattungsbedingungen auf der Packung zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Reimbursement, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-otc-hinweis",
+      "thema": "Blue Box – Kennzeichnung",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hinweis „nicht verschreibungspflichtig“",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Äußere Umhüllung von OTC-Arzneimitteln muss den Hinweis tragen.",
+      "details": "Andere Angaben zum Abgabestatus sind zulässig, aber nicht gefordert.",
+      "textvorgabe": "Itsehoitolääke / Receptfritt läkemedel",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Legal Status, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-vnr",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordische Artikelnummer (Vnr)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
+      "details": "Ausnahmen: Radiopharmaka, homöopathische Arzneimittel und Notfallpackungen (emergency packages).",
+      "textvorgabe": "Vnr XX XX XX",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Identification and Authenticity, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-ean",
+      "thema": "Blue Box – Identifikation",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EAN-Code (Barcode)",
+      "anforderung": "nicht_gefordert",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "kurz": "EAN-Code (Barcode) zulässig, aber nicht gefordert.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Identification and Authenticity, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-brennbar",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warnsymbol „entzündlich“",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Arzneimittel mit entzündlichen Bestandteilen müssen das internationale Warnsymbol tragen.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Symbols and Pictograms, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-warndreieck",
+      "thema": "Blue Box – Symbole",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "einmal_fuer_alle",
+      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
+      "details": "Gilt nicht für Arzneimittel ausschließlich zur Anwendung im Krankenhaus. Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge mindestens 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Symbols and Pictograms, S. 17",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-pl-fahrtuechtigkeit",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text zur Verkehrstüchtigkeit (Abschnitt 2)",
+      "anforderung": "pflicht",
+      "kategorie": "besonderheit",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "In einer mit Schweden gemeinsamen Packungsbeilage, wenn Schweden den Text verlangt; sonst freiwillig.",
+      "details": "Unter der Zwischenüberschrift „Verkehrstüchtigkeit und Fähigkeit zum Bedienen von Maschinen“. Empfehlung: als eigener Absatz.",
+      "textvorgabe": "FI: On omalla vastuullasi arvioida, pystytkö kuljettamaan moottoriajoneuvoa tai suorittamaan erityistä tarkkaavaisuutta vaativia tehtäviä. Lääkkeiden vaikutukset ja haittavaikutukset voivat osaltaan vaikuttaa kykyysi suoriutua näistä tehtävistä. Lääkkeen vaikutuksia ja haittavaikutuksia on kuvattu muissa kappaleissa. Lue koko pakkausseloste opastukseksesi. Keskustele lääkärin tai apteekkihenkilökunnan kanssa, jos olet epävarma.\nSV: Du är själv ansvarig för att bedöma om du är i kondition att framföra motorfordon eller utföra arbeten som kräver skärpt uppmärksamhet. En av faktorerna som kan påverka din förmåga i dessa avseenden är användning av läkemedel på grund av deras effekter och/eller biverkningar. Beskrivning av dessa effekter och biverkningar finns i andra avsnitt. Läs därför all information i denna bipacksedel för vägledning. Diskutera med din läkare eller apotekspersonal om du är osäker.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Additional Requirements for the Package Leaflet – Section 2, S. 17–18",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-pl-ueberdosierung",
+      "thema": "Blue Box – Packungsbeilage",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Text bei Überdosierung mit Giftnotruf (Abschnitt 3)",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“ (Giftinformationszentrum 0800 147 111).",
+      "details": "Text in „< >“ nur bei gemeinsamer Packungsbeilage mit Schweden (im finnischen Teil nicht nötig). Empfehlung: als eigener Absatz.",
+      "textvorgabe": "FI: Jos olet ottanut liian suuren lääkeannoksen tai vaikkapa lapsi on ottanut lääkettä vahingossa, ota aina yhteyttä lääkäriin, sairaalaan tai Myrkytystietokeskukseen (puh. 0800 147 111) riskien arvioimiseksi ja lisäohjeiden saamiseksi.\nSV: Om du fått i dig för stor mängd läkemedel eller om t.ex. ett barn fått i sig läkemedlet av misstag kontakta läkare, sjukhus eller Giftinformationscentralen (tel. <112 i Sverige,> 0800 147 111 <i Finland>) för bedömning av risken samt rådgivning.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
+        "abschnitt": "Finland (FI) – Additional Requirements for the Package Leaflet – Section 3, S. 18",
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=18"
+      },
+      "stand": "2026-10",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "belegt"
+    }
+  ]
+}
