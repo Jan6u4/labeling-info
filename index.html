@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Labeling-Info (EU)</title>
-  <meta name="description" content="Orientierungshilfe zu nationalen Angaben auf Packung und Packungsbeilage (EU/EWR, CH, UK).">
+  <meta name="description" content="Guidance on national labelling requirements for packaging and package leaflets (EU/EEA, CH, UK).">
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="assets/app.css">
@@ -13,34 +13,34 @@
   <header class="kopf">
     <div class="kopf-innen">
       <a class="marke" href="#/einstellungen">Labeling-Info <span>EU</span></a>
-      <nav class="nav" id="nav" aria-label="Hauptnavigation">
-        <a href="#/einstellungen" data-view="einstellungen">Einstellungen</a>
-        <a href="#/ergebnis" data-view="ergebnis">Ergebnis</a>
-        <a href="#/vergleich" data-view="vergleich">Ländervergleich</a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#/einstellungen" data-view="einstellungen">Settings</a>
+        <a href="#/ergebnis" data-view="ergebnis">Results</a>
+        <a href="#/vergleich" data-view="vergleich">Comparison</a>
         <a href="#/multipack" data-view="multipack">Multipack</a>
-        <a href="#/lexikon" data-view="lexikon">Länderlexikon</a>
+        <a href="#/lexikon" data-view="lexikon">Countries</a>
         <a href="#/news" data-view="news">News</a>
-        <a href="#/allgemein" data-view="allgemein" title="Allgemeine Informationen">Allgemeines</a>
-        <a href="#/pflege" data-view="pflege">Pflege</a>
+        <a href="#/allgemein" data-view="allgemein" title="General information">General</a>
+        <a href="#/pflege" data-view="pflege">Maintenance</a>
       </nav>
       <div class="datei-aktionen">
-        <span class="ungespeichert" id="ungespeichert" hidden title="Ungespeicherte Änderungen – bitte speichern">Nicht gespeichert</span>
-        <button class="knopf" id="btn-oeffnen" type="button" title="Gespeicherten Arbeitsstand öffnen">Öffnen</button>
-        <button class="knopf primaer" id="btn-speichern" type="button" title="Arbeitsstand als Datei speichern">Speichern</button>
+        <span class="ungespeichert" id="ungespeichert" hidden title="Unsaved changes – please save">Not saved</span>
+        <button class="knopf" id="btn-oeffnen" type="button" title="Open a saved working state">Open</button>
+        <button class="knopf primaer" id="btn-speichern" type="button" title="Save the working state as a file">Save</button>
         <input type="file" id="datei-input" accept=".json,application/json" hidden>
       </div>
     </div>
   </header>
 
   <main id="inhalt" tabindex="-1">
-    <p class="grau">Daten werden geladen …</p>
+    <p class="grau">Loading data …</p>
   </main>
 
   <footer class="fuss">
-    <p><strong>Orientierungshilfe, maßgeblich sind die Originalquellen.</strong>
-      Jede Angabe nennt ihre Quelle mit Link und Stand.</p>
-    <p class="nicht-drucken">Der Arbeitsstand wird nicht im Browser gespeichert. Mit <em>Speichern</em> sichern Sie ihn als Datei
-      (z. B. auf SharePoint oder OneDrive) und laden ihn mit <em>Öffnen</em> wieder.</p>
+    <p><strong>For orientation only – the original sources are authoritative.</strong>
+      Every item shows its source with a link and date.</p>
+    <p class="nicht-drucken">Your working state is not stored in the browser. Use <em>Save</em> to keep it as a file
+      (e.g. on SharePoint or OneDrive) and <em>Open</em> to load it again.</p>
   </footer>
 
   <dialog id="dialog"></dialog>
