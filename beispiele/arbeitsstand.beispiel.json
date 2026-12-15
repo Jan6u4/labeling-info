@@ -3,11 +3,11 @@
   "format_version": 1,
   "gespeichert_am": "2026-12-15T12:00:00+01:00",
   "verfahren": "DCP",
-  "rms": "AT",
-  "packmittel": [
-    "aeussere_umhuellung",
+  "bereiche": [
+    "smpc",
+    "packungsbeilage",
     "primaerpackmittel",
-    "packungsbeilage"
+    "aeussere_umhuellung"
   ],
   "laender": [
     {

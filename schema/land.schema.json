@@ -84,7 +84,7 @@
         "required": [
           "id",
           "thema",
-          "packmittel",
+          "bereich",
           "angabe",
           "anforderung",
           "kurz",
@@ -103,16 +103,18 @@
           "thema": {
             "type": "string"
           },
-          "packmittel": {
+          "bereich": {
             "type": "array",
             "items": {
               "enum": [
-                "aeussere_umhuellung",
+                "smpc",
+                "packungsbeilage",
                 "primaerpackmittel",
-                "packungsbeilage"
+                "aeussere_umhuellung"
               ]
             },
-            "minItems": 1
+            "minItems": 1,
+            "description": "SmPC, Packungsbeilage (PL), Primärpackmittel (inner packaging), äußere Umhüllung (outer packaging)"
           },
           "angabe": {
             "type": "string"

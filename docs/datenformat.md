@@ -12,7 +12,7 @@ Jede **Angabe** hat eine feste `id` (z. B. `NO-vnr`), die nie geändert wird. Wi
 
 | Feld | Bedeutung |
 |---|---|
-| `thema`, `angabe`, `packmittel` | Worum geht es, auf welchem Packmittel (`aeussere_umhuellung`, `primaerpackmittel`, `packungsbeilage`) |
+| `thema`, `angabe`, `bereich` | Worum geht es und wo steht es: `smpc` (SmPC), `packungsbeilage` (PL), `primaerpackmittel` (inner packaging), `aeussere_umhuellung` (outer packaging) |
 | `anforderung` | `pflicht` · `nicht_gefordert` · `nicht_erwuenscht` |
 | `kategorie` | `eu_standard` · `nationale_vorgabe` · `besonderheit` · `offen` |
 | `verfahren`, `abgabestatus` | Wofür die Angabe gilt (`NP`, `MRP`, `DCP`, `CP` bzw. `rx`, `otc`); `null` = gilt immer |
@@ -31,7 +31,7 @@ Inkrafttreten, Übergangsfrist, Quelle und Verweis auf Angaben im Lexikon (`lexi
 ## Arbeitsstand-Datei
 
 Wird nur lokal gespeichert (z. B. SharePoint/OneDrive), nie im Repo. Enthält bewusst **keine
-fallbezogenen Angaben** (keine Bezeichnung, keine Notizen), nur: Verfahren, RMS, Packmittel,
+fallbezogenen Angaben** (keine Bezeichnung, keine Notizen), nur: Verfahren, Bereiche (SmPC, PL, inner/outer packaging),
 Länder mit Abgabestatus und Datenstand-Kennung, Packungsgruppen und die IDs der abgehakten Angaben.
 Beispiel: `beispiele/arbeitsstand.beispiel.json`.
 
