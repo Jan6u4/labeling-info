@@ -17,7 +17,7 @@
     {
       "id": "CH-braille-name",
       "thema": "Braille",
-      "packmittel": [
+      "bereich": [
         "aeussere_umhuellung"
       ],
       "angabe": "Name in Braille",

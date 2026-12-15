@@ -29,20 +29,14 @@
         "CP"
       ]
     },
-    "rms": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "pattern": "^[A-Z]{2}$"
-    },
-    "packmittel": {
+    "bereiche": {
       "type": "array",
       "items": {
         "enum": [
-          "aeussere_umhuellung",
+          "smpc",
+          "packungsbeilage",
           "primaerpackmittel",
-          "packungsbeilage"
+          "aeussere_umhuellung"
         ]
       }
     },
