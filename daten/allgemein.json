@@ -1,0 +1,139 @@
+{
+  "format": "labeling-info-allgemein",
+  "format_version": 1,
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "Erster Entwurf aus dem Konzept; Links und Inhalte noch gemeinsam zu prüfen"
+  },
+  "abschnitte": [
+    {
+      "id": "allg-rl-2001-83",
+      "titel": "Richtlinie 2001/83/EG – Titel V (Etikettierung und Packungsbeilage)",
+      "kurz": "Rechtsgrundlage für die Angaben auf äußerer Umhüllung, Primärpackmittel und in der Packungsbeilage.",
+      "punkte": [
+        "Art. 54: Angaben auf der äußeren Umhüllung (bzw. dem Primärpackmittel, wenn es keine äußere Umhüllung gibt)",
+        "Art. 55: Mindestangaben auf Blisterpackungen und kleinen Primärpackmitteln",
+        "Art. 56a: Name des Arzneimittels in Braille auf der äußeren Umhüllung",
+        "Art. 57: Nationale Zusatzangaben (Preis, Erstattung, Abgabestatus, Identifikation/Echtheit) – Grundlage der Blue Box",
+        "Art. 59: Inhalt und Reihenfolge der Packungsbeilage",
+        "Art. 62: Symbole und Piktogramme",
+        "Art. 63: Sprache(n) der Angaben"
+      ],
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Richtlinie 2001/83/EG (konsolidierte Fassung)",
+        "abschnitt": "Titel V, Art. 54–69",
+        "link": "https://eur-lex.europa.eu/eli/dir/2001/83/oj"
+      },
+      "stand": "2026-12",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "allg-blue-box",
+      "titel": "CMDh Blue-box requirements",
+      "kurz": "Übersicht der nationalen Zusatzangaben je Land (Art. 57) für NP, MRP und DCP. Für zentral zugelassene Arzneimittel (CP) gilt stattdessen die Packaging-Guideline der EU-Kommission.",
+      "punkte": [
+        "Aktuelle Fassung: Rev. 28, gültig ab Oktober 2026",
+        "Grundlage der Länderangaben in diesem Tool"
+      ],
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012, Rev. 28, Oktober 2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf"
+      },
+      "stand": "2026-10",
+      "status": "belegt"
+    },
+    {
+      "id": "allg-qrd",
+      "titel": "QRD-Templates inkl. Appendix V",
+      "kurz": "Vorlagen für SmPC, Etikettierung und Packungsbeilage in allen Amtssprachen. Appendix V listet die nationalen Meldesysteme für Nebenwirkungen.",
+      "punkte": [],
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA – Product information templates (QRD)",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/product-information-templates-human"
+      },
+      "stand": "2026-12",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "allg-readability",
+      "titel": "Readability Guideline",
+      "kurz": "Leitlinie der EU-Kommission zur Lesbarkeit von Etikettierung und Packungsbeilage (Schriftgröße, Gestaltung, Lesbarkeitstest).",
+      "punkte": [],
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline on the readability of the labelling and package leaflet (EudraLex Vol. 2C)",
+        "abschnitt": null,
+        "link": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-2_en"
+      },
+      "stand": "2009-01",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "allg-safety-features",
+      "titel": "Sicherheitsmerkmale (Fälschungsschutz)",
+      "kurz": "Individuelles Erkennungsmerkmal (Unique Identifier, 2D-Data-Matrix-Code) und Vorrichtung gegen Manipulation (ATD) auf der äußeren Umhüllung.",
+      "punkte": [
+        "Gilt grundsätzlich für verschreibungspflichtige Arzneimittel; Ausnahmen in Anhang I und II der Verordnung",
+        "Nationale Besonderheiten siehe Länderlexikon"
+      ],
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Delegierte Verordnung (EU) 2016/161",
+        "abschnitt": null,
+        "link": "https://eur-lex.europa.eu/eli/reg_del/2016/161/oj"
+      },
+      "stand": "2016-02",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "allg-multilingual",
+      "titel": "Mehrländerpackungen (Multilingual Packs)",
+      "kurz": "Eine Packung für mehrere Länder. Gemeinsame Angaben stehen einmal, länderspezifische Angaben (z. B. Zulassungsnummer, Abgabestatus) je Land in einem eigenen Feld.",
+      "punkte": [
+        "Siehe Ansicht „Multipack“ für die Prüfung einer Ländergruppe"
+      ],
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh – Leitlinie zu Mehrländerpackungen (Fundstelle noch zu ergänzen)",
+        "abschnitt": null,
+        "link": null
+      },
+      "stand": "2026-12",
+      "status": "platzhalter"
+    },
+    {
+      "id": "allg-excipients",
+      "titel": "Hilfsstoffe in Etikettierung und Packungsbeilage (Excipients-Annex)",
+      "kurz": "Anhang zur Leitlinie der EU-Kommission: welche Hilfsstoffe mit welchem Warnhinweis anzugeben sind.",
+      "punkte": [],
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Annex to the European Commission guideline on 'Excipients in the labelling and package leaflet of medicinal products for human use'",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/excipients-labelling"
+      },
+      "stand": "2026-12",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "allg-ausblick-pharmapaket",
+      "titel": "Ausblick: EU-Pharmapaket und elektronische Produktinformation (ePI)",
+      "kurz": "Die Reform des EU-Arzneimittelrechts sieht u. a. die elektronische Packungsbeilage vor. Stand des Gesetzgebungsverfahrens und Übergangsfristen noch zu prüfen.",
+      "punkte": [],
+      "herkunft": "authority_notice",
+      "quelle": {
+        "dokument": "EU-Kommission – Reform der EU-Arzneimittelgesetzgebung",
+        "abschnitt": null,
+        "link": "https://health.ec.europa.eu/medicinal-products/pharmaceutical-strategy-europe/reform-eu-pharmaceutical-legislation_en"
+      },
+      "stand": "2026-12",
+      "status": "zu_pruefen"
+    }
+  ]
+}
