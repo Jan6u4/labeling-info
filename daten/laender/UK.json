@@ -1,0 +1,45 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "UK",
+    "name": "Vereinigtes Königreich",
+    "region": "Nicht EU/EWR",
+    "gruppen": [],
+    "behoerde": "MHRA"
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "MHRA, Windsor Framework"
+  },
+  "angaben": [
+    {
+      "id": "UK-uk-only",
+      "thema": "Blue Box",
+      "packmittel": [
+        "aeussere_umhuellung",
+        "primaerpackmittel"
+      ],
+      "angabe": "Kennzeichnung „UK Only“",
+      "anforderung": "pflicht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Seit 01.01.2025 „UK Only“ auf allen Packungen für den britischen Markt (Windsor Framework).",
+      "details": "Packmittel-Zuordnung bitte prüfen.",
+      "textvorgabe": "UK Only",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MHRA, Windsor Framework",
+        "abschnitt": null,
+        "link": null
+      },
+      "stand": "2025-01-01",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "zu_pruefen"
+    }
+  ]
+}

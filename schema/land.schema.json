@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Länderdatei (daten/laender/XX.json)",
+  "type": "object",
+  "required": [
+    "format",
+    "format_version",
+    "land",
+    "datenstand",
+    "angaben"
+  ],
+  "properties": {
+    "format": {
+      "const": "labeling-info-land"
+    },
+    "format_version": {
+      "const": 1
+    },
+    "land": {
+      "type": "object",
+      "required": [
+        "code",
+        "name",
+        "region"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "region": {
+          "enum": [
+            "EU/EWR",
+            "Nicht EU/EWR"
+          ]
+        },
+        "gruppen": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "behoerde": {
+          "type": "string"
+        },
+        "sprachen": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "datenstand": {
+      "type": "object",
+      "required": [
+        "kennung",
+        "zuletzt_aktualisiert"
+      ],
+      "properties": {
+        "kennung": {
+          "type": "string"
+        },
+        "zuletzt_aktualisiert": {
+          "type": "string",
+          "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+          "description": "JJJJ, JJJJ-MM oder JJJJ-MM-TT"
+        },
+        "basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "angaben": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "thema",
+          "packmittel",
+          "angabe",
+          "anforderung",
+          "kurz",
+          "herkunft",
+          "quelle",
+          "stand",
+          "geaendert_am",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}-[a-z0-9-]+$",
+            "description": "Feste ID, nie ändern"
+          },
+          "thema": {
+            "type": "string"
+          },
+          "packmittel": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "aeussere_umhuellung",
+                "primaerpackmittel",
+                "packungsbeilage"
+              ]
+            },
+            "minItems": 1
+          },
+          "angabe": {
+            "type": "string"
+          },
+          "anforderung": {
+            "enum": [
+              "pflicht",
+              "nicht_gefordert",
+              "nicht_erwuenscht"
+            ]
+          },
+          "kategorie": {
+            "enum": [
+              "eu_standard",
+              "nationale_vorgabe",
+              "besonderheit",
+              "offen"
+            ]
+          },
+          "verfahren": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "enum": [
+                "NP",
+                "MRP",
+                "DCP",
+                "CP"
+              ]
+            },
+            "description": "null = alle Verfahren"
+          },
+          "abgabestatus": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "enum": [
+                "rx",
+                "otc"
+              ]
+            },
+            "description": "null = jeder Abgabestatus"
+          },
+          "multipack": {
+            "enum": [
+              "einmal_fuer_alle",
+              "je_land"
+            ]
+          },
+          "kurz": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string"
+          },
+          "textvorgabe": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "herkunft": {
+            "enum": [
+              "legislation",
+              "authority_guidance",
+              "authority_notice",
+              "experience"
+            ]
+          },
+          "quelle": {
+            "type": "object",
+            "required": [
+              "dokument"
+            ],
+            "properties": {
+              "dokument": {
+                "type": "string"
+              },
+              "abschnitt": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "link": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              }
+            },
+            "additionalProperties": false
+          },
+          "stand": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "JJJJ, JJJJ-MM oder JJJJ-MM-TT"
+          },
+          "zuletzt_geprueft": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "JJJJ, JJJJ-MM oder JJJJ-MM-TT"
+          },
+          "geaendert_am": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "JJJJ, JJJJ-MM oder JJJJ-MM-TT"
+          },
+          "status": {
+            "enum": [
+              "belegt",
+              "zu_pruefen",
+              "platzhalter"
+            ]
+          },
+          "bestaetigt": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "nur bei Experience: Monat/Jahr der letzten Bestätigung"
+          },
+          "kontext": {
+            "type": "string",
+            "description": "nur bei Experience, ohne Fallbezug"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

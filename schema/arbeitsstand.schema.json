@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Arbeitsstand-Datei (lokal gespeichert, nie im Repo)",
+  "description": "Enthält bewusst keine fallbezogenen Angaben (keine Bezeichnung, keine Notizen).",
+  "type": "object",
+  "required": [
+    "format",
+    "format_version",
+    "verfahren",
+    "laender",
+    "haekchen"
+  ],
+  "properties": {
+    "format": {
+      "const": "labeling-info-arbeitsstand"
+    },
+    "format_version": {
+      "const": 1
+    },
+    "gespeichert_am": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verfahren": {
+      "enum": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ]
+    },
+    "rms": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Z]{2}$"
+    },
+    "packmittel": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "aeussere_umhuellung",
+          "primaerpackmittel",
+          "packungsbeilage"
+        ]
+      }
+    },
+    "laender": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "datenstand_kennung"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "abgabestatus": {
+            "enum": [
+              "rx",
+              "otc"
+            ]
+          },
+          "datenstand_kennung": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "packungsgruppen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "laender"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "laender": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          },
+          "nur_englisch": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "haekchen": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs der abgehakten Angaben"
+    }
+  },
+  "additionalProperties": false
+}

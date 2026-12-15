@@ -1,0 +1,41 @@
+{
+  "format": "labeling-info-arbeitsstand",
+  "format_version": 1,
+  "gespeichert_am": "2026-12-15T12:00:00+01:00",
+  "verfahren": "DCP",
+  "rms": "AT",
+  "packmittel": [
+    "aeussere_umhuellung",
+    "primaerpackmittel",
+    "packungsbeilage"
+  ],
+  "laender": [
+    {
+      "code": "AT",
+      "abgabestatus": "rx",
+      "datenstand_kennung": "2026-12-15a"
+    },
+    {
+      "code": "NO",
+      "abgabestatus": "otc",
+      "datenstand_kennung": "2026-12-15a"
+    }
+  ],
+  "packungsgruppen": [
+    {
+      "name": "Nordics",
+      "laender": [
+        "NO",
+        "SE",
+        "DK",
+        "FI",
+        "IS"
+      ],
+      "nur_englisch": false
+    }
+  ],
+  "haekchen": [
+    "NO-vnr",
+    "AT-preis"
+  ]
+}

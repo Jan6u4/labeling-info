@@ -1,0 +1,47 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "AT",
+    "name": "Österreich",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-15a",
+    "zuletzt_aktualisiert": "2026-12-15",
+    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Fassung gültig ab Oktober 2026 – Abgleich noch offen"
+  },
+  "angaben": [
+    {
+      "id": "AT-preis",
+      "thema": "Blue Box",
+      "packmittel": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Preis",
+      "anforderung": "nicht_erwuenscht",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preis auf der Packung nicht erwünscht.",
+      "details": "",
+      "textvorgabe": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Blue-box requirements, Rev. 1 (2013)",
+        "abschnitt": "Austria",
+        "link": null
+      },
+      "stand": "2013",
+      "zuletzt_geprueft": "2026-12-15",
+      "geaendert_am": "2026-12-15",
+      "status": "zu_pruefen"
+    }
+  ]
+}
