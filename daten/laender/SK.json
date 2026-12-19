@@ -1,0 +1,899 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "SK",
+    "name": "Slowakei",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/SK.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "SK-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Authority: Štátny ústav pre kontrolu liečiv (ŠÚKL, State Institute for Drug Control), Kvetná 11, 825 08 Bratislava. Labelling: Act § 61; leaflet: § 62; changes and sell-off: § 55; supply classification: § 51.",
+      "details": "Guidelines listed by ŠÚKL as current: MP 150/2026 (translations), MP 140/2021 (mock-ups), MP 135/2020 (SK as RMS), MP 149/2025 (fees via eKolok). Also relevant: MP 141/2021 (exemptions) and MP 112/2026 (expiry relabelling). Contact: registracia@sukl.sk.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act §§ 51, 55, 61, 62 ; list of guidelines",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/dokumenty/pre-odbornikov-a-firmy/dokumenty-registracia-humannych-liekov/metodicke-pokyny"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Slovak language, other languages, exemptions",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer and inner pack in the state language (Slovak). Other languages are allowed in addition if the content is identical (§ 61(18), § 62(6)). ŠÚKL may grant exemptions if the product is not dispensed to the patient, for orphan products, for availability problems and in unexpected situations (§ 61(8), § 62(9)).",
+      "details": "Low-volume rule, § 61(5): if fewer than 1,000 packs are used per calendar year, packs in another language are allowed without an exemption; every delivery must be notified to ŠÚKL (form TL SV OPK 016). A Slovak leaflet must accompany each foreign-language pack (§ 62(14)). Above 1,000 packs: exemption application; ŠÚKL gives its opinion within 30 calendar days.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1), (5), (8), (18), § 62(6), (9), (14), p. 108–114 ; MP 141/2021 v1, p. 2–3 ; form TL SV OPK 016",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/MP_141-2021______VYNIMKY_Z_UVADZANIA_UDAJOVNA_VONKAJSOM_AJ_VNUTORNOM_OBALE_LIEKOV_ALEBO_Z_UVADZANIA_UDAJOV_V_STATNOM_JAZYKU_NA_OBALE_ALEBO__V_PIL“.pdf",
+        "https://www.sukl.sk/buxus/docs/TL_SV_OPK_016_Informacia_o_dovoze_lieku_v_inom_jazyku.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-languages-translations",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Quality and timing of Slovak texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP new authorisations, renewals and type II: Slovak texts within 7 calendar days after approval/end of procedure. IA, IB and ZP: English and Slovak texts at the start. CP: 5 days after the CHMP opinion; ŠÚKL checks within 14 days.",
+      "details": "New MRP/DCP texts go to translations-mrp-dcp@sukl.sk; texts for variations go directly to the coordinator of the variation. Every change against the approved Slovak text must be tracked, also typo corrections. Translator: native Slovak speaker with medical knowledge; no machine translation. Format: Times New Roman 11 pt; labelling text separately per strength. Unacceptable quality of a new CP text: returned within 3 days. An older ŠÚKL FAQ still says 5 days after DCP; MP 150/2026 is the newer document.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MP 150/2026 v2 (27.04.2026), p. 5–9, 11–13 ; FAQ",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/buxus/docs/MP%20150-2026%20Metodický%20pokyn%20na%20predkladanie%20kvalitných%20prekladov%20informácie%20o%20lieku.pdf"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/prehlad-zakladnych-informacii/najcastejsie-otazky-tykajuce-sa-registracie-liekov"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-languages-headers",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Header line on approved texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Since 1 June 2026 the header of SmPC, PL and labelling texts uses new wording, on every page, Times New Roman 9 pt.",
+      "details": "A missing header is listed by ŠÚKL among the most frequent errors (MP 150/2026, p. 14).",
+      "textvorgabe": "\"Schválený text k rozhodnutiu o registrácii, ev. č.: 20YY/XXXXX-REG\" (new MA); \"Schválený text k rozhodnutiu o predĺžení platnosti registrácie, ev. č.: …-PRE\" (renewal); \"Schválený text k rozhodnutiu o prevode registrácie, ev. č.: …-TR\" (transfer); \"Schválený text k rozhodnutiu o zmene v registrácii, ev. č.: …-ZME\" (type II); \"Príloha č. X potvrdenia o prijatí zmeny, ev. č.: …-ZIA / -ZIB / -ZP\" (IA / IB / Art. 61(3))",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ŠÚKL notice 31.03.2026",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy/usmernenie-k-uvadzaniu-hlaviciek-na-textoch-spc-pil-obl"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Price is optional on the outer pack (\"may\"). Not required.",
+      "details": "The blue box document confirms: no requirement.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(9), p. 110 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=110"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are optional on the outer pack. Not required.",
+      "details": "The blue box document confirms: no requirement.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(9), p. 110 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=110"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Supply classification",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The supply classification is mandatory on the outer and inner pack (§ 61(1)(n)); it is part of the blue box.",
+      "details": "Pack sentences from the blue box document (section 14 of the labelling). The Act defines the four categories (§ 51) and requires the classification on the pack, but fixes no sentence. Difference: ŠÚKL's 2012 training slides show another sentence for non-prescription products (\"Výdaj lieku, ktorý nie je viazaný na lekársky predpis.\") and say that the status is not required for CP products; the blue box document of 2026 makes no such exception. Use the 2026 wording. The document also suggests a blue box in the leaflet with the legal status and the approved OTC indications and dosage if the status differs between Member States.",
+      "textvorgabe": "\"Výdaj lieku je viazaný na lekársky predpis.\" (prescription) ; \"Výdaj lieku nie je viazaný na lekársky predpis.\" (without prescription) ; \"Výdaj lieku je viazaný na osobitné tlačivo so šikmým modrým pruhom.\" (special form with diagonal blue stripe: narcotics/psychotropics group II) ; \"Výdaj lieku je viazaný na lekársky predpis s obmedzením predpisovania.\" (restricted prescription)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 51(1)–(5), p. 89–90, § 61(1)(n), p. 108 ; MP 140/2021, p. 7 ; ŠÚKL slides \"QRD\", March 2012, p. 31, 33 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=89"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=7",
+        "https://www.sukl.sk/buxus/docs/QRD.pdf#page=31",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Registration number, GTIN/EAN, ŠÚKL code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Registration number on the pack (§ 61(1)(l)). GTIN if the product is marked with it (§ 61(1)(p)); the EAN is in the blue box unless the product code is already in the unique identifier.",
+      "details": "The blue box document says the same: GTIN (bar code) required if the product is labelled with it. ŠÚKL assigns a ŠÚKL code to every pack (reported in databases and reports). Neither § 61 nor the blue box list of MP 140/2021 requires this code on the pack. No national number was found as a mandatory element of the Data Matrix.",
+      "textvorgabe": null,
+      "symbol": "EAN barcode or 2D Data Matrix",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1)(l), (p), p. 108 ; MP 140/2021, p. 7–8 ; form TL REG 008 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=7",
+        "https://www.sukl.sk/dokumenty/pre-odbornikov-a-firmy/dokumenty-registracia-humannych-liekov/tlaciva-a-formulare",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only the MAH is in the list of mandatory pack particulars; a local representative is not.",
+      "details": "Practical point from MP 150/2026: the applicant needs an authorised person in Slovakia who helps with the translation and receives the decision through the state electronic mailbox (ÚPVS); lack of one delays the national phase.",
+      "textvorgabe": null,
+      "symbol": "logos other than those allowed in MP 140/2021 are not accepted",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1)(k), p. 108 ; MP 140/2021, p. 7 ; MP 150/2026, p. 14",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=7",
+        "https://www.sukl.sk/buxus/docs/MP%20150-2026%20Metodický%20pokyn%20na%20predkladanie%20kvalitných%20prekladov%20informácie%20o%20lieku.pdf#page=14"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Disposal, expiry/batch, dosage space, legibility",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack must have space for the prescribed dosage (§ 61(9)). Disposal note with reference to the collection system (§ 61(1)(j)). Child warning. Expiry and batch with lead-in on outer and inner pack.",
+      "details": "Minimum type size 7 pt (x-height 1.4 mm), line spacing at least 3 mm. Name + strength + form on at least three non-opposite sides; the form is never abbreviated; active substance below the name, starting with a lower-case letter. Strengths distinguished by colour. Blister: name, MAH, expiry, batch. Small packs: name, method of administration, expiry, batch, content. Armed forces products: \"LEN PRE OZBROJENÉ SILY a OZBROJENÉ ZBORY\".",
+      "textvorgabe": "child warning: \"mimo dosahu a dohľadu detí\" (out of the reach and sight of children); expiry \"EXP\" or \"dátum exspirácie\"; batch \"č.šarže\" or \"Lot\". Disposal, outer pack, section 10: \"NEPOUŽITÝ LIEK VRÁŤTE DO LEKÁRNE\" (return unused medicine to the pharmacy).",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1), (3), (4), (9), (10), p. 108–110 ; MP 140/2021, p. 5–8 ; slides \"QRD\", p. 31 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=5",
+        "https://www.sukl.sk/buxus/docs/QRD.pdf#page=31",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols and pictograms",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only the international radioactivity symbol is mandatory (radiopharmaceuticals). Pictograms are optional on pack and leaflet.",
+      "details": "Radiopharmaceuticals: symbol and amount of radioactivity on outer and inner pack (blue box document). Adding a pictogram needs a ZP notification (90 days). Exchanging an existing pictogram: 30 days.",
+      "textvorgabe": null,
+      "symbol": "radioactivity symbol. Allowed: country abbreviations or flags, recycling sign. Not allowed: figure with bin, other logos, pictures of fruit or leaves, flavour shown as a picture, toys.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1)(t), (9), § 62(5) ; MP 140/2021, p. 6–8 ; CMDh/258/2012 Rev. 28, October 2026, p. 54",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=6",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=54"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-symbols-black-triangle",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Additional monitoring",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflet of products under additional monitoring: black symbol before the sentence, followed by the standard explanation.",
+      "details": "",
+      "textvorgabe": "\"Tento liek je predmetom ďalšieho monitorovania.\"",
+      "symbol": "▼ (inverted black triangle); not for the pack",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 62(11), p. 113",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=113"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Unique identifier and anti-tampering device",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Safety features on Rx products (except Annex I and radiopharmaceuticals) and on OTC products listed in Annex II of Regulation (EU) 2016/161. No national extension of the scope.",
+      "details": "Human-readable data are not mandatory if the sum of the two longest pack dimensions is 10 cm or less. Replacing safety features (relabelling, repackaging) must be notified to ŠÚKL beforehand (§ 61(15)–(17)). National organisation: SOOL (sool.sk).",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix + human-readable data + anti-tampering device",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(11), (15)–(17), p. 110–111 ; ŠÚKL information \"Bezpečnostné prvky\" (2018), p. 1–2",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=110"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/Inspekcia/PostregistracnaKontrola/2018/bezpecnostne_prvky_-_stranka_-_clean01_.pdf#page=1"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Product name in Braille on the outer pack, with strength and form unless only one strength/form is authorised. On multilingual outer packs the Braille name must be given in all languages on the pack (§ 61(6)).",
+      "details": "Not required for products administered during inpatient care and for homeopathics under simplified registration (§ 61(7)). The MAH is responsible for correctness; the Braille text is written in plain letters in item 16 of the labelling text. Leaflet in formats for blind people at the request of patient organisations (§ 62(3)).",
+      "textvorgabe": null,
+      "symbol": "Slovak Braille",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(6)–(7), § 62(3), p. 109–112 ; ŠÚKL FAQ",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=109"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/prehlad-zakladnych-informacii/najcastejsie-otazky-tykajuce-sa-registracie-liekov"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National MA: Slovak mock-up in module 1.3.2. MRP/DCP: English mock-up in the procedure; Slovak mock-up or a declaration before the decision. Variations that affect pack data: mock-up or declaration. ŠÚKL comments within 30 days; otherwise the mock-up is deemed approved.",
+      "details": "By post or e-mail/electronic mailbox (DOC, JPG, PDF); the declaration via the electronic mailbox with qualified signature. Transfer of MA: Slovak mock-up. Renewal: not needed if unchanged. The authorisation decision is issued only after the Slovak texts and the mock-ups are settled (MP 150/2026, p. 12).",
+      "textvorgabe": "declaration on form TL REG 008",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MP 140/2021 v1 (from 15.02.2021), p. 3–5 ; form TL REG 008 ; MP 150/2026, p. 12 (see SK-languages-translations)",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=3"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/dokumenty/pre-odbornikov-a-firmy/dokumenty-registracia-humannych-liekov/tlaciva-a-formulare"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-text-changes-route",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) Text change caused by an SmPC change: IA/IB/II. (2) Change of pack, labelling or leaflet in line with the existing SmPC: written notification under § 55(5) (ZP). (3) Significant design change (dominant colour, font size, new information, pictogram, logo): also ZP, per product. (4) Minor design change: no ZP, only submit the new mock-up.",
+      "details": "QR code: via new MA (not later than Day 106), IB/II that includes texts, or ZP; the URL is always required. All IA/IB/II applications follow the new EU classification since 15.01.2026.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 55(1), (5), p. 94–95 ; MP 140/2021, p. 4 ; ŠÚKL page on the classification guideline (20.08.2026) ; SARAP slides 4.6.2024, p. 13–14",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=94"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=4",
+        "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/postregistracne-procesy/zmeny-podmienok-povoleni-na-uvedenie-liekov-na-trh/novy-klasifikacny-guideline",
+        "https://sukl.sk/buxus/docs/Media/06_SARAP_2024_M1_ePIL_a_QR_kody.pdf#page=13"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-text-changes-zp",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Notification under § 55(5): documents, portal, timing, fee",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If ŠÚKL does not object in writing within 90 days of receipt, the change may be made.",
+      "details": "Two signed forms per registration number: the CMDh form \"Notification for product information amendment under Article 61(3)\" and the fee form TL REG 009. Submit via CESP, ÚPVS, in person or by post. Invoice follows; payment per registration number with the note \"Oznámenie 61-3\". Without both forms and payment the notification is not validated. eCTD strongly recommended for ZP. Fee: EUR 50 until 31.12.2026; EUR 100 for applications received from 01.01.2027 (new price list and new form TL REG 009). For comparison: IA/IB EUR 200; type II EUR 4,000 (national), 3,200 (SK = CMS), 5,000 (SK = RMS), further strength EUR 200.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "ŠÚKL \"Oznámenie podľa § 55 (5)\" (21.02.2023) ; price lists (current p. 5; 2027 p. 5) ; list of administrative fees ; format page (18.06.2026)",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/postregistracne-procesy/zmena-v-rozhodnuti-o-registracii-lieku-1/oznamenie-podla-55-5-zakona-362-2011-z.z"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/dokumenty/pre-odbornikov-a-firmy/sadzobnik-a-poplatky",
+        "https://www.sukl.sk/buxus/docs/SUKL_zoznam_poplatkov_-_SIDC_List_of_Fees.xlsx",
+        "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/podavanie-ziadosti-a-dokumentacie-na-srl/podavanie-dokumentacie/format-registracnej-dokumentacie-predkladanej-na-sukl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Product in the old version may be placed on the market for at most 180 days from approval of the change; after that, packs on the market may be distributed and dispensed until expiry, unless ŠÚKL decides otherwise.",
+      "details": "Notifications of variations: silent acceptance after 30 days (§ 55(2)). Submission: CESP for all; CD/DVD only for national products. Exception: the new Appendix V text of November 2026 needs no regulatory step and goes in at the next production run (see SK-adr-reporting).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 55(1), (2), (6), p. 94–95 ; ŠÚKL page on submission (18.06.2026)",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=94"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/podavanie-ziadosti-a-dokumentacie-na-srl/podavanie-dokumentacie/sposob-predkladania-registracnej-dokumentacie-na-sukl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet incl. national extra content for immunologicals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Slovak leaflet inserted in the outer pack (§ 62(8)), tested with patients (§ 62(2)). National extra for immunobiological products (§ 62(12)): the leaflet states carcinogenic, mutagenic and neurotoxic substances (in particular thiomersal, aluminium, formaldehyde) with quantities, and the presence of genetically modified substances.",
+      "details": "The blue box document repeats the rule for immunologicals: amounts per single dose of the dosage form, also for substances used for inactivation with their approved limits. The printed leaflet names only the manufacturer that releases the batch concerned. Separate leaflets if Rx and OTC pack sizes exist. No second user test of the Slovak translation after MRP/DCP with SK as CMS.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 62(2), (8), (12), p. 111–114 ; MP 150/2026, p. 7–8 (see SK-languages-translations) ; ŠÚKL FAQ (see SK-braille) ; CMDh/258/2012 Rev. 28, October 2026, p. 55",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=111"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=55"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "QR codes and electronic leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A QR code does not replace the printed leaflet. The URL must always be printed with the code.",
+      "details": "ŠÚKL's speaker presented these points as personal views. Content: statutory texts are accepted automatically; additional content is assessed; educational materials need national approval. Documents: CMDh applicant declaration (Annex 2), leaflet/pack text, view of the platform. No Slovak pilot without paper leaflet was found.",
+      "textvorgabe": null,
+      "symbol": "QR code; outer pack allowed, also inside the flap; no advertising. On multilingual packs more than one code is not recommended.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "SARAP seminar 4.6.2024, \"ePIL a QR kódy\", p. 12–16 ; MP 140/2021, p. 8",
+        "abschnitt": null,
+        "link": "https://sukl.sk/buxus/docs/Media/06_SARAP_2024_M1_ePIL_a_QR_kody.pdf#page=12"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=8"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "SK-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multilingual packs (e.g. CZ/SK)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed if the content is identical in all languages; only the blue box may differ.",
+      "details": "Braille name in all languages of the pack – stricter than in Czechia. Czech-only packs: either under 1,000 packs per year with notification, or with exemption (see SK-languages).",
+      "textvorgabe": null,
+      "symbol": "country abbreviations or flags allowed to mark the blue boxes",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(5), (6), (18), p. 109–111 ; MP 140/2021, p. 6, 8",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=109"
+      },
+      "weitere_links": [
+        "https://www.sukl.sk/buxus/docs/rozhodnutia/MP_140-2021_____Metodicky_pokyn_na_predkladanie_navrhu_obalu_lieku_-_moc....pdf#page=6"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC-specific particulars",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Purpose and instructions for use on the pack of products supplied without prescription.",
+      "details": "",
+      "textvorgabe": "– (supply classification: see SK-bluebox-legalstatus)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Act § 61(1)(o), p. 108",
+        "abschnitt": null,
+        "link": "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "National reporting system (Appendix V), changed in November 2026",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the updated Slovak entry (Appendix V, version 36).",
+      "details": "No regulatory procedure is needed; implement at the next production run.",
+      "textvorgabe": "\"Štátny ústav pre kontrolu liečiv / Sekcia vigilancie / Kvetná 11 / SK-825 08 Bratislava / Tel: + 421 2 507 01 206 / e-mail: neziaduce.ucinky@sukl.sk / Tlačivo na hlásenie podozrenia na nežiaduci účinok lieku je na webovej stránke www.sukl.sk v časti Nežiaduce účinky liekov / Formulár na elektronické podávanie hlásení: https://portal.sukl.sk/eskadra/\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ŠÚKL notice 19.11.2026 ; EMA QRD Appendix V v36, 27.10.2026",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy/informacia-o-aktualizacii-qrd-prilohy-v"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/product-information-reference-documents-guidelines"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-other-relabelling",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Relabelling of expiry dates",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Permit from ŠÚKL needed (form TL SV OPK 013); decision within 30 calendar days. Only once per batch.",
+      "details": "The permit number is no longer printed. Month with two digits or at least three letters, year with four digits; validity to the last day of the month. Send a sample and the adjustment record to ŠÚKL.",
+      "textvorgabe": "\"Prelepenie/preznačenie údajov je schválené ŠÚKL. \"EXP.: …\"\" ; if the inner pack is not relabelled: \"Vnútorný obal nepreznačený !\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MP 112/2026 v5 (13.02.2026)",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/buxus/docs/MP_112-2026_Poziadavky_na_preznacenie_datumu_exspiracien.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-other-special-products",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Inhalers, herbal, homeopathic",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Special statements for metered dose inhalers with fluorinated greenhouse gases (since 01.01.2025), traditional herbal and homeopathic products.",
+      "details": "Inhaler text: pack section 3 (or section 6 on small inner packs), leaflet section 6. Route: with any IB/II that changes the annexes (mention it in the scope) or by ZP.",
+      "textvorgabe": "Inhalers, pack: \"Obsahuje fluórované skleníkové plyny.\" + \"Každý inhalátor obsahuje {X} <g> <kg> {názov fluórovaného skleníkového plynu}, čo zodpovedá {Y} tonám ekvivalentu CO2 (potenciál globálneho otepľovania GWP = {Z}).\"; leaflet: \"Tento liek obsahuje fluórované skleníkové plyny.\" + the same second sentence. Traditional herbal: \"Tradičný rastlinný liek určený na indikácie overené výhradne dlhodobým používaním\". Homeopathic: \"HOMEOPATICKÝ LIEK\"; simplified registration: \"Homeopatický liek bez schválených terapeutických indikácií\".",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "ŠÚKL notice 23.09.2024 ; Act § 61(1)(r), (u), (2), p. 108–109",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy/nove-poziadavky-na-oznacovanie-davkovacich-inhalatorov-s-obsahom-fluorovanych-sklenikovych-plynov"
+      },
+      "weitere_links": [
+        "https://static.slov-lex.sk/pdf/SK/ZZ/2011/362/ZZ_2011_362_20261101.pdf#page=108"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SK-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Expected changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "From 01.01.2027: new ŠÚKL price list; the fee for a ZP notification doubles to EUR 100; new fee forms.",
+      "details": "Applications received by 31.12.2026 are charged under the old list. No Slovak draft law on the EU pharma package was found in the documents read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ŠÚKL \"Sadzobník a poplatky\"",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/sadzobnik-a-poplatky"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

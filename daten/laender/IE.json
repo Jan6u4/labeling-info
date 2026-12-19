@@ -1,0 +1,707 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "IE",
+    "name": "Irland",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/IE.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "IE-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and key guidance",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The Health Products Regulatory Authority (HPRA) is the competent authority. Law: S.I. No. 540 of 2007, Regulation 16 – labelling and leaflet must comply with Title V of Directive 2001/83/EC; it applies in addition to Regulation 17 of S.I. No. 540 of 2003 (Prescription and Control of Supply). S.I. 540/2003 adds national pack wording for paracetamol and some non-prescription products (see IE-other-paracetamol, IE-otc).",
+      "details": "The HPRA guide covers NP, MRP and DCP products; it \"does not apply to medicinal products authorised through the centralised procedure\" (section 1). The reference in S.I. 540/2007 is to Regulation 17 of the 2003 Regulations, although the paracetamol wording is in Regulation 16 as made; this looks like a numbering shift and was not resolved.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.I. 540/2007 Reg. 16 ; HPRA AUT-G0034 v26, sections 1–2",
+        "abschnitt": null,
+        "link": "https://www.irishstatutebook.ie/eli/2007/si/540/made/en/print"
+      },
+      "weitere_links": [
+        "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Language(s)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "English. HPRA accepts English alone as the common language of a multi-country pack without further justification. Other languages are allowed if \"the same information appears in all the languages used\" (blue box text excepted). Latin is considered only for space reasons on medicines critical for Ireland. User testing is done on the English leaflet if the product is to be marketed in Ireland.",
+      "details": "\"ml\" and \"mL\" are both accepted. Decimal point (dot) and thousands comma are the Irish format; a decimal comma is accepted on multilingual packs only where space forces it, there is no risk of confusion and the medicine is critical to the Irish market (CP: agree with HPRA first and send the agreement e-mail to the EMA). The Irish language: S.I. 540/2007 lets an *application* be made in English or Irish; no source requires Irish on packs (absence, not an explicit statement).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 6.3 and 9.6.2 ; S.I. 540/2007",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46#page=12"
+      },
+      "weitere_links": [
+        "https://www.irishstatutebook.ie/eli/2007/si/540/made/en/print"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price is accepted but not required on the labelling.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 34",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=34"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are accepted but not required on the labelling.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 34",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=34"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status / supply status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "For medicines authorised for sale without prescription that contain certain active substances, the non-prescription status must be stated on the label. For prescription medicines \"POM\" in the boxed area is in common use, but not described as mandatory. In a multilingual pack the status must be the same in all countries.",
+      "details": "Exception in S.I. 540/2003, Regulation 5: a product with a substance listed in Part 1 of the Second Schedule may be sold without prescription only in a presentation that the manufacturer has labelled as a classification that may be supplied without a prescription. A change of supply status requires a new user test and normally a Product Information Update to health professionals. Substances named (list is open: \"include\"): aciclovir, diclofenac diethylammonium, diclofenac sodium, famotidine, flurbiprofen, hydrocortisone, hydrocortisone acetate, ibuprofen, ketoprofen, naproxen, nicotine, nicotine resinate, oxethazine, piroxicam. The HPRA guide v26 does not mention this duty; no contradiction, it fits S.I. 540/2003.",
+      "textvorgabe": "no fixed wording given for the non-prescription status ; \"POM\" (common use)",
+      "symbol": "\"POM\" in the boxed area (blue box)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 34 ; HPRA, \"Legal supply status and reclassification\" ; HPRA AUT-G0034 v26, sections 6.3 and 9.2 (link above) ; S.I. 540/2003 Reg. 5 as replaced by S.I. 512/2008",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=34"
+      },
+      "weitere_links": [
+        "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/new-applications/legal-supply-status-and-reclassification",
+        "https://www.irishstatutebook.ie/2008/en/si/0512.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "PA, PPA and DPR numbers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "NP/MRP/DCP packs carry the Irish authorisation number \"PA\" + number (guide example \"PA5555/222/1\"); CP packs the EU number. Parallel imports carry the \"PPA\" number. Dual-pack imports (identical packs) get an over-label \"Parallel imported by\" + name of the DPR holder + DPR number.",
+      "details": "No national article number was found. Foreign MA numbers and holder details may be added, changed or deleted without prior notification if layout and font size stay the same (section 4.3.1). The EAN bar code is accepted but not required (CMDh).",
+      "textvorgabe": "\"PA\" + number; \"Parallel imported by\" (dual packs)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 34 ; HPRA AUT-G0034 v26, sections 4.1, 4.3.1, 8.2 (link above) ; HPRA, Guide to Parallel Imports of Human Medicines, AUT-G0006 v17, 25 June 2025, sections 2.4.2 and 3.3",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=34"
+      },
+      "weitere_links": [
+        "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0006-guide-to-parallel-imports-of-human-medicines-v17.pdf?sfvrsn=7d1e08c4_11#page=22"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative, distributor",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Irish duty to name a local representative on the pack was found. If one is named, a change of distributor, wholesaler or local representative needs no prior notification; it is included in the next submission that changes the product information.",
+      "details": "For CP products, removal of a UK/NI representative needs an Article 61(3) notification to the EMA. Telephone, fax or e-mail of the PA holder are allowed on label and leaflet if reachable from Ireland; websites are not (section 11.3–11.4). CMDh/258/2012 Rev. 28, p. 34, has no Irish entry on a local representative.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 4.3.1, 11.3, 11.4 (link above) ; HPRA Windsor Framework Q&A",
+        "abschnitt": null,
+        "link": "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/windsor-framework"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other national elements",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National elements added to the harmonised text include the PA number and (for safety features) the standard QRD statements in sections 17 (\"Unique identifier – 2D barcode\") and 18 (\"Unique identifier – human readable data\"). Country-specific blue-box text on multi-country packs must name the country, e.g. \"IE\" or \"Ireland\". Changes to administrative blue-box information for another EU member state or the UK need no prior notification.",
+      "details": "CMDh Rev. 28 only says that further requirements may follow from Irish law or the HPRA, for label and leaflet (see IE-otc, IE-other-paracetamol).",
+      "textvorgabe": "country identifier \"IE\" / \"Ireland\" for the Irish blue box in multi-country packs",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 34 ; HPRA AUT-G0034 v26, sections 4.1, 4.3.1, 6.3, 10 – URL as above",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=34"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols, pictograms, logos",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Irish pictogram is mandatory. Symbols must fit the SmPC, not be promotional or misleading, and not impair legibility. - Allowed: packaging material marks under Directive 94/62/EC; \"MyWaste\" recycling badges on non-prescription products only, with Article 61(3) notification; \"New\" + the changed property (e.g. \"New formulation\") for six months only. - Not allowed: accreditation logos such as organic, Kosher, Halal, \"Guaranteed Irish\"; website addresses (except the platform of an approved QR code feature); patient registration forms.",
+      "details": "For peel-off blisters HPRA recommends a \"do not push through\" pictogram on one side and an arrow at the peel point on the other. Reorientation of a pictogram without change of content needs no notification.",
+      "textvorgabe": null,
+      "symbol": "MyWaste badge (optional, preferably side panel or end of leaflet); black inverted triangle ▼ in SmPC and PL under EU rules",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 4.3.1, 6.7, 11–11.9 ; SUR-G0031 v2",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46#page=29"
+      },
+      "weitere_links": [
+        "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0031-guide-to-additional-monitoring-requirements-and-statements-encouraging-reporting-of-adverse-reactions-v2.pdf?sfvrsn=21a325e6_9"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD / IMVO",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Data Matrix and anti-tampering device on prescription medicines and certain non-prescription medicines (Reg. (EU) 2016/161, CMDh/345/2016). QRD label sections 17 and 18 must be in the text; human-readable headings (PC, SN) follow the QRD template. Repository body: IMVO.",
+      "details": "A change of the anti-tampering device with no effect on layout or font size needs no notification. Extra QR/2D codes for internal control are allowed without notification if legibility is unaffected. UK packs scanned in Ireland always create an alert since 1 January 2025, because the UK data were deleted from the EU system.",
+      "textvorgabe": "QRD statements, sections 17/18",
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 4.3.1, 10, 11.2 (link above, page 29) ; IMVO, \"Impact of Windsor Framework – update for wholesalers\", 5 November 2024",
+        "abschnitt": null,
+        "link": "https://www.imvo.ie/wp-content/uploads/2024/11/IMVO-Windsor-Framework-webinar-for-Wholesalers-v1.0-20241029.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A signed Braille Declaration Form is required with new applications, renewals and relevant variations; Section 2 of the declaration must always be completed. \"Grade 1 Braille, which is uncontracted Braille, is the required type\" for Ireland. The outer carton must carry the invented name and, where needed, strength and pharmaceutical form in Braille. Dot height target 0.20 mm (ISO), 0.12 mm generally accepted. Grade 2 is allowed for containers under 10 ml. Products administered only by HCPs are excluded; bulk packs may be exempted if justified. Parallel importers need not over-label Braille on foreign cartons if the existing Braille meets Irish requirements (Irish invented name, strength/form) and is readable, with a signed declaration.",
+      "details": "Braille variations follow \"current implementation timelines\" (s. 8.2).",
+      "textvorgabe": null,
+      "symbol": "Braille (Grade 1)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, section 8.2 – URL as above",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Mock-ups / artwork",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Colour label mock-ups must be registered by national Article 61(3) notification before the first marketing in Ireland. They are not reviewed in a new application (exception: multilingual packs in MRP/DCP may be commented on). Also needed for significant layout or design changes and on request.",
+      "details": "Content: colour mock-ups of all immediate and outer packs (ampoules, vials, pouches, blisters), font size stated, Braille declaration; only the smallest marketed pack size per strength and form; for a new strength also the label of the existing strengths. Glossy, reflective or metallic print is strongly discouraged; different colours for different strengths are strongly recommended. No leaflet mock-up, except combined label-leaflets. HPRA checks layout, not the text on the mock-up: the MAH is responsible that it matches the approved text. Label-leaflet combinations: leaflet at least 9 pt, label at least 7 pt, 3 mm between lines.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 3, 4.1, 4.3.2–4.3.4, 6.5",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Changes to labelling / leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- SmPC affected: variation (IA/IB/II) with the revised label and leaflet. - Text not linked to the SmPC, or significant design change: Article 61(3) notification. MRP/DCP common text: through the RMS, not nationally. - New leaflet layout, fonts, colours, pictograms: Type IB, category C.11, with user test or bridging report; \"Implementation of the approved leaflet and packaging will be six months after the variation approval date\". - No prior notification (section 4.3.1; send the new texts/mock-ups with the next change): minor layout changes, barcode number, key lines, carton size without smaller font, moving Braille, packaging code, company logo of similar size, first marketing of another pack size with identical design, foreign blue box data (EU state or UK), foreign MA numbers, batch/expiry abbreviations from EMA Appendix IV, distributor or local representative, trademark statement.",
+      "details": "Documents: text with changes highlighted, clean text, current and proposed mock-ups if the design changes significantly. Format: electronic only, via CESP. Since 15 January 2026 Type IA changes go in one Annual Update between 9 and 12 months after the first change. No translation step (English). Fees: no fee for Type IA (except a supplement if Ireland is RMS); Article 61(3) has its own fee codes 223/225 (national) and 224/226 (MRP). Sell-off: no general rule found; a batch-specific request covers stock that is out of line for a short time, \"normally no longer than three months\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 4.3–4.3.5 and 9.2 ; HPRA \"Type IA annual updates\" ; HPRA Guide to Fees, FIN-G0002 v38, 6 August 2026, section 1.4 ; HPRA \"Batch-specific requests\"",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46#page=6"
+      },
+      "weitere_links": [
+        "https://hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/variations/type-ia-annual-updates",
+        "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/fin-g0002-guide-to-fees-for-human-products-v38.pdf?sfvrsn=dd51febb_61#page=6",
+        "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/batch-specific-requests"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "User testing required under Art. 59(3) and 61(1) for new applications, legal-status changes, novel presentations, critical administration/safety issues and new leaflet formats; changes to font style, emphasis, colours, writing style, pictograms, critical safety layout or fix-a-form leaflets may also need testing. Results via Type IB C.11 variation. Testing is done on the English leaflet. Bridging limited to two or three relationships. Exemptions include products not marketed in Ireland (but testing required before Irish launch). Accessible formats for blind/partially sighted: MAH must provide the leaflet on request in suitable format (Braille, audio, CD, large print), unabridged; not assessed by HPRA. Hospital products: practical preparation information may be placed in a technical leaflet (s. 7.2). No ePI / electronic-only leaflet concept described.",
+      "details": "A font-size change does not require user testing if it stays ≥ 9 pt.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 7.2, 8.1–8.3, 9 – URL as above",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multilingual and shared packs; joint IE/UK packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- EU multi-country packs are encouraged: same name and strength, same supply status, consistent with the SmPC, clear English block, country-specific text in a blue box marked \"IE\" or \"Ireland\". Added by Article 61(3) notification. - Joint outer packs IE/UK are no longer possible for batches released after 31 December 2024. Inner pack and leaflet may still be shared if the text is the same; both countries' administrative details may appear. - Old joint outer packs may still be used for Ireland, but all UK/NI details must be removed by 31 December 2027.",
+      "details": "Removing UK details: no Article 61(3) for NP/MRP/DCP if layout is unchanged; for CP an Article 61(3) notification to the EMA. Using a UK pack for Ireland: HPRA accepts a permanent over-label that fully covers \"UK only\" (mock-ups by Article 61(3); manufacturing licence needed). For prescription medicines the over-label may also carry the Data Matrix in justified cases, after agreement by e-mail to brexit@hpra.ie. Authorised medicines for the Northern Ireland market may not be moved to Ireland. Contradiction: guide v26, section 6.3, still says packs shared with the UK are acceptable; the Q&A shows this holds only for inner packs and leaflets.",
+      "textvorgabe": "country marker \"IE\" / \"Ireland\" before Irish blue box text",
+      "symbol": "for leaflets a two-letter language code in an oval before the English text (example in the guide)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA, \"Windsor Framework\" Q&A ; HPRA, \"Multilingual packaging\" ; HPRA AUT-G0034 v26, section 6.3 (link above, page 12)",
+        "abschnitt": null,
+        "link": "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/windsor-framework"
+      },
+      "weitere_links": [
+        "https://hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/multilingual-packaging"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-otc",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC specifics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "A non-prescription product that is exempt from prescription because of a maximum dose or maximum daily dose must carry a fixed warning on container and outer pack. For OTC and general sale products with two or more actives a special name format is allowed (invented name + form, then each INN with its strength); it must then be used as the name in SmPC, labels, leaflet and advertising.",
+      "details": "Paracetamol: see IE-other-paracetamol. MyWaste badge and \"New\": see IE-symbols. Statement of the non-prescription status for listed substances: see IE-bluebox-legalstatus.",
+      "textvorgabe": "\"Warning. Do not exceed the stated dose.\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.I. 540/2003 Reg. 5(5) as replaced by S.I. 512/2008, Reg. 6 ; HPRA AUT-G0034 v26, section 5 (link above, page 10)",
+        "abschnitt": null,
+        "link": "https://www.irishstatutebook.ie/2008/en/si/0512.html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-other",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Small containers, vaccines, blisters, parallel imports",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- Containers up to 10 ml: minimum particulars; on multilingual labels up to 50 ml where justified. - Vaccines and plasma-derived medicines: peel-off label on the immediate pack with invented name, batch number, expiry date; the same data must stay on the fixed part. - Liquid parenterals: strength per ml and total amount per total volume on inner and outer label. - Space for a pharmacy dispensing label on the pack (no marked box needed). - Perforated blisters: each unit should preferably show name, strength, form, common name, PA holder, expiry and batch. - Parallel imports: Irish label with product name, PPA holder name and address, PPA number, manufacturer, repackaging batch code; differing foreign text must be fully covered; colour mock-ups needed.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA AUT-G0034 v26, sections 6.1–6.6 (link above, pages 11–16) ; HPRA AUT-G0006 v17, section 2.4.2",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0006-guide-to-parallel-imports-of-human-medicines-v17.pdf?sfvrsn=7d1e08c4_11#page=13"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-other-paracetamol",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Statutory paracetamol statements and blister duty",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "S.I. 540/2003, Regulation 16, prescribes statements on the outer pack (or the immediate pack if there is no outer) and in the leaflet. Regulation 15: solid paracetamol units not intended for prescription-only supply must be in blister packs or an equivalent approved pack.",
+      "details": "HPRA may approve varied wording in writing. Different from the UK text (Schedule 25 HMR), so a shared inner pack or leaflet needs a check. Read as made in 2003; the amending regulations of 2005, 2008, 2020 (two), 2021 and 2023 that were opened do not change this text, others were not checked.",
+      "textvorgabe": "- Label: \"Contains Paracetamol\" ; \"Do not take any other paracetamol-containing products.\" ; \"Do not exceed the stated dose\" - Label, adults, with leaflet: \"Immediate medical advice should be sought in the event of overdosage, even if you feel well. Please read the enclosed leaflet carefully.\" - Label, children up to 12, with leaflet: \"Immediate medical advice should be sought in the event of overdosage, even if the child seems well. Please read the enclosed leaflet carefully.\" - Label, no leaflet supplied: \"Immediate medical advice should be sought in the event of overdosage, because of the risk of irreversible liver damage.\" - Leaflet: the first three statements + \"Immediate medical advice should be sought in the event of overdosage, because of the risk of irreversible liver damage.\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "S.I. No. 540/2003, Regulations 15 and 16",
+        "abschnitt": null,
+        "link": "https://www.irishstatutebook.ie/eli/2003/si/540/made/en/print"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National reporting details (Appendix V) and black triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Irish entry of EMA QRD Appendix V. Products without a separate leaflet carry a short text on the label.",
+      "details": "",
+      "textvorgabe": "- Appendix V: \"HPRA Pharmacovigilance / Website: www.hpra.ie\" - Label without leaflet: \"Reporting of side effects: If you get any side effects, talk to your doctor, pharmacist or nurse. This includes any possible side effects not listed on this label. You can also report side effects directly (see details below). By reporting side effects you can help provide information on the safety of this medicine. Ireland: www.hpra.ie\"",
+      "symbol": "black inverted triangle ▼ (SmPC, PL; in promotional material once, next to the most prominent product name)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA SUR-G0031 v2, 18 September 2025, sections 3.1, 4.4, 5.3 ; EMA QRD Appendix V",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0031-guide-to-additional-monitoring-requirements-and-statements-encouraging-reporting-of-adverse-reactions-v2.pdf?sfvrsn=21a325e6_9"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IE-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Announced changes and deadlines",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "31 December 2027: last date for Irish outer packs that still show UK/NI administrative details. HPRA also points to the Nordic pilot of English-only packs for low-volume hospital products as a way to add Irish details to such packs.",
+      "details": "No Irish announcement on electronic leaflets or new pack rules was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HPRA Windsor Framework Q&A ; HPRA \"Multilingual packaging\"",
+        "abschnitt": null,
+        "link": "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/windsor-framework"
+      },
+      "weitere_links": [
+        "https://hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/multilingual-packaging"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

@@ -7,26 +7,123 @@
     "region": "EU/EWR",
     "gruppen": [
       "Nordics"
-    ],
-    "behoerde": "Lyfjastofnun (IMA)",
-    "sprachen": [
-      "is"
     ]
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/IS.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "IS-preis",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "IS-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and package leaflets are governed by Reg. 545/2018: Art. 21–30 labelling, Art. 31–42 package leaflet, Art. 87–88 variations and label/leaflet changes. The parent act is the Medicinal Products Act No. 100/2020 (Lyfjalög). Safety features: additionally Regulation No. 140/2019.",
+      "details": "The consolidated text on files.reglugerd.is is headed \"Útgáfa í gildi frá 14. júlí 2021\" and still shows the old Art. 22(4). The 4th amendment (Regulation No. 237 of 20 February 2025, published 7 March 2025) replaces that paragraph and is not yet visible in that PDF – read both together.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 545/2018, Art. 21–42, 87–88 ; Regulation 237/2025 ; IMA \"Safety features of medicinal products\" (lists Act 100/2020 and Reg. 140/2019)",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=11"
+      },
+      "weitere_links": [
+        "https://adverts.stjornartidindi.is/B_nr_237_2025.pdf",
+        "https://island.is/en/o/ima/safety-features-of-medicinal-products"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Icelandic as the rule",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The Art. 21 particulars must be in Icelandic; the list of ingredients (points b and d) may be in English or Latin. Other languages may be added if the information is the same (Art. 28). The package leaflet must be in Icelandic (Art. 41).",
+      "details": "Original text of Art. 28: \"Upplýsingar nefndar í 21. og 23. gr. skulu vera á íslensku, að undanskilinni upptalningu innihaldsefna, sbr. b- og d-lið 21. gr., er mega vera á ensku eða latínu.\" Art. 28 also requires that the text be easily legible, clear and not at risk of rubbing off. For rare-disease medicines the particulars may, on reasoned request, be in only one official EEA language.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018, Art. 28 ; Art. 41",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=13"
+      },
+      "weitere_links": [
+        "https://files.reglugerd.is/pdf/0545-2018/current#page=15"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-languages-exemptions",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Exemptions from Icelandic labelling",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "IMA can exempt marketed, authorised products. Temporary (as a rule at most one year at a time): (a) shortage, case by case; (b) small immediate packaging in English or a Scandinavian language; (c) H-labelled medicines (hospital use only, not handed to patients), inner and outer packaging in English or a Scandinavian language. Indefinite, in exceptional cases: (d) very rare diseases – labelling and PL in English or a Nordic language other than Finnish; (e) specific public-health cases where the product is not supplied directly to a patient for self-treatment.",
+      "details": "E-mail to lyfjastofnun@lyfjastofnun.is with the application form (island.is › Published material › Forms). Only the MAH or its authorised representative may apply; a written Power of Attorney must be attached. Processing generally within two weeks. In cases (d) and (e) the PL must always be available in Icelandic in the Medicinal Product Information database (serlyfjaskra.is). Small-container exemptions may be requested already in the national phase. The wider grounds (H-labelled, small containers) were announced on 25 October 2024.",
+      "textvorgabe": "E-mail subject line: \"Application for a labelling exemption – xxxxx (name of medicine)\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA labelling page, \"Exemptions from packaging labelling requirements\" ; Reg. 545/2018 Art. 27, 28, 30, 31, 42 ; IMA news \"Rýmri heimildir til að veita undanþágu frá áletrunum umbúða\", 25 Oct 2024",
+        "abschnitt": null,
+        "link": "https://island.is/s/lyfjastofnun/frett/rymri-heimildir-til-ad-veita-undanthagu-fra-aletrunum-umbuda"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-bluebox-price",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Preis",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Price",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -35,28 +132,31 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Preis auf der Packung zulässig, aber nicht gefordert.",
-      "details": "",
+      "kurz": "Not required. A price may be shown.",
+      "details": "Art. 29 of Reg. 545/2018 lets IMA require special marking on price, reimbursement, supply conditions and product identity (verified); no such price requirement was found on the IMA pages.",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Price, S. 32",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+        "dokument": "CMDh/258/2012 Rev. 28, Iceland, p. 32 ; Reg. 545/2018 Art. 29",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=13"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-erstattung",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "IS-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Erstattungsbedingungen",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -65,28 +165,66 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Erstattungsbedingungen auf der Packung zulässig, aber nicht gefordert.",
+      "kurz": "Not required. May be shown.",
       "details": "",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Reimbursement, S. 32",
+        "dokument": "CMDh/258/2012 Rev. 28, Iceland, p. 32",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-dosisdispensierung",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "IS-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Hinweis für Packungen zur Dosisdispensierung",
-      "anforderung": "pflicht",
+      "angabe": "Legal status and dose-dispensing packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Packs intended for automated dose dispensing must carry a statement. No general Rx/OTC wording is listed.",
+      "details": "",
+      "textvorgabe": "\"Þessi pakkning er eingöngu ætluð til skömmtunar\" (This pack is intended only for dose dispensing)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, Iceland, p. 32",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic article number (Vnr)",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -95,117 +233,91 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Packungen, die für die Dosisdispensierung bestimmt sind, müssen diesen Hinweis tragen.",
+      "kurz": "Vnr on the outer packaging. Exceptions: radiopharmaceuticals, homeopathic and traditional herbal medicinal products. EAN barcode allowed, not required.",
+      "details": "IMA states that it is not involved in allocating Vnr (verified, IMA labelling page, \"Further information on labelling\"). Allocation: Nordic Number Centre, http://wiki.vnr.fi/.",
+      "textvorgabe": "\"Vnr xx xx xx\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, Iceland, p. 32 ; IMA labelling page",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative and MA number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: name and address of the MAH and, where applicable, of the representative (Art. 21 k); marketing authorisation number \"MTnr.\" (Art. 21 l). PL: MAH, manufacturer and the Icelandic representative if there is one (Art. 33 e).",
       "details": "",
-      "textvorgabe": "Þessi pakkning er eingöngu ætluð til skömmtunar",
+      "textvorgabe": "\"MTnr.\" is the abbreviation used in the regulation for the MA number",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Legal Status, S. 32",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+        "dokument": "Reg. 545/2018, Art. 21 k–l ; Art. 33 e",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=11"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-vnr",
-      "thema": "Blue Box – Identifikation",
+      "id": "IS-bluebox-other",
+      "thema": "Blue box / national particulars",
       "bereich": [
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Nordische Artikelnummer (Vnr)",
-      "anforderung": "pflicht",
+      "angabe": "Other particulars of the outer pack",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
-      "details": "Ausnahmen: Radiopharmaka, homöopathische und traditionelle pflanzliche Arzneimittel.",
-      "textvorgabe": "Vnr xx xx xx",
-      "herkunft": "authority_guidance",
-      "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Identification and Authenticity, S. 32",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
-      },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "belegt"
-    },
-    {
-      "id": "IS-ean",
-      "thema": "Blue Box – Identifikation",
-      "bereich": [
-        "aeussere_umhuellung"
-      ],
-      "angabe": "EAN-Code (Barcode)",
-      "anforderung": "nicht_gefordert",
-      "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
-      "abgabestatus": null,
-      "kurz": "EAN-Code (Barcode) zulässig, aber nicht gefordert.",
-      "details": "",
+      "multipack": "je_land",
+      "kurz": "Space for the prescribed dose must be provided (\"Á umbúðunum skal vera svæði til að tilgreina ávísaðan skammt\", Art. 21 e). INN if the product has up to three active substances (Art. 21 a). Disposal instructions, where applicable, with a reference to the take-back system (Art. 21 j). Instructions for use for OTC products (Art. 21 n).",
+      "details": "Minimum blister particulars (Art. 26): name, strength and pharmaceutical form, MAH name, expiry, batch. Small immediate packaging (Art. 27): name, route if needed, strength if needed, expiry, batch, content by weight, volume or dose.",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Identification and Authenticity, S. 32",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
+        "dokument": "Reg. 545/2018, Art. 21, 26, 27",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=11"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-warndreieck",
-      "thema": "Blue Box – Symbole",
-      "bereich": [
-        "aeussere_umhuellung"
-      ],
-      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
-      "anforderung": "pflicht",
-      "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
-      "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
-      "details": "Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge in der Regel 10 mm, Rahmenbreite in der Regel 2 mm.",
-      "textvorgabe": null,
-      "herkunft": "authority_guidance",
-      "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Symbols and Pictograms, S. 32",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
-      },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "belegt"
-    },
-    {
-      "id": "IS-pl-abschnitt2-verordnung",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "IS-bluebox-pl",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "packungsbeilage"
       ],
-      "angabe": "Hinweis auf abweichende ärztliche Verordnung (Abschnitt 2)",
-      "anforderung": "pflicht",
+      "angabe": "National texts in the package leaflet",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -214,28 +326,31 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext in Abschnitt 2 „Was Sie vor der <Einnahme> <Anwendung> beachten müssen“.",
-      "details": "",
-      "textvorgabe": "Verið getur að læknirinn hafi ávísað lyfinu við öðrum sjúkdómi eða í öðrum skömmtum en tiltekið er í þessum fylgiseðli. Ávallt skal fylgja fyrirmælum læknis og leiðbeiningum á merkimiða frá lyfjabúð.",
+      "kurz": "Three national texts in the PL.",
+      "details": "Wording compared with the CMDh PDF: identical.",
+      "textvorgabe": "(1) Section 2: \"Verið getur að læknirinn hafi ávísað lyfinu við öðrum sjúkdómi eða í öðrum skömmtum en tiltekið er í þessum fylgiseðli. Ávallt skal fylgja fyrirmælum læknis og leiðbeiningum á merkimiða frá lyfjabúð.\" (The doctor may have prescribed the medicine for another illness or in another dose than stated here; always follow the doctor and the pharmacy label.) (2) Section 2, driving and using machines: \"Hver og einn verður að leggja mat á getu sína til aksturs og starfa sem krefjast óskertrar árvekni. Eitt af því sem getur haft áhrif á slíkt er lyf, vegna verkunar sinnar eða aukaverkana. Lýsing á verkun og aukaverkunum er í öðrum köflum fylgiseðilsins. Lesið því allan fylgiseðilinn. Ef þörf er á skal ræða þetta við lækni eða lyfjafræðing.\" (Everyone must judge their own ability to drive; read the whole leaflet; ask a doctor or pharmacist.) (3) Section 3, overdose: \"Ef of stór skammtur af lyfinu hefur verið notaður, eða ef barn hefur í ógáti tekið inn lyfið skal hafa samband við lækni, sjúkrahús eða eitrunarmiðstöð (sími 543 2222).\" (In case of overdose or accidental intake by a child contact a doctor, hospital or the poison centre, tel. 543 2222.)",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 32",
+        "dokument": "CMDh/258/2012 Rev. 28, Iceland, pp. 32–33",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=32"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-pl-fahrtuechtigkeit",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "IS-symbols",
+      "thema": "Symbols and pictograms",
       "bereich": [
-        "packungsbeilage"
+        "aeussere_umhuellung"
       ],
-      "angabe": "Text zur Verkehrstüchtigkeit (Abschnitt 2)",
-      "anforderung": "pflicht",
+      "angabe": "Red warning triangle",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -244,48 +359,446 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext unter „Verkehrstüchtigkeit und Fähigkeit zum Bedienen von Maschinen“.",
-      "details": "",
-      "textvorgabe": "Hver og einn verður að leggja mat á getu sína til aksturs og starfa sem krefjast óskertrar árvekni. Eitt af því sem getur haft áhrif á slíkt er lyf, vegna verkunar sinnar eða aukaverkana. Lýsing á verkun og aukaverkunum er í öðrum köflum fylgiseðilsins. Lesið því allan fylgiseðilinn. Ef þörf er á skal ræða þetta við lækni eða lyfjafræðing.",
+      "kurz": "Medicines that may impair driving or using machines must carry a red warning triangle. It applies to products on IMA's list and also – list or not – when the product information advises against driving or using machines. A generic must carry it if the reference product does. If it is not printed, it must be added by sticker.",
+      "details": "Compliance deadline was 1 January 2026. H-labelled products are exempt, but the triangle is recommended. No exemption because a pack is shared with a country without the triangle; only very short temporary exemptions in a serious shortage, and then all pharmacies must be informed. No permanent exemptions. Since 8 July 2025 affected products are flagged on serlyfjaskra.is. The list itself is loaded by script and could not be read automatically.",
+      "textvorgabe": null,
+      "symbol": "Red triangle on white background, one point upwards; size according to the space available; sides generally about 10 mm, line width 2 mm. No official image file found.",
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 33",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=33"
+        "dokument": "IMA \"Red warning triangle on medicine packaging\" ; IMA labelling page ; IMA news 18 June 2025 ; IMA reminder 15 Dec 2025",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/red-warning-triangle-on-medicine-packaging"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://island.is/s/lyfjastofnun/frett/raudur-varudarthrihyrningur-a-umbudum-lyfja",
+        "https://island.is/s/lyfjastofnun/frett/aminning-um-merkingu-lyfja-med-raudum-varudarthrihyrning"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "IS-pl-ueberdosierung",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "IS-symbols-other",
+      "thema": "Symbols and pictograms",
       "bereich": [
-        "packungsbeilage"
+        "packungsbeilage",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Text bei Überdosierung mit Giftnotruf (Abschnitt 3)",
-      "anforderung": "pflicht",
+      "angabe": "Pictograms and black triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pictograms or symbols that clarify the approved information are allowed on the outer pack (Art. 24) and in the PL (Art. 39) if useful to patients and not promotional. PLs of products under additional monitoring must contain the symbol and a standard text approved by IMA (Art. 37).",
+      "details": "",
+      "textvorgabe": "– (standard text: see Icelandic QRD template)",
+      "symbol": "black inverted triangle (EU rules)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018, Art. 24, 37, 39",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=12"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Unique identifier and anti-tampering device",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. (EU) 2016/161 applies. Rx medicines carry both safety features unless in Annex I; OTC only if in Annex II. IMA grants no exemptions. Product code and serial number must also be human-readable unless the sum of the two longest pack dimensions is 10 cm or less; PC and SN on the same side, batch and expiry if possible on the same side or close by. Abbreviations such as PC, SN, Lot, EXP are accepted.",
+      "details": "NMVO: Lyfjaauðkenni ehf. (ICEMVO), https://lyfjaaudkenni.is/. ÍST EN 16679 may be used as reference for the anti-tampering device. Regulation 237/2025 rewrote the exemption: the rules do not apply to radiopharmaceuticals and to the Rx medicines/categories exempt under Reg. 2016/161. No national number in the code was mentioned.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "IMA \"Safety features of medicinal products\" ; Reg. 545/2018 Art. 22 ; Regulation 237/2025",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/safety-features-of-medicinal-products"
+      },
+      "weitere_links": [
+        "https://files.reglugerd.is/pdf/0545-2018/current#page=11",
+        "https://adverts.stjornartidindi.is/B_nr_237_2025.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-braille",
+      "thema": "Braille",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name in Braille on the packaging, plus the strength if the product exists in more than one strength. The MAH must make the PL available in formats for blind and partially sighted people when patient organisations ask.",
+      "details": "Art. 21 a: \"Heiti lyfsins verður einnig að koma fram á umbúðunum með blindraletri, ásamt styrkleika sé lyfið til í fleiri en einum styrkleika.\"",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018, Art. 21 a",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=11"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Mock-ups of packaging and PL must be submitted before a product is placed on the market, at the latest one month before, by e-mail to hreinteikningar@lyfjastofnun.is or mockups@ima.is. Not needed again if assessed in the Nordic mock-up cooperation.",
+      "details": "The MAH is responsible for agreement with the approved MA. The older IMA page on processing times (last updated 10 Nov 2021) gives 60 days for \"Labelling (mock-ups)\"; the current page only states the one-month rule – plan for the longer period.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA labelling page, \"Mock-ups\" ; IMA \"Processing time for applications\"",
+        "abschnitt": null,
+        "link": "https://www.ima.is/licences/marketing-authorisations/processing-time-for-applications"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes to SmPC, PL, labelling and artwork",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
         "MRP",
-        "DCP"
+        "DCP",
+        "CP"
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“ (Giftinformationszentrum, Tel. 543 2222).",
-      "details": "",
-      "textvorgabe": "Ef of stór skammtur af lyfinu hefur verið notaður, eða ef barn hefur í ógáti tekið inn lyfið skal hafa samband við lækni, sjúkrahús eða eitrunarmiðstöð (sími 543 2222).",
+      "kurz": "Variations follow Reg. (EC) 1234/2008 as incorporated into the EEA Agreement (Art. 87); this also applies to nationally authorised products. A change to labelling or PL that does not affect the SmPC (national Art. 61(3) equivalent, Art. 88) is deemed accepted if IMA raises no comments within 90 days of a valid application.",
+      "details": "- Routes: IA/IB/II = variation; label/PL text without SmPC change = Art. 61(3)/Art. 88 application; technical artwork changes such as label size or layout = no submission. - Mock-ups after a text change: send updated packaging mock-ups when available, quoting the case. PL mock-ups are not needed for PL text changes. - Minor mock-up errors: Läkemedelsverket states that IMA does not assess mock-ups sent \"for information\" and needs no notification for List I changes (see SE-text-changes). - Revision date in the texts: IA = implementation date in the application form, otherwise end of procedure; IB = approval date by the RMS; II = date of IMA's review (IMA has 30 days after RMS approval). - Translations: only for products marketed, or to be marketed, in Iceland. The old page gives 7 days after end of procedure to send them if marketing is planned, otherwise the MA is issued without Icelandic texts. Non-marketed products: no Icelandic texts for variations or renewals. - Before first marketing: Icelandic texts in Word with the English common texts and procedure number to textar@lyfjastofnun.is; assessment up to 60 days, no fast track, no extra fee. Subject: „Íslenskir lyfjatextar fyrir [heiti lyfs] - [ferilsnúmer] vegna markaðssetningar“. - Products in a Nordic pack but not marketed in Iceland: the review must be requested expressly in the application or cover letter. - IMA processing time (page of 10 Nov 2021): DCP/MRP variations 25 days after high-quality translations, 60 days if texts are unchanged; national text variations 30 days if harmonised with another country, otherwise 90 days. - Implementation / sell-off: no Icelandic deadline found, neither in Reg. 545/2018 Art. 87–88 nor on the IMA pages read. - Fees: Tariff No. 350 of 8 April 2026. Article 61(3) change, one fee per labelling/PIL: items 1.12 (ISK 122,400), 2.12 and 3.11 (ISK 56,610), 5.7 (ISK 58,905); temporary exemption from labelling/PIL requirements: item 4.4 (ISK 30,600). Check the tariff chapter that fits the procedure.",
+      "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Iceland (IS) – Additional Requirements for the Package Leaflet, S. 33",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=33"
+        "dokument": "Reg. 545/2018 Art. 87–88 ; IMA labelling page ; IMA \"Text processing\" ; IMA \"Placing a medicine on the market\" ; old IMA \"Text processing\" (7 days) ; IMA \"Processing time for applications\" ; Tariff No. 350/2026 (English PDF linked from )",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=28"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://island.is/en/o/ima/text-processing",
+        "https://island.is/en/o/ima/placing-a-medicine-on-the-market",
+        "https://www.ima.is/licences/marketing-authorisations/text-processing",
+        "https://www.ima.is/licences/marketing-authorisations/processing-time-for-applications",
+        "https://island.is/en/o/ima/fees"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-text-quality",
+      "thema": "Other",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "IMA's review of Icelandic texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "EMA templates and rules apply to all products, whatever the procedure. IMA checks substance and misleading translation errors and generally does not correct typographical errors; unacceptable drafts are returned.",
+      "details": "Product names are not inflected in Icelandic. International units: write \"a.e.\" or the full term; if the multi-country pack prints \"IU\", add (IU) after \"a.e.\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA \"Text processing\"",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/text-processing"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PL in Icelandic in the pack; date of last revision required; names authorised in other EEA states must be listed (Art. 32); results of consultation with target patient groups must be reflected (Art. 41); standard text encouraging ADR reports (Art. 37).",
+      "details": "Art. 41 lets IMA accept PLs in English or a Nordic language to secure access to necessary medicines, provided the Icelandic text is on IMA's website, printable in the pharmacy and handed to the patient.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018, Art. 31–42",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=13"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Electronic PL for H-labelled medicines",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Pilot allowing H-labelled (hospital-only) medicines without a printed Icelandic PL. Icelandic labelling on the pack is still required.",
+      "details": "Started 1 March 2021, planned for four years; IMA states that it is still in effect although the stated time has passed. Applications: e-PIL@lyfjastofnun.is. A foreign-language PL may stay in the pack. Texts are on serlyfjaskra.is. The medicine must be administered by a healthcare professional and never handed to the patient.",
+      "textvorgabe": null,
+      "symbol": "QR code not required, but allowed",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA \"Electronic package leaflets\"",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/electronic-package-leaflets"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Multilingual packs are allowed if the information is the same in all languages (Art. 28, 41). Nordic packs follow the joint Nordic guideline and Q&A hosted by Läkemedelsverket. If the red triangle is required in Iceland but not printed, packs must be labelled separately before marketing.",
+      "details": "English-only Nordic packs for listed hospital medicines: the exemption from Icelandic labelling now runs until 1 January 2035 (the old ima.is page said 2030). One joint application covers all Nordic countries and the labelling exemption; IMA confirms to the MAH.",
+      "textvorgabe": null,
+      "symbol": "red triangle, see IS-symbols",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA labelling page, \"Nordic medicine packages\" and \"Nordic medicine packages in English\"",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/package-labelling-and-leaflets"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Instructions for use must be on the outer pack of OTC products (Art. 21 n).",
+      "details": "Products not to be marketed get Rx status even if OTC was applied for; the OTC request is assessed when marketing is planned (old IMA text-processing page).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018 Art. 21 n",
+        "abschnitt": null,
+        "link": "https://files.reglugerd.is/pdf/0545-2018/current#page=11"
+      },
+      "weitere_links": [
+        "https://www.ima.is/licences/marketing-authorisations/text-processing"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Reporting of side effects",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL must contain the IMA-approved standard text encouraging reports (Art. 37). Reports go to IMA through its online form.",
+      "details": "Form: https://island.is/en/report-an-adverse-drug-reaction ; contact aukaverkun@lyfjastofnun.is.",
+      "textvorgabe": "QRD Appendix V, Version 36 (27 October 2026): \"til Lyfjastofnunar, www.lyfjastofnun.is\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 545/2018 Art. 37 ; IMA \"Report an adverse drug reaction\" ; EMA QRD Appendix V",
+        "abschnitt": null,
+        "link": "https://island.is/en/report-an-adverse-drug-reaction"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-other-zero-day",
+      "thema": "Other",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Zero-day procedure",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "For medicines needed on the Icelandic market IMA accepts MRP documents, including SmPC, PL and labelling, without comments. Icelandic translations and mock-ups may follow after end of procedure, but before marketing.",
+      "details": "Marketing in Iceland is a precondition.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA \"Zero day procedure\" (old site)",
+        "abschnitt": null,
+        "link": "https://www.ima.is/licences/marketing-authorisations/zero-day-procedure"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IS-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) ePI: Iceland is one of the agencies starting with electronic product information in early 2027, first for centrally authorised vaccines, voluntary; the paper PL stays in the pack. (2) New EU pharmaceutical legislation, published 3 December 2026, must first be incorporated into the EEA Agreement and Icelandic law.",
+      "details": "No Icelandic date for the new legislation was given.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IMA news, December 2026",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/news/the-icelandic-medicines-agency-is-part-of-the-first-phase-of-the-implementation-of-electronic-product-information"
+      },
+      "weitere_links": [
+        "https://island.is/en/o/ima/news/new-european-pharmaceutical-legislation-published-in-the-official-journal-of-the-european-union-eu"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     }
   ]

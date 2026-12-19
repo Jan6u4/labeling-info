@@ -7,26 +7,26 @@
     "region": "EU/EWR",
     "gruppen": [
       "Nordics"
-    ],
-    "behoerde": "Direktoratet for medisinske produkter (DMP)",
-    "sprachen": [
-      "no"
     ]
   },
   "datenstand": {
-    "kennung": "2026-12-15b",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026 – ergänzt um DMP-Seite „Packaging“ (zu prüfen)"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/NO.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "NO-preis",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "NO-authority-01",
+      "thema": "Authority and legal basis",
       "bereich": [
-        "aeussere_umhuellung"
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
       ],
-      "angabe": "Preis",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -35,28 +35,33 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Preis auf der Packung nicht gefordert.",
-      "details": "",
+      "kurz": "DMP approves texts and mock-ups for NP, MRP and DCP. Legal basis: regulation on medicinal products for human use (legemiddelforskriften) §§ 3-29 to 3-41, implementing Dir. 2001/83/EC. The Guideline does not apply to CP products.",
+      "details": "Contact: pi@noma.no. The regulation itself could not be opened (see Open points); its section numbers come from DMP.",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Price, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+        "dokument": "Packaging page; Guideline Sec. 1",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "NO-erstattung",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "NO-languages-01",
+      "thema": "Languages",
       "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Erstattungsbedingungen",
-      "anforderung": "nicht_erwuenscht",
+      "angabe": "Norwegian",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -65,118 +70,66 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Erstattungsbedingungen auf der Packung soll nicht angegeben werden.",
-      "details": "",
+      "kurz": "Labelling and PL in Norwegian. Single-language packs: active substances and excipients with full Norwegian names. Multilingual packs may use Latin or English names or abbreviations.",
+      "details": "Exemptions under Art. 63(3): products given only by healthcare professionals – pi@noma.no; supply problems – see NO-languages-02.",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Reimbursement, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+        "dokument": "Guideline",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=7"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "NO-vnr",
-      "thema": "Blue Box – Identifikation",
+      "id": "NO-languages-02",
+      "thema": "Languages",
       "bereich": [
-        "aeussere_umhuellung"
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
       ],
-      "angabe": "Nordische Artikelnummer (Vnr)",
-      "anforderung": "pflicht",
+      "angabe": "Foreign packs during shortages",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
-      "details": "Laut CMDh keine Ausnahmen genannt.",
-      "textvorgabe": "Vnr XX XX XX",
-      "herkunft": "authority_guidance",
-      "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Identification and Authenticity, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
-      },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "belegt"
-    },
-    {
-      "id": "NO-2d-code",
-      "thema": "Blue Box – Identifikation",
-      "bereich": [
-        "aeussere_umhuellung"
-      ],
-      "angabe": "2D-Matrixcode ohne Sicherheitsmerkmale-Pflicht",
-      "anforderung": "nicht_gefordert",
-      "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
-      "abgabestatus": null,
-      "kurz": "2D-Matrixcode zulässig, aber nicht gefordert für Arzneimittel, die keine Sicherheitsmerkmale nach Verordnung (EU) 2016/161 tragen müssen.",
-      "details": "",
+      "multipack": "je_land",
+      "kurz": "The MAH may apply to sell foreign packs when Norwegian packs are missing. First notify the marketing interruption, then use the online form (since September 2026). Attach pictures of the pack and QP release documents.",
+      "details": "Licence normally valid until 30 days after the end of the interruption. DMP pages differ on the article number: this page asks for a national article number if the pack has none; the batch-exemption page says no new number should be ordered. Clarify with DMP or Farmalogg.",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Identification and Authenticity, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+        "dokument": "DMP \"Application for license to sell foreign packages\", 14.10.2026 ; DMP \"Application for batch-specific exemptions related to product information\", 24.10.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/security-of-supply/medicine-shortages/information-for-marketing-authorisation-holders/application-for-license-to-sell-foreign-packages"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/implementation-deadline-for-packaging-and-packageleaflet/application-for-batch-specific-exemptions-related-to-product-information"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "NO-brennbar",
-      "thema": "Blue Box – Symbole",
-      "bereich": [
-        "aeussere_umhuellung"
-      ],
-      "angabe": "Warnsymbol „entzündlich“",
-      "anforderung": "pflicht",
-      "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
-      "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Arzneimittel mit entzündlichen Bestandteilen müssen das internationale Warnsymbol mit dem Text „Brannfarlig“ tragen.",
-      "details": "",
-      "textvorgabe": "Brannfarlig + Symbol",
-      "herkunft": "authority_guidance",
-      "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Symbols and Pictograms, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
-      },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "belegt"
-    },
-    {
-      "id": "NO-warndreieck",
-      "thema": "Blue Box – Symbole",
+      "id": "NO-bluebox-legalstatus-01",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
-      "anforderung": "pflicht",
+      "angabe": "Supply status, price and refund must NOT appear",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -184,31 +137,991 @@
         "DCP"
       ],
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Rotes Warndreieck auf äußerer Umhüllung und Primärpackmittel bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen.",
-      "details": "Welche Arzneimittel betroffen sind, legt die norwegische Behörde fest. Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge in der Regel 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "multipack": "je_land",
+      "kurz": "\"Conditions or restrictions regarding supply and use, ATC-code, price and refund status must not appear\" on packs of human products.",
+      "details": "Exception in the same Guideline: traditional herbal products carry \"Reseptfritt legemiddel\" (see NO-otc-02). On Nordic packs check how the other countries' supply-status texts are handled (Nordic guideline).",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Symbols and Pictograms, S. 47",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=47"
+        "dokument": "Guideline Sec. 12",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=33"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "NO-otc-anpassung",
-      "thema": "Blue Box – OTC",
+      "id": "NO-bluebox-price-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price and reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Must not appear, see NO-bluebox-legalstatus-01.",
+      "details": "CMDh Rev. 28 (p. 47) is softer on price (\"no requirement\"); reimbursement conditions should not appear. The DMP guideline is stricter: follow it.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 12",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=33"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-id-number-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic article number (Vnr)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Mandatory on the outer pack at least once, near the name. Exempt: radiopharmaceuticals and herbal medicines. A linear EAN code is accepted, not required.",
+      "details": "CMDh Rev. 28 (p. 47) says \"all medicinal products\" and names no exemptions. Multipacks: number on the outer pack is enough; an inner carton must not show the multipack's number.",
+      "textvorgabe": "\"Vnr XX XX XX\" (Packaging page) or \"Vnr. XX XX XX\" (Guideline)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page; Guideline Sec. 2 and 13",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-id-number-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "When a new Vnr is needed",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New Vnr for: change of trade name; change of package type (e.g. blister to container); change of package levels, even with the same content; switch between prescription and non-prescription.",
+      "details": "Order from the Nordic Number Centre (since June 2026 only in Vnr Hub, hub.vnr.fi), and register as a new product at Farmalogg; the two systems are not linked. Only two numbers per product can be on sale; with a third, the oldest loses reimbursement.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page; VnrWiki \"Country specific information – Norway\", October 2026",
+        "abschnitt": null,
+        "link": "https://wiki.vnr.fi/?lang=no"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-id-number-03",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MA number format",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"(NO)\" must be used on multilingual packs and must not be used on packs for Norway only.",
+      "details": "Recommended position: beside the MAH's name and address.",
+      "textvorgabe": "\"MTnr. xx-xxxxx (NO)\" (MA number) ; parallel import \"MT(PI)nr. xx-xxxxx\" ; traditional herbal \"Reg. nr. xx-xxxxx (NO)\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 11.1",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-localrep-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MAH and local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: MAH name, city and country. Local representative is accepted but not recommended on the pack. Not allowed: websites, distributors, manufacturers, or representatives acting only as information or sales office.",
+      "details": "Phone number and e-mail are allowed. If both are shown, their roles must be clear.",
+      "textvorgabe": null,
+      "symbol": "only logos of the MAH and the local representative named in the application form",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 10",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=31"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Standard warnings",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Two sentences are mandatory on every pack; cytotoxic products need an additional word.",
+      "details": "A statement that no special storage is needed is not mandatory on the pack. Product-specific warnings are listed as examples, e.g. \"Kan farge hud, hår og klær\" (may colour skin, hair and clothing).",
+      "textvorgabe": "\"Oppbevares utilgjengelig for barn\" (keep out of the sight and reach of children) ; \"Les pakningsvedlegget før bruk\" (read the leaflet before use) ; \"Cytostatikum\" (cytostatic)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 2.2 and 9.2",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=15"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Packs for automated dose dispensing",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Norwegian statement required.",
+      "details": "",
+      "textvorgabe": "\"Kun til dosedispensering\" (for dose dispensing only)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page, \"Blue box / national information\"",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-bluebox-other-03",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Excipients",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "All excipients on the outer pack for parenteral, eye, skin (including patches), inhaled, ear, nasal, rectal, vaginal and locally or transmucosally acting oral products. Other products: only excipients with known effect above the threshold.",
+      "details": "The Guideline words the oral group as \"oral preparations (local or transdermal delivery)\".",
+      "textvorgabe": null,
+      "symbol": "no pictures of fruits or berries for flavours",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 7",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=25"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Red warning triangle (driving)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Mandatory on every pack of a human product whose active substance is on DMP's list, including hospital and parallel-imported products. Not allowed if the substance is not on the list, whatever SmPC 4.7 says. CP: Norwegian blue-box item.",
+      "details": "The Guideline also requires it for oral products with more than 10 % w/w ethanol; the newer web page does not mention this. For new substances DMP decides with the MA. Multilingual packs may carry it if only some countries need it; in NP/MRP/DCP a sticker may cover it. No image file is offered. List at 26.5.2026: buprenorphine, levomethadone, methadone, delta-9-THC; clonazepam, alprazolam, diazepam, clobazam, lorazepam, oxazepam, nitrazepam, midazolam, remimazolam, zopiclone, zolpidem; opium, fentanyl, hydromorphone, ketobemidone, morphine, oxycodone, pethidine, tapentadol, tramadol, ethylmorphine, codeine, hydrocodone, sufentanil, alfentanil, remifentanil; hydroxyzine, clemastine, doxylamine, alimemazine, promethazine.",
+      "textvorgabe": "none",
+      "symbol": "red isosceles triangle on white background, one corner up; sides at least 10 mm; frame at least approx. 2 mm; signal red C 0, M 96, Y 90, K 2 or similar",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP \"The warning triangle\", updated 26.5.2026 ; Guideline Sec. 2.2",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/warning-triangle"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Flammable products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "International warning symbol for products with flammable material, for packs of 125 ml or more.",
+      "details": "The Packaging page repeats the rule without the 125 ml limit.",
+      "textvorgabe": "\"Brannfarlig\" + symbol (Flammable + symbol), per CMDh Rev. 28",
+      "symbol": "international flammability symbol (GHS pictogram); no size given",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 2.2, ; Packaging page ; CMDh/258/2012 Rev. 28, October 2026, p. 47",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=15"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-symbols-03",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Logos for safety letters and educational material",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "DHPCs and additional risk-minimisation material for Norway must carry DMP's safety-information logo, prominently, top left or top right, in its original colour. Not for packs.",
+      "details": "EPS files and letter templates are on the page.",
+      "textvorgabe": null,
+      "symbol": "files saved: quellen/symbole/NO-sikkerhetsinformasjon-i-samarbeid-med.png (DHPC) and quellen/symbole/NO-sikkerhetsinformasjon-etter-krav-fra.png (educational material)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP, 3.2.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/adverse-drug-reactions-and-drug-safety/safety-information-for-the-industry/standardized-labeling-of-safety-information-for-healthcare-professionals"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD: no national number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Data Matrix, PC and SN in this order; the abbreviations \"PC\" and \"SN\" are required. NN is not required and need not be in the Norwegian labelling text. Product code: GTIN (an NTIN only if assigned before 9.2.2019). Anti-tampering device.",
+      "details": "Register product codes at farmalogg.no with a mock-up or artwork; several codes per Vnr are possible. More than one machine-readable code on a pack is not desirable; the linear code may be removed from Rx packs as an \"information only\" change. National system NoMVS, run by Nomvec for the organisation NoMVO.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP Q&A unique identifier V1, 10.3.2017 ; Guideline Sec. 13.3, ; Nordic product-code document V15, 13.10.2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/questions-and-answers-unique-identifier-10032017.pdf"
+      },
+      "weitere_links": [
+        "https://wiki.vnr.fi/wp-content/uploads/2026/10/Country-requirements-wrt-change-from-NTIN-and-GTIN_version-15.pdf",
+        "https://nomvec.no/om-nomvo/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-safety-features-02",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "2D code on inner packs for hospitals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Not required by law, but the hospital purchasing body Sykehusinnkjøp may require it. Mock-up approval needed (61(3) notification or with a running variation).",
+      "details": "Statutory information must remain legible.",
+      "textvorgabe": null,
+      "symbol": "2D code, may hold product code, expiry and batch",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page, \"2D code on immediate packaging\"",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name on the outer pack; strength only if more than one strength is authorised. Braille may go over printed text if legibility is kept. Exemption possible for packs administered by healthcare professionals.",
+      "details": "Adding or changing Braille is an \"information only\" change.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 1.3, ; Packaging page",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=12"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Approval before launch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "DMP must approve Norwegian mock-ups before marketing: full-colour PDFs of outer and inner packs for each strength, form and pack type; smallest pack size is enough if larger ones have the same design, text, positions and at least the same font size.",
+      "details": "In the national phase of the MA procedure, or later as a 61(3) notification (90 days). Leaflet artwork is not submitted. CP: no national approval.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline, ; 61(3) page; Submission page",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=7"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-mockups-02",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Design rules",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "At least 7 pt Didot / 9 pt Times New Roman. Name, strength, form and active substance together on the front. Pack size recommended on the front. Avoid capitals and italics. Space for the pharmacy label.",
+      "details": "Different colours strongly recommended for different strengths. \"U\" for units is not acceptable: use \"E\"/\"IE\" or on multilingual packs \"Unit\"/\"IU\". \"mikrog\" only on small inner packs. Expiry as MM/YYYY or with a Norwegian month name. Route in full on parenterals; i.m./i.v./s.c. only on small inner packs.",
+      "textvorgabe": null,
+      "symbol": "symbols only if SmPC-consistent, useful and not promotional",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 2–9,  to",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=13"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-mockups-03",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small inner packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Blister: name, strength, form; active substance; MAH (full or short name); expiry; batch. Unit-dose blister: all of it on every unit. Small containers (normally up to 10 ml): name, strength, form; active substance; route; method if applicable; expiry; batch; content.",
+      "details": "On small packs and blisters the words \"Lot\"/\"EXP\" may be omitted on request.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Guideline Sec. 2.3 and 11.2",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=16"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Text changes without SmPC change: Art. 61(3), 90 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "61(3) notification. NP: DMP form by e-mail with new and last approved mock-ups and PL with tracked changes. MRP/DCP: CMDh form; if only the Norwegian texts are affected, send to DMP only.",
+      "details": "Corrections of the SmPC cannot go this way; include them in a type IB or II. E-mail address: pi@dmp.no on the 61(3) page, pi@noma.no elsewhere.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "61(3) page; form",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/endringssoknad/art-613-notification-national-procedure-dmp.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Artwork changes that need approval (90 days)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "All mock-up changes not on the \"information only\" list need a 61(3) notification to pi@noma.no, 90 days. Examples: new design, design changes affecting legibility, weaker contrast, smaller font.",
+      "details": "Can also be included in a suitable type IB or II variation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page, \"Changes to mock-ups\"; Guideline",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Artwork changes for information only",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No approval is issued, but a notification to pi@noma.no is still needed. Only if legibility is unaffected: pack dimensions or keyline; removing other languages; Braille; article number; text already approved in the Norwegian labelling text; moving 2D code with PC and SN; removing the linear code on Rx packs; smaller or no logo; position or abbreviation of batch and expiry.",
+      "details": "For Nordic packs use the joint Nordic list (List I). Denmark, Finland and Iceland need no notification for it; Norway and Sweden do.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page, updated 1. and 4.12.2026; Nordic list at Läkemedelsverket",
+        "abschnitt": null,
+        "link": "https://www.lakemedelsverket.se/en/permission-approval-and-control/marketing-authorisation/product-information/submission-of-product-information#hmainbody17"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Type IA / IB / II: texts and timing",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Separate Word files for SmPC, PL and labelling with tracked changes. - IA and IB: Norwegian texts with the application - II: Norwegian texts within 7 days after the end of the procedure - Mock-ups only for significant design or layout changes, or on request",
+      "details": "Date in the Norwegian texts: IA = implementation date; IB = end of procedure; II = national approval date set by DMP. Submission by CESP in eCTD; web eAF (version 2) recommended for variations. EU classification guideline C/2025/5045.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Submission page; DMP eSubmission page, 29.5.2026 ; DMP \"Submission of variation applications\", 26.11.2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/application-for-marketing-authorisation/submission-of-applications"
+      },
+      "weitere_links": [
+        "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/variations-regarding-marketing-authorisation/submission-of-variation-applications"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Translations after MRP/DCP: 7 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Norwegian texts within 7 days after the end of the procedure to pi@noma.no. If no launch is planned: confirm within 2 weeks; the MA is then granted without Norwegian texts.",
+      "details": "Later launch: submit texts and mock-ups 2 months before. CP: send no Norwegian texts to DMP.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Submission page",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/submission-of-product-information"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-06",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation: 6 months, leaflet up to 12 months",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Batches released by the QP 6 months or later after approval must have the new packaging and leaflet. Leaflet: 12 months if section 6 refers to felleskatalogen.no and the approved leaflet is uploaded there within 3 months.",
+      "details": "DMP may set a shorter deadline for safety changes. Add the reference with the next variation affecting the leaflet, not as a separate application. Later implementation: batch-specific exemption, form to post@dmp.no.",
+      "textvorgabe": "\"Detaljert informasjon om dette legemiddelet er tilgjengelig på nettstedet til www.felleskatalogen.no\" (detailed information on this medicine is available on the website www.felleskatalogen.no); CP: in the printed leaflet only, after the EMA reference",
+      "symbol": "a code linking straight to the product's leaflet on felleskatalogen.no is acceptable",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Deadline page; exemption page as NO-languages-02",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/implementation-deadline-for-packaging-and-packageleaflet"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-07",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Old stock",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The deadline counts from QP release, so batches released earlier are not covered by it. No explicit sell-off period for them was found. Permanent withdrawal of an MA or pack: sale allowed for 3 months after the withdrawal date.",
+      "details": "Notify the end of marketing at least two months before.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Deadline page; DMP \"Withdrawal, temporary withdrawal and reactivation\", 6.11.2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/relevant-information-regarding-approval-and-maintenance-of-the-MA/withdrawal-temporary-withdrawal-and-reactivation"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-text-changes-08",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fee list 2026 (NOK): type IB with text changes 10,881 (NP), 8,321 (Norway as CMS); other type II 16,002 (NP), 12,802 (CMS).",
+      "details": "One fee for several strengths and forms of a product. The 61(3) notification does not appear among the variation fees read; confirm. Check the 2027 list in January.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP fee list 2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/regulatory-fees/gebyr-2026---human---engelsk.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Paper leaflet stays mandatory",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A Norwegian leaflet is required in every pack; the digital version on felleskatalogen.no is additional. Exception: Nordic English-language packs.",
+      "details": "DMP wants to be among the first to replace paper once EU law allows it.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP \"Digital package leaflet\", 3.4.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/digital-package-leaflet"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Layout and user test",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "User test needed for new MAs, line extensions, changes between Rx and OTC, new presentations and critical safety issues. Layout: at least 9 pt measured in Times New Roman, at least 3 mm line spacing; pictograms need accompanying text.",
+      "details": "Bridging is possible with justification.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP \"Readability testing and bridging\", 21.10.2023",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/readability-testing-and-bridging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Common Nordic packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Multilingual Nordic packs (DK, FI, IS, NO, SE) are allowed; joint mock-up review with the form \"Request for Nordic mock-up cooperation\" (2.9.2024).",
+      "details": "The Nordic guideline and Q&A are on the Swedish agency's website and could not be fetched.",
+      "textvorgabe": "\"(NO)\" after the Norwegian MA number",
+      "symbol": "warning triangle if required for Norway (NO-symbols-01)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Packaging page; Guideline",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-multi-country-packs-02",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "English-only Nordic packs until 2035",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Pilot since 1.1.2025 for selected low-volume hospital medicines: English pack and English paper leaflet; Norwegian leaflet available digitally. Authorisations are extended until 1.1.2035, including those already granted.",
+      "details": "Conditions: substance on the Nordic list (49 substances or combinations in February 2026); given by professionals; fewer than 5,000 packs a year in the Nordic countries; harmonised texts. CP products may combine English with further EU languages since October 2025; DMP calls this the third choice. Correction: the earlier five-year period is outdated.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP news 2.9.2026 ; 19.2.2026 ; 22.10.2025 ; DMP status slides 8.5.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/news/pilot-on-common-nordic-packages-in-english-language-is-extended"
+      },
+      "weitere_links": [
+        "https://www.dmp.no/en/news/the-nordic-language-pilot-marks-one-year-and-continues-to-expand",
+        "https://www.dmp.no/en/news/pilot-simplifies-language-requirementson-nordic-packages",
+        "https://www.dmp.no/contentassets/913f06fb3cfc44608691866a4082a55c/nordic-common-enen-packages-pilot-en-status.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-otc-01",
+      "thema": "OTC",
       "bereich": [
         "packungsbeilage",
         "aeussere_umhuellung"
       ],
-      "angabe": "Nationale Anpassung bei OTC-Status",
-      "anforderung": "nicht_gefordert",
-      "kategorie": "besonderheit",
+      "angabe": "OTC packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
         "MRP",
@@ -217,97 +1130,215 @@
       "abgabestatus": [
         "otc"
       ],
-      "kurz": "Bei abweichendem Abgabestatus (OTC) dürfen national Angaben zu Indikationen, Dosierung und wichtigen Warnhinweisen ergänzt oder gestrichen werden.",
-      "details": "",
-      "textvorgabe": null,
+      "multipack": "je_land",
+      "kurz": "Approved indication(s) and usual dose on the pack. If DMP has an active substance report, use its indication word for word; its short form may go on the front if the full text is on the back.",
+      "details": "DMP asks MAHs to align existing texts by free notification (type IAIN C.z) if the approved indication and dose do not widen; a wider OTC indication is a paid type II C.z. Separate OTC leaflets are encouraged for products sold both with and without prescription.",
+      "textvorgabe": "per DMP active substance report (virkestoffrapport)",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Norway (NO) – Additional Requirements regarding OTC for the Package Leaflet and Labelling, S. 48",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=48"
+        "dokument": "Guideline Sec. 12, ; DMP harmonisation page, 3.2.2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/medicinal-products-to-be-distributed-without-medical-prescription/harmonization-of-packaging-leaflet-and-labelling-for-otc-medicinal-products-with-an-otc-substance-report"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "NO-vnr-vergabe",
-      "thema": "Nationale Leitlinie – Identifikation",
+      "id": "NO-otc-02",
+      "thema": "OTC",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Vnr: Vergabe und Neuvergabe",
-      "anforderung": "pflicht",
+      "angabe": "Traditional herbal products",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": null,
-      "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Vnr wird vom Nordic Number Centre (Finnland) vergeben; neue Vnr u. a. bei Namensänderung und Änderung der Packung.",
-      "details": "Laut DMP ausgenommen: Radiopharmaka und pflanzliche Arzneimittel. Neue Vnr ist in Farmalogg zu registrieren; höchstens zwei Artikelnummern gleichzeitig im Verkehr.",
-      "textvorgabe": null,
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Three additional statements on the outer pack.",
+      "details": "",
+      "textvorgabe": "- \"legemidlet er et tradisjonelt plantebasert legemiddel til anvendelse med særlig(e) bruksområde(r) utelukkende basert på erfaringer fra lang brukstradisjon\" (traditional herbal product, use based only on long-standing use) - \"brukeren bør konsultere lege dersom symptomene fortsetter ved bruk av legemidlet, eller dersom det skulle oppstå bivirkninger som ikke er nevnt i pakningsvedlegget\" (consult a doctor if symptoms persist or unlisted side effects occur) - \"Reseptfritt legemiddel\" (non-prescription medicine)",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "dokument": "Guideline Sec. 14.2",
         "abschnitt": null,
-        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=36"
       },
+      "weitere_links": [],
+      "link_abgeleitet": true,
       "stand": "2026-12",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "zu_pruefen"
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
     },
     {
-      "id": "NO-dosedispensering",
-      "thema": "Nationale Leitlinie – Kennzeichnung",
+      "id": "NO-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
       "bereich": [
-        "aeussere_umhuellung"
+        "smpc",
+        "packungsbeilage"
       ],
-      "angabe": "Hinweis für Packungen zur Dosisdispensierung",
-      "anforderung": "pflicht",
+      "angabe": "Side-effect reporting",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": null,
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Packungen zur Dosisdispensierung tragen den norwegischen Hinweis.",
-      "details": "",
-      "textvorgabe": "Kun til dosedispensering",
+      "kurz": "Old references to Statens legemiddelverk must be updated with the next variation affecting both SmPC and PL (type IA, IB or II, not a 61(3) notification). No deadline. CP: since 1.1.2024 insert the new address in the printed leaflet without a variation.",
+      "details": "Extracts; full paragraphs on the DMP page.",
+      "textvorgabe": "- Appendix V: \"Direktoratet for medisinske produkter\" with \"Nettside: www.dmp.no/meldeskjema\" (SmPC) and \"Nettside: www.dmp.no/pasientmelding\" (PL) - SmPC 4.8 (MRP/DCP/NP): \"Helsepersonell oppfordres til å melde enhver mistenkt bivirkning. Dette gjøres via meldeskjema som finnes på nettsiden til Direktoratet for medisinske produkter: www.dmp.no/meldeskjema.\" (professionals are asked to report via the form on DMP's website) - PL section 4 (MRP/DCP/NP): \"Du kan også melde fra om bivirkninger direkte via meldeskjema som finnes på nettsiden til Direktoratet for medisinske produkter: www.dmp.no/pasientmelding.\" (patients can report directly)",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "dokument": "DMP \"Templates and guidelines\", 9.9.2026 ; EMA QRD Appendix V",
         "abschnitt": null,
-        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information-for-medicinal-products/templates-guidelines"
       },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      ],
+      "link_abgeleitet": false,
       "stand": "2026-12",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "zu_pruefen"
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
     },
     {
-      "id": "NO-nordische-packung",
-      "thema": "Nationale Leitlinie – Mehrländerpackung",
+      "id": "NO-other-01",
+      "thema": "Other",
       "bereich": [
-        "aeussere_umhuellung",
-        "packungsbeilage"
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Gemeinsame nordische Packung",
-      "anforderung": "nicht_gefordert",
-      "kategorie": "besonderheit",
+      "angabe": "QR codes and mobile scanning",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
       "verfahren": null,
       "abgabestatus": null,
-      "kurz": "Zulassungsinhaber können gemeinsame nordische Packungen beantragen (nach der Guideline on Nordic Packages).",
-      "details": "Zusätzlich laut DMP: Pilotprojekt Englisch für bestimmte Arzneimittel (DK, FI, IS, NO, SE) seit 01.01.2025 für fünf Jahre.",
+      "multipack": "je_land",
+      "kurz": "On request, following the CMDh position paper (NP/MRP/DCP) or the EMA guidance (CP).",
+      "details": "For felleskatalogen.no see NO-text-changes-06.",
       "textvorgabe": null,
+      "symbol": "QR code",
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "DMP: Packaging (Product information – templates and guidance)",
+        "dokument": "Guideline Sec. 13.5, ; Deadline page",
         "abschnitt": null,
-        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/Product-information---templates-and-guidance/packaging"
+        "link": "https://www.dmp.no/globalassets/documents/godkjenning-av-legemidler/markedsforingstillatelse/maler-og-veiledninger-for-produktinformasjon/merkingsveiledningen-2.4-12_2022-av-april-24.pdf#page=35"
       },
+      "weitere_links": [],
+      "link_abgeleitet": true,
       "stand": "2026-12",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "zu_pruefen"
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-other-02",
+      "thema": "Other",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Change of MAH",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Transfer to another legal entity: national type IB E.z, also for MRP/DCP products, with SmPC, PL, labelling text and mock-ups. Name or address change of the same entity: type IAIN E.4.",
+      "details": "A change of the product name is a separate type IB E.1.b and needs a new Vnr.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP, 15.1.2026",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/variations-regarding-marketing-authorisation/transfer-of-machange-in-name-and-address-of-the-mah"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Dose unit for injectables (mg or ml)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "DMP consulted in 2025 (ref. 25/09812, deadline 30.8.2025) on whether doses of injectables should be given in mg or ml. The result was not found.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Consultation letter, 28.4.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/contentassets/669bc9904aa448ca9d0efe7b6ea5df84/25_09812-1-horingsbrev-om-enhet-for-dosering-i-mg-eller-ml-for-injeksjonspreparater-38885943_11_0.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NO-upcoming-02",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "New EU pharmaceutical law",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "DMP reports that the new EU rules will allow electronic leaflets to replace paper and will simplify renewals. They must first be taken into the EEA Agreement and Norwegian law. Nothing changes yet.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DMP news 12.12.2025",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/nyheter/eu-enige-om-nytt-legemiddelregelverk"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
     }
   ]
 }

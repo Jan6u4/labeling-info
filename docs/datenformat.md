@@ -12,12 +12,13 @@ Jede **Angabe** hat eine feste `id` (z. B. `NO-vnr`), die nie geändert wird. Wi
 
 | Feld | Bedeutung |
 |---|---|
-| `thema`, `angabe`, `bereich` | Worum geht es und wo steht es: `smpc` (SmPC), `packungsbeilage` (PL), `primaerpackmittel` (inner packaging), `aeussere_umhuellung` (outer packaging) |
-| `anforderung` | `pflicht` · `nicht_gefordert` · `nicht_erwuenscht` |
+| `thema`, `angabe`, `bereich` | Worum geht es und wo steht es: `smpc` (SmPC), `packungsbeilage` (PL), `primaerpackmittel` (inner packaging), `aeussere_umhuellung` (outer packaging), `prozess` (Verfahren, Mock-ups, Einreichung) |
+| `anforderung` | `pflicht` · `nicht_gefordert` · `nicht_erwuenscht` · `siehe_text` (aus der Wissensbasis übernommen, Einstufung steht im Text) |
 | `kategorie` | `eu_standard` · `nationale_vorgabe` · `besonderheit` · `offen` |
 | `verfahren`, `abgabestatus` | Wofür die Angabe gilt (`NP`, `MRP`, `DCP`, `CP` bzw. `rx`, `otc`); `null` = gilt immer |
 | `multipack` | `einmal_fuer_alle` oder `je_land` (für Mehrländerpackungen) |
-| `kurz`, `details`, `textvorgabe` | Inhalt |
+| `kurz`, `details`, `textvorgabe`, `symbol` | Inhalt; `symbol` = gefordertes Symbol/Piktogramm mit Gestaltungsregeln |
+| `weitere_links`, `link_abgeleitet` | Weitere Quellenlinks; `link_abgeleitet: true` = Link stammt aus der Quellenliste der Länderdatei (Kurzname), nicht direkt von der Angabe |
 | `herkunft` | `legislation` · `authority_guidance` · `authority_notice` · `experience` |
 | `quelle`, `stand`, `zuletzt_geprueft` | Beleg |
 | `geaendert_am` | Datum der letzten inhaltlichen Änderung (für den Abgleich beim Öffnen eines Arbeitsstands) |
@@ -38,10 +39,19 @@ Beispiel: `beispiele/arbeitsstand.beispiel.json`.
 Beim Öffnen vergleicht das Tool je Land die gespeicherte Kennung mit dem aktuellen Datenstand
 und markiert abgehakte Angaben, die sich seitdem geändert haben.
 
-## Hinweis zu den Beispieldaten
+## Wissensbasis und Erzeugung der Daten
 
-Die enthaltenen Angaben (AT, NO, CH, UK) stammen aus dem Konzept. Einträge mit `zu_pruefen`
-sind noch gegen die aktuelle Quelle zu prüfen. Links sind noch nicht eingetragen.
+Die Inhalte stehen als Markdown in `wissen/` (Englisch, Pflichttexte im Originalwortlaut):
+
+- `wissen/laender/XX.md`: alle Angaben eines Landes, je Angabe ein Block `### ID – Titel` mit Requirement, Applies to,
+  Mandatory wording, Symbol/icon, Details, Source, Status; dazu „Authority updates“, „Sources“, „Open points“.
+- `wissen/bluebox/XX.md`: Blue Box je Land (CMDh Rev. 28 neben nationalen Quellen).
+- `wissen/*.md`: Übersichten (was kommt in welchen Text, Textänderungen einreichen, EU-Rahmen, Updates, Symbole, Pflege, Status).
+
+`python3 werkzeug/build_daten.py` erzeugt daraus `daten/laender/XX.json`, `daten/laender.json` und `daten/news.json`
+(News = „Authority updates“ der Länderdateien). Die JSON-Dateien nicht von Hand ändern, sondern die Markdown-Datei
+ändern und das Skript neu laufen lassen. Status `verified` wird zu `belegt`, alles andere zu `zu_pruefen`.
+Die Ansicht „Guides“ der Website zeigt die Markdown-Dateien direkt an.
 
 ## Allgemeine Informationen
 

@@ -1,0 +1,984 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "BG",
+    "name": "Bulgarien",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/BG.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "BG-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is BDA (ИАЛ). Packaging and leaflet: ZLPHM Art. 168–170 (safety features Art. 168а–168б); classification for supply Art. 171–177; changes Art. 60–66. The detailed rules are in Reg. 38 (labelling and leaflet), with Reg. 27 for mock-ups and change applications.",
+      "details": "Regulation No 62 of 2006, named in an earlier version of this file, concerns veterinary medicines. Reg. 38 is listed by BDA among the acts in force; the BDA copy shows no amendment since 2007.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 ; ZLPHM, Ministry copy, Chapter 6, pp. 62–64 ; current version ; BDA list of acts",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62",
+        "https://kik-info.com/normativna-baza/zakoni/0X2135549536/",
+        "https://www.bda.bg/bg/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D0%B0%D0%BA%D1%82%D0%BE%D0%B2%D0%B5"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Bulgarian language, name in Cyrillic",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Information on pack and leaflet must be in Bulgarian. Several languages are allowed if one is Bulgarian and the content is identical. The product name must be written in Bulgarian; Reg. 38 asks for the name in Cyrillic and Latin script on the outer pack.",
+      "details": "Active substance names on the outer pack in Bulgarian and English (Reg. 38 Art. 3(1)). Name and address of the MAH may be in Latin script (ZLPHM Art. 169(3)). Orphan products: pack data may, on justified request, be in one official EU language only, preferably English (Reg. 38 Art. 9(3)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 Art. 3(1), 9, pp. 1–2 and 6 ; ZLPHM Art. 169",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=64"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-languages-exemption",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign-language packs; English blisters",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If a product is not for direct supply to the patient, or is not available on the Bulgarian market, BDA may allow missing particulars and information not in Bulgarian (ZLPHM Art. 170(2)–(3)).",
+      "details": "BDA assesses each request and issues an expert opinion (7 in 2025, 8 in 2024, 12 in 2023). Blisters in English instead of Bulgarian are possible by exception, in justified cases, if the outer pack carries the full Bulgarian information (Reg. 38 Art. 9(5)). Documents and time limits for requests were not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZLPHM Art. 170 ; Reg. 38 Art. 9(4)–(5), p. 6 ; BDA annual report 2025, p. 53",
+        "abschnitt": null,
+        "link": "https://www.mh.government.bg/upload/63/zlphm.pdf#page=64"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=6",
+        "https://www.bda.bg/images/stories/documents/za_IAL/%D0%98%D0%90%D0%9B-%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%B5%D0%BD%20%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%202025.pdf#page=53"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Supply status wording",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "One of four expressions must be on the outer pack (NP/MRP/DCP: normal text; CP: blue box).",
+      "details": "The CMDh blue box has the same expressions; \"За болнична употреба\" is for restricted prescription in hospitals only. Separate item: \"болнична опаковка\" (hospital pack) on packs not meant to be supplied to a single patient but used in a healthcare establishment (Reg. 38 Art. 3(17)).",
+      "textvorgabe": "- \"Без лекарско предписание\" (without medical prescription) - \"По лекарско предписание\" (on medical prescription; also for restricted prescription) - \"По специално лекарско предписание\" (on special medical prescription; narcotics and psychotropics) - \"За болнична употреба\" (for hospital use; products restricted to hospital use)",
+      "symbol": "red or blue bands for \"special prescription\" products, see BG-symbols-bands",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 ; Reg. 38 Art. 3(14), (17), p. 2 ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=2",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price is accepted but not required on the pack.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 ; BDA blue box ; Reg. 38 Art. 3",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx",
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are accepted but not required. Reg. 38 allows, where applicable, marks to identify reimbursement by the National Health Insurance Fund.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 ; Reg. 38 Art. 5(5)(1), p. 3 ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=3",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Registration number; bar code optional",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The registration number of the product is mandatory on the outer pack. A standard bar code is accepted, not required.",
+      "details": "The number format is not described in the documents read. No national pack code is listed among the particulars.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 – (EAN bar code) ; Reg. 38 Art. 3(12), 5(5)(2) ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflet: name and address of the MAH and, where applicable, of the representative under ZLPHM Art. 26(2). Outer pack: not listed in Reg. 38 Art. 3, not mentioned in the BDA or CMDh blue box.",
+      "details": "An applicant not established in Bulgaria appoints a representative (ZLPHM Art. 26(2)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 Art. 7(1)(6)(ж) ; ZLPHM Art. 26(2)",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      },
+      "weitere_links": [
+        "https://kik-info.com/normativna-baza/zakoni/0X2135549536/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Content of the Bulgarian blue box (CP)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Box headed with the country name in capitals; invented name in Bulgarian; INN or common name in English; supply status; bands for narcotics/psychotropics; marking for separate collection and recycling.",
+      "details": "Reg. 38 Art. 5(6) adds for CP, where applicable, the marks of Art. 12 (sera, viral vaccines) and Art. 17.",
+      "textvorgabe": "\"БЪЛГАРИЯ\" (Bulgaria) ; free samples: \"Безплатна мостра\" (free sample)",
+      "symbol": "see BG-symbols-bands, BG-symbols-recycling",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA blue box ; Reg. 38 Art. 5(6), p. 3",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-bluebox-other-particulars",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Outer-pack particulars with national points",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. 38 Art. 3 lists 17 items. Points to check in artwork: INN for up to three active substances; all excipients for parenteral, topical, transdermal, inhaled and eye products; free space for the prescribed dosage; expiry expressed as \"годен до: (месец/година)\"; shelf life after reconstitution/opening where necessary.",
+      "details": "No dosage space needed in justified cases for small packs given by healthcare professionals. Blisters: name in Bulgarian, MAH name, expiry (\"ЕХР: месец/година\" by exception if space is short), batch. Small immediate packs: name and route, method if necessary, expiry, batch, content. Sera: species of origin; viral vaccines: cell system (outer pack and leaflet). Traditional herbals: statement on long-standing use and to consult a doctor. Homeopathics: \"Хомеопатичен лекарствен продукт\". Traditional herbals: \"Традиционен растителен лекарствен продукт\" (traditional herbal medicinal product). Radiopharmaceuticals, immediate pack: MA number, name or chemical symbol of the radionuclide, international radioactivity symbol.",
+      "textvorgabe": "\"годен до:\" (use by, month/year) ; batch: \"Партиден №\", \"Партида:\", \"Парт. №\" or \"Lot\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8–9 ; Reg. 38 Art. 3, 4, 11–13, pp. 1–3 and 7",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-symbols-bands",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Two diagonal bands for narcotics and psychotropics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Outer packs of products with narcotic substances carry two red diagonal bands; with psychotropic substances two blue diagonal bands. The pack must state supply on special prescription.",
+      "details": "The CMDh blue box calls it a \"double line positioned diagonally\" on the outer packaging. Width, shade and exact position are not laid down in the Act or in the two blue box documents.",
+      "textvorgabe": "\"По специално лекарско предписание\" (on special medical prescription)",
+      "symbol": "two bands, placed diagonally, red (substances of the list under Art. 3(2)(2) of the Narcotics Act) or blue (list under Art. 3(2)(3))",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 ; ZLPHM Art. 168(2) ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-symbols-recycling",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Marking for separate collection and recycling",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack must carry a marking for separate collection and recycling under the Waste Management Act.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "design not given in the medicines rules; it follows the Waste Management Act and its ordinances (not read)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8 ; ZLPHM Art. 168(5) ; Reg. 38 Art. 5(4), p. 3 ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62",
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=3",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-symbols-other",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other pictograms; no driving symbol",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No driving pictogram is required in Reg. 38, ZLPHM Chapter 6, the BDA or the CMDh blue box. Symbols and pictograms are allowed on outer pack and leaflet if they explain SmPC-compatible information useful to the patient and are not promotional.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "radioactive products: international radioactivity sign on the vial (Reg. 38 Art. 14(3))",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 8–9 ; Reg. 38 Art. 8, 14 ; BDA blue box",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf",
+        "https://www.bda.bg/images/stories/documents/lek_inf/20230502/Blue%20box_BG_version.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Safety features",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Rx products carry unique identifier and anti-tampering device; OTC products do not, unless listed by the Commission. Radiopharmaceuticals are excluded.",
+      "details": "The MAH must ensure upload of the unique identifier to the repositories (ZLPHM Art. 68а). BDA publishes a guideline on managing verification alerts for MAHs (v1.0).",
+      "textvorgabe": null,
+      "symbol": "Data Matrix per Reg. (EU) 2016/161",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA guidance on placing the safety features ; ZLPHM Art. 168(8), 168а ; Art. 68а (added by ДВ 67/2020)",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/%D0%B2%D0%B0%D0%B6%D0%BD%D0%B0-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F/1294-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8F%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82-%D0%B2%D1%8A%D1%80%D1%85%D1%83-%D0%BE%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62",
+        "https://kik-info.com/normativna-baza/zakoni/0X2135549536/",
+        "https://www.bda.bg/images/stories/documents/verifikacia/Managing%20Alerts%20Guideline%20MAH_v1.0.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-safety-features-code",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National number in the Data Matrix",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Whether Bulgaria uses a national number as fifth data element was not found in the documents read; the BDA guidance on safety features and CMDh/258/2012 Rev. 28 do not mention one.",
+      "details": "Ask the national verification organisation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "BG-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille with declaration and certificate",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: product name, pharmaceutical form and strength in Braille (ZLPHM Art. 168(6)). Reg. 38 Art. 3(16) is narrower: name; strength and/or form only if there are several.",
+      "details": "Conflict: the Act ranks higher, and the BDA declaration form asks for all three items (or a justification). Exempt: vaccines and hospital packs (Act); also products given by healthcare professionals and registered homeopathics (Reg. 38). With the MA application submit the BDA form \"Брайл Декларация\" plus a Braille certificate of a union, association or institution for the blind officially registered in Bulgaria. The form asks for the Braille text transcribed in Cyrillic and for grade 1 Braille.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZLPHM Art. 168(6)–(7) ; Reg. 38 Art. 3(16) ; BDA \"Брайл Декларация\"",
+        "abschnitt": null,
+        "link": "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=2",
+        "https://www.bda.bg/bg/59-business-info/permissions-biz"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Full-size colour mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Mock-ups of inner pack, outer pack and leaflet are part of the MA application (Module 1.3.2). A mock-up (\"макет\") is a flat copy of the pack in real colours and real dimensions, on paper or computer-generated. The MA is issued with approved SmPC, leaflet and pack mock-up.",
+      "details": "Samples of packs (1.3.3) \"if possible\". After MRP/DCP the finally approved Bulgarian texts and the pack mock-up are sent as eCTD sequence(s) (BDA eCTD guide, version 04 of 31.03.2009, still linked by BDA).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 27, definition 9 and Annex 2 point 1.3, p. 14 ; ZLPHM Art. 74–76 ; BDA eCTD guide, p. 9",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/20180320_Naredba_27.pdf#page=14"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf",
+        "https://www.bda.bg/images/stories/documents/ru/ukazania/Guidance_for_eCTD%20BG.pdf#page=9"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-text-changes-artwork",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Pure artwork and other non-SmPC changes: own application",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Any change of the external appearance of pack or leaflet, of the information on them or of its presentation, that is not linked to the SmPC needs an application to BDA and approval (Reg. 27 Art. 18; state service No 3118). This covers both the Art. 61(3) route and pure artwork changes.",
+      "details": "Documents: application form of BDA; approved mock-ups and/or leaflets; description and justification; mock-ups of the proposed packs and/or leaflets. BDA's guidance on safety features confirms the route: if the texts are already approved, only the mock-up is filed for approval with the Art. 18 application; BDA recommends adding a copy of the last approved mock-up and text. A time limit for the decision was not found in Reg. 27; Directive 2001/83/EC Art. 61(3) has 90 days. For MRP/DCP products changes of texts go through the EU Art. 61(3) notification; whether BDA needs the national application in addition was not found. BDA received and closed such files under \"изменение на опаковка\" (change of pack) in 2025.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA guidance on placing the safety features ; Reg. 27 Art. 18, p. 8 ; State service register, No 3118 ; BDA annual report 2025, p. 10",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/%D0%B2%D0%B0%D0%B6%D0%BD%D0%B0-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F/1294-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8F%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82-%D0%B2%D1%8A%D1%80%D1%85%D1%83-%D0%BE%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/20180320_Naredba_27.pdf#page=8",
+        "https://iisda.government.bg/adm_services/services/service/6546",
+        "https://www.bda.bg/images/stories/documents/za_IAL/%D0%98%D0%90%D0%9B-%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%B5%D0%BD%20%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%202025.pdf#page=10"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-text-changes-variations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "IA, IB, II and implementation",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Text changes that result from a variation are part of that variation; no separate application (ZLPHM Art. 61(2)). IA changes not subject to immediate notification: only as annual update. BDA does not process applications for single IA changes implemented after 15.01.2026.",
+      "details": "Annual update: not earlier than 9 and not later than 12 months after the first implementation date. IA changes implemented before 15.01.2026 but not submitted: without delay as \"early annual update\" with the old eAF and the 2013 classification. National rules: IB may be implemented after the approval notice (Art. 63(7)); type II only after the amended MA has been issued (Art. 64(7)); BDA issues it within 60 days for type II, 180 days in other cases (Art. 64а). Reg. (EC) 1234/2008 takes precedence where it differs.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA notice on IA variations (2026) ; ZLPHM Art. 60–64а – and Ministry copy pp. 29–31",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/59-business-info/permissions-biz"
+      },
+      "weitere_links": [
+        "https://kik-info.com/normativna-baza/zakoni/0X2135549536/",
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=29"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-text-changes-translations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "National phase after MRP/DCP and CP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "After MRP/DCP the applicant sends the final Bulgarian SmPC, leaflet and pack mock-up as eCTD sequence(s). BDA issues the MA within 30 days of the notice that the procedure has ended.",
+      "details": "A Bulgarian day limit for sending the translations was not found. CP: BDA does the linguistic check as the last step (808 procedures in 2025); the EMA timetable applies.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA eCTD guide, p. 9 ; BDA service \"Issue of MA via DCP\" ; BDA annual report 2025, p. 51",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/ru/ukazania/Guidance_for_eCTD%20BG.pdf#page=9"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/en/administrative-services/936-issue-of-marketing-authorization-of-pharmaceutical-product-via-decentralized-procedure",
+        "https://www.bda.bg/images/stories/documents/za_IAL/%D0%98%D0%90%D0%9B-%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%B5%D0%BD%20%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%202025.pdf#page=51"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-text-changes-selloff",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Sell-off of old packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No sell-off period for old packs after a labelling change was found in ZLPHM, Reg. 38, Reg. 27 or the BDA pages read.",
+      "details": "A different case is regulated: when an MA expires or is terminated, stock in the country may be sold until exhausted, at most one year (ZLPHM Art. 55(6), https://kik-info.com/normativna-baza/zakoni/0X2135549536/). Agree the changeover with BDA in the application.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "BG-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees follow the tariff under ZLPHM. BDA lists them in euro per procedure type. In a group of variations each single change is charged.",
+      "details": "From 01.01.2027 BDA issues no invoices for state fees; the payment document is the proof.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BDA \"Такси\" ; BDA notice of 09.12.2026",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/business-info-bg/permissions-biz-bg/211-2010-02-05-09-14-13"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/bg/business-info-bg"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet content and user testing",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet in every outer pack, unless all information is on the pack (Reg. 38 Art. 6). Content and order: Art. 7. At MA and at significant changes the leaflet must reflect consultation with target patient groups.",
+      "details": "National points: warning on dependence and abuse for narcotic and psychotropic substances; if expiry or batch is abbreviated on the pack (e.g. EXP, Lot), the leaflet must explain the abbreviation. BDA accepts user testing or other justified methods; results go into Module 1. Formats for blind and partially sighted people on request of patient organisations.",
+      "textvorgabe": "additional monitoring: \"Този лекарствен продукт подлежи на допълнително наблюдение\" (This medicinal product is subject to additional monitoring)",
+      "symbol": "black symbol per Art. 23 of Reg. (EC) 726/2004 before this text",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 Art. 6–7 ; ZLPHM Art. 168(3) ; BDA \"УКАЗАНИЯ\" on leaflet comprehension",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62",
+        "https://www.bda.bg/images/stories/documents/med_inf/UT_website/UKAZANIA_final_justified.doc"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multi-country packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed if Bulgarian is one of the languages and the content is identical in all.",
+      "details": "Space needed for Cyrillic and Latin product name, active substance in Bulgarian and English, supply status, dosage space, Braille name/form/strength.",
+      "textvorgabe": null,
+      "symbol": "bands and recycling marking must fit on the shared pack",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZLPHM Art. 169(2) ; Reg. 38 Art. 3, 9(2)",
+        "abschnitt": null,
+        "link": "https://www.mh.government.bg/upload/63/zlphm.pdf#page=64"
+      },
+      "weitere_links": [
+        "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Outer pack carries \"Без лекарско предписание\" and instructions for use: indications, dosage, contraindications and special warnings, or a reference to the leaflet.",
+      "details": "",
+      "textvorgabe": "\"Без лекарско предписание\" (without medical prescription)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 Art. 3(14)–(15), p. 2",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=2"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "ADR reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Bulgarian contact details of QRD Appendix V.",
+      "details": "",
+      "textvorgabe": "\"Изпълнителна агенция по лекарствата / ул. „Дамян Груев“ № 8 / 1303 София / Teл.: +359 2 8903417 / уебсайт: www.bda.bg\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "QRD Appendix V, EMA/67830/2013 Version 36, 27.10.2026 ; ZLPHM Art. 168(4)",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://www.mh.government.bg/upload/63/zlphm.pdf#page=62"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-other",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Free samples and parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Free samples carry \"Безплатна мостра\" on the outer pack (inner pack if there is none). Parallel import packs also state the batch-releasing manufacturer for the source country and the one after repackaging for Bulgaria, and the differences to the Bulgarian product.",
+      "details": "",
+      "textvorgabe": "\"Безплатна мостра\" (free sample)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Reg. 38 Art. 5(3), (7), p. 3",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/images/stories/documents/regulations/naredbi/naredba38.pdf#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "BG-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Draft amendment of ZLPHM (2024)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The Ministry's document of 25.10.2024 is a draft amending act, not a new medicines act. Its text mentions packs only in connection with parallel import, the medicines tracking system and batch/serial number data; no change to Chapter 6 (packaging and leaflet) was found in it.",
+      "details": "Whether this draft was adopted was not checked. ZLPHM was last amended by ДВ 51/05.06.2026 according to kik-info.com.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": "https://www.mh.government.bg/upload/12358/Proekt%20ZLPHM%2025.10.2024.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

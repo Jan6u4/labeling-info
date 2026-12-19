@@ -8,33 +8,49 @@
       "region": "EU/EWR",
       "gruppen": [],
       "datei": "laender/AT.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
-      "code": "NO",
-      "name": "Norwegen",
+      "code": "BE",
+      "name": "Belgien",
       "region": "EU/EWR",
       "gruppen": [
-        "Nordics"
+        "Benelux"
       ],
-      "datei": "laender/NO.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "datei": "laender/BE.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
-      "code": "CH",
-      "name": "Schweiz",
-      "region": "Nicht EU/EWR",
+      "code": "BG",
+      "name": "Bulgarien",
+      "region": "EU/EWR",
       "gruppen": [],
-      "datei": "laender/CH.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "datei": "laender/BG.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
-      "code": "UK",
-      "name": "Vereinigtes Königreich",
-      "region": "Nicht EU/EWR",
+      "code": "CY",
+      "name": "Zypern",
+      "region": "EU/EWR",
       "gruppen": [],
-      "datei": "laender/UK.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "datei": "laender/CY.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "CZ",
+      "name": "Tschechien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/CZ.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "DE",
+      "name": "Deutschland",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/DE.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
       "code": "DK",
@@ -44,7 +60,25 @@
         "Nordics"
       ],
       "datei": "laender/DK.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "EE",
+      "name": "Estland",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Baltics"
+      ],
+      "datei": "laender/EE.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "ES",
+      "name": "Spanien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/ES.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
       "code": "FI",
@@ -54,7 +88,47 @@
         "Nordics"
       ],
       "datei": "laender/FI.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "FR",
+      "name": "Frankreich",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/FR.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "GR",
+      "name": "Griechenland",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/GR.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "HR",
+      "name": "Kroatien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/HR.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "HU",
+      "name": "Ungarn",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/HU.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "IE",
+      "name": "Irland",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/IE.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
       "code": "IS",
@@ -64,7 +138,105 @@
         "Nordics"
       ],
       "datei": "laender/IS.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "IT",
+      "name": "Italien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/IT.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/LI.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "LT",
+      "name": "Litauen",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Baltics"
+      ],
+      "datei": "laender/LT.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "LU",
+      "name": "Luxemburg",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Benelux"
+      ],
+      "datei": "laender/LU.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "LV",
+      "name": "Lettland",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Baltics"
+      ],
+      "datei": "laender/LV.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/MT.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "NL",
+      "name": "Niederlande",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Benelux"
+      ],
+      "datei": "laender/NL.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "NO",
+      "name": "Norwegen",
+      "region": "EU/EWR",
+      "gruppen": [
+        "Nordics"
+      ],
+      "datei": "laender/NO.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "PL",
+      "name": "Polen",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/PL.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/PT.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "RO",
+      "name": "Rumänien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/RO.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     },
     {
       "code": "SE",
@@ -74,7 +246,39 @@
         "Nordics"
       ],
       "datei": "laender/SE.json",
-      "zuletzt_aktualisiert": "2026-12-15"
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "SI",
+      "name": "Slowenien",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/SI.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "SK",
+      "name": "Slowakei",
+      "region": "EU/EWR",
+      "gruppen": [],
+      "datei": "laender/SK.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "CH",
+      "name": "Schweiz",
+      "region": "Nicht EU/EWR",
+      "gruppen": [],
+      "datei": "laender/CH.json",
+      "zuletzt_aktualisiert": "2026-12-19"
+    },
+    {
+      "code": "UK",
+      "name": "Vereinigtes Königreich",
+      "region": "Nicht EU/EWR",
+      "gruppen": [],
+      "datei": "laender/UK.json",
+      "zuletzt_aktualisiert": "2026-12-19"
     }
   ]
 }

@@ -110,11 +110,12 @@
                 "smpc",
                 "packungsbeilage",
                 "primaerpackmittel",
-                "aeussere_umhuellung"
+                "aeussere_umhuellung",
+                "prozess"
               ]
             },
             "minItems": 1,
-            "description": "SmPC, Packungsbeilage (PL), Primärpackmittel (inner packaging), äußere Umhüllung (outer packaging)"
+            "description": "SmPC, Packungsbeilage (PL), Primärpackmittel (inner packaging), äußere Umhüllung (outer packaging), Prozess/Artwork (process, mock-ups, submissions)"
           },
           "angabe": {
             "type": "string"
@@ -123,7 +124,8 @@
             "enum": [
               "pflicht",
               "nicht_gefordert",
-              "nicht_erwuenscht"
+              "nicht_erwuenscht",
+              "siehe_text"
             ]
           },
           "kategorie": {
@@ -243,6 +245,23 @@
           "kontext": {
             "type": "string",
             "description": "nur bei Experience, ohne Fallbezug"
+          },
+          "symbol": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Gefordertes Symbol/Piktogramm mit Gestaltungsregeln"
+          },
+          "weitere_links": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "link_abgeleitet": {
+            "type": "boolean",
+            "description": "true = Link wurde aus der Quellenliste der Länderdatei abgeleitet (Kurzname), nicht direkt an der Angabe genannt"
           }
         },
         "additionalProperties": false

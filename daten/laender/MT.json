@@ -1,0 +1,710 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "MT",
+    "name": "Malta",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/MT.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "MT-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and key texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Malta Medicines Authority (MMA), Licensing Directorate. Law: Medicines Act (Cap. 458) and S.L. 458.33. Current guideline: GL-LI03/05 (April 2026).",
+      "details": "General queries: licensing.medicinesauthority@gov.mt.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 ; S.L. 458.33 ; GL-LI04/09 section 9",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091"
+      },
+      "weitere_links": [
+        "https://legislation.mt/eli/sl/458.33/eng/pdf",
+        "https://medicinesauthority.gov.mt/file.aspx?f=7903#page=10"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Maltese or English",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and leaflet must be in an official language of Malta: Maltese or English, either is accepted. Several languages are allowed if the same particulars appear in all of them.",
+      "details": "Exemptions are possible for orphan medicines, for products not delivered directly to the patient and for severe availability problems.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.L. 458.33 reg. 10 ; GL-LI03/05 p. 3",
+        "abschnitt": null,
+        "link": "https://legislation.mt/eli/sl/458.33/eng/pdf#page=8"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Not required. MMA and CMDh Rev. 28 (p. 44, \"No specific requirements.\") both say there are no country-specific blue-box requirements.",
+      "details": "S.L. 458.33 reg. 5A gives the authority the power to ask for price, reimbursement, legal status and authenticity data; GL-LI03/05 shows it is not used.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 p. 3 ; S.L. 458.33 reg. 5A",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=3"
+      },
+      "weitere_links": [
+        "https://legislation.mt/eli/sl/458.33/eng/pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement and National Health System mark",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No reimbursement text. Products bought by the National Health System may carry the stamped mark \"D.H.\" or other marks required for that supply.",
+      "details": "Ink stamping is otherwise not allowed. No manufacturer's licence is needed for this mark.",
+      "textvorgabe": "\"D.H.\" (only NHS-procured products)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 p. 8",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Maltese legal-status wording required on the pack.",
+      "details": "Classes are \"subject to\" and \"not subject to a medical prescription\"; the decision is national. Multilingual packs need the same legal status in all countries on the pack.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 pp. 3–4 ; GL-LI05/04 p. 3",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=4"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=7916#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Maltese authorisation number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack must show the Maltese authorisation number and the holder's name and address, for all national routes (marketing authorisation MA, Art. 126a AA, parallel import PI).",
+      "details": "Self-adhesive labels may be used for number and holder. No national article number found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 pp. 3, 6",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local distributor",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only Art. 126a products: licence holder name and address, local distributor and re-packager, as applicable.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 p. 3",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Over-labelling and repackaging",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Over-labelling under GMP is possible until a Malta-specific pack is available. Foreign-language packs need a full translation fixed to or inserted in the pack.",
+      "details": "Labels must be tamper-proof, permanent, printed in indelible ink and high contrast, and must not cover expiry date, batch number or Braille. Fonts below 7 pt should be avoided; smaller ones need a justification. The re-packager is shown on the outer pack unless the MAH consents to omit it. Samples can be requested.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 section 4.1.3, pp. 4–7",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-other-qr",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "QR codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A QR code may not replace statutory information. MMA reviews it before implementation.",
+      "details": "If the code only links to the approved product information, no regulatory submission (e.g. Art. 61(3)) is needed; other content needs a variation.",
+      "textvorgabe": null,
+      "symbol": "QR code",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 p. 8",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No national warning symbol found. Products under additional monitoring carry the black symbol. Explanatory pictograms are allowed if they are not promotional.",
+      "details": "",
+      "textvorgabe": "\"This medicinal product is subject to additional monitoring\" (with the black symbol, PL)",
+      "symbol": "black inverted triangle (EU rules)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.L. 458.33 reg. 7, 9 ; GL-PL03.10 p. 14",
+        "abschnitt": null,
+        "link": "https://legislation.mt/eli/sl/458.33/eng/pdf#page=5"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=7409#page=14"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Safety features",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Unique identifier and anti-tampering device on most Rx packs and listed non-prescription packs (Reg. (EU) 2016/161).",
+      "details": "Introduction can be part of any procedure, otherwise by Art. 61(3) notification; tracked labelling text with sections 17 and 18 is needed, mock-ups are not. The safety features must be re-applied when a pack is re-packaged (GL-LI03/05 section 4.1.4). A batch exemption form exists for products supplied to the public sector (CPSU).",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MMA \"Safety Features\" ; GL-LI03/05 pp. 8–9 ; MMA \"Variations\"",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/safetyfeatures"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=8",
+        "https://medicinesauthority.gov.mt/variations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-braille",
+      "thema": "Braille",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The name of the product must be in Braille on the pack; the MAH must provide the leaflet in formats for blind and partially sighted people on request from patient organisations.",
+      "details": "Over-labels must not cover the Braille.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.L. 458.33 reg. 5",
+        "abschnitt": null,
+        "link": "https://legislation.mt/eli/sl/458.33/eng/pdf#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups and samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New marketing authorisations, all routes: send mock-ups before launch to licensing.medicinesauthority@gov.mt, copy miau.medicinesauthority@gov.mt.",
+      "details": "The law also asks for mock-ups of outer and immediate packaging and a draft PL with the application (reg. 8(1)). Samples at the start of the procedure: only national applications and Malta as RMS, or on request; one unit per presentation. Parallel import: one re-packaged sample per pack type with the application.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI04/09 section 7 ; S.L. 458.33 reg. 8(1)",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=7903#page=9"
+      },
+      "weitere_links": [
+        "https://legislation.mt/eli/sl/458.33/eng/pdf#page=7"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes to SmPC, PL, labelling and artwork",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submissions go through CESP in eCTD format. Product information as Word files, clean and tracked, SmPC, PL and labelling as three separate files.",
+      "details": "- IA/IB/II, MRP/DCP (MT = CMS): considered approved in Malta when the RMS confirms approval; no Maltese letter; implementation can start immediately after the RMS notification. - After the procedure: send the final product information with Malta-specific details (MA number, dates, MAH, ADR details) to mrp-dcp.adm@gov.mt immediately after approval. The variations page also allows CESP; the newer guideline says only this mailbox. - IA/IB/II, national: EU application form plus cover letter, proof of payment or an approval letter from another Member State. With such an approval letter the change may be implemented immediately after submission (not for a change of legal status). - Art. 61(3), national: notification form per product, full-colour mock-ups if available, final version of the components. The change may be implemented if MMA does not object within 90 days. MRP/DCP: CMDh procedure. Not for parallel import and Art. 126a products: they use their own notification forms. - Pure artwork changes: the MMA list of Art. 61(3) examples (July 2007, still linked) includes pack dimensions, logos, text for other markets and typographical errors. This older guide asks for one current and one proposed full mock-up. - No submission needed: joint packs; removal of UK administrative information if layout and other text stay the same; QR code to approved product information. - Translation: no step if English is used. No Maltese translation deadline found. - Implementation / sell-off: no Maltese sell-off period found. - Fees (pointer): GL-LI06-12 (August 2026): national IA €115, IB €350, II simple €1,000, II complex €4,000; MT as CMS: covered by the annual fee.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MMA \"Variations\" ; MMA \"Article 61(3)\" ; GL-LI04/09 sections 5–6 ; S.L. 458.33 reg. 8(3) ; Art. 61(3) guideline (July 2007) ; GL-LI03/05 p. 4 ; GL-LI06-12",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/variations"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/notificationsarticle61",
+        "https://medicinesauthority.gov.mt/file.aspx?f=7903#page=6",
+        "https://legislation.mt/eli/sl/458.33/eng/pdf#page=7",
+        "https://medicinesauthority.gov.mt/file.aspx?f=537",
+        "https://medicinesauthority.gov.mt/file.aspx?f=8270#page=8"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet is required unless all information is on the pack.",
+      "details": "Electronic leaflet: since L.N. 309 of 2024, products procured for the national health service may give the leaflet and further label particulars electronically if the outer pack shows name, active substance(s), form and strength in the Roman alphabet. This does not apply to other products. MMA publishes updated product information on its website.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.L. 458.33 reg. 2, 3, 6 ; MMA \"Variations\"",
+        "abschnitt": null,
+        "link": "https://legislation.mt/eli/sl/458.33/eng/pdf#page=2"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/variations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Joint and multilingual packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Joint packs are accepted with English- and non-English-speaking countries if English or Maltese is included. \"No regulatory submissions (e.g. Article 61(3) notifications) are required for the implementation of joint packs in Malta.\"",
+      "details": "Multilingual packs need the same name and strength, harmonised texts and the same legal status.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-LI03/05 pp. 3–4",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-multi-country-packs-uk",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Joint packs with the UK",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No joint packs with the UK for products batch-released after 31 December 2024. Maltese/EU-compliant packs still showing UK information may be used in a transition period; UK administrative information must be gone by 31 December 2027.",
+      "details": "For NP/MRP/DCP products no Art. 61(3) notification is needed if only this information is removed and layout, font size and other text stay the same.",
+      "textvorgabe": null,
+      "symbol": "UK packs carry \"UK only\" and no EU safety features",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MMA \"Brexit\"",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/brexit?l=1"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-otc",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Instructions for use must be on the outer pack (or on the immediate pack if there is no carton).",
+      "details": "A switch from Rx to non-prescription is a national type II variation (IB possible for generics that follow the reference product); product information and mock-ups must be submitted. Warnings, duration limits and \"when to see a doctor\" must be clear in label and leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "S.L. 458.33 reg. 3 ; GL-LI05/04 (October 2025) pp. 6–8",
+        "abschnitt": null,
+        "link": "https://legislation.mt/eli/sl/458.33/eng/pdf#page=2"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=7916#page=6"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Packs made specifically for Malta should contain the Maltese reporting details. For joint packs and packs from English-language markets they are encouraged but not mandatory.",
+      "details": "MMA also accepts a long version: \"ADR Reporting; The Malta Medicines Authority, Post-Licensing Directorate, Sir Temi Żammit Buildings, Malta Life Sciences Park, San Ġwann SĠN 3000, Website: https://medicinesauthority.gov.mt/, E-mail: postlicensing.medicinesauthority@gov.mt\".",
+      "textvorgabe": "QRD Appendix V, Version 36 (27 October 2026): \"ADR Reporting Website: https://medicinesauthority.gov.mt/adrportal\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GL-PL03.10 section 3.4.5 ; EMA QRD Appendix V",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=7409#page=13"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-other-batch-request",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Batch-specific request",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If a pack does not fully comply, a batch-specific request can be made as a last resort, for at most 3 months.",
+      "details": "Via CESP; mock-ups with highlighted differences are required if pack or leaflet differ. Fee €115.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MMA \"Variations\" ; GL-LI06-12 p. 12",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/variations"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/file.aspx?f=8270#page=12"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "MT-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "31 December 2027: end of UK information on packs. New EU pharmaceutical legislation: published in the Official Journal on 3 December 2026; some measures apply from 23 December 2026, most from December 2028 (according to MMA).",
+      "details": "MMA announces guidance during the next two years. Maltese choices (e.g. electronic leaflet) are not yet known.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MMA news, 4 December 2026 ; MMA \"Brexit\"",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/news-details?id=F691F4"
+      },
+      "weitere_links": [
+        "https://medicinesauthority.gov.mt/brexit?l=1"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

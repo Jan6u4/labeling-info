@@ -1,0 +1,1164 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "LU",
+    "name": "Luxemburg",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Benelux"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/LU.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "LU-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is the Division de la pharmacie et des médicaments (DPM) of the Direction de la santé. The minister grants the MA after an opinion of the national \"Commission d'experts\". Legal basis named by the DPM: law of 11 April 1983; Règlement grand-ducal of 15 December 1992 on placing medicines on the market, both as amended; Directive 2001/83/EC.",
+      "details": "Contact for MAs and life cycle: maa.hum@ms.etat.lu. The Commission d'experts meets on the first Wednesday of the month. A purely national MA is accepted only if no MA exists in another country; in practice the route is MRP/RUP.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM, Autorisation de mise sur le marché ; DPM procedures v5.3, pp. 4, 9",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains/autorisation-mise-sur-le-marche.html"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-languages",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "French, German or Luxembourgish",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "At least one of the three official languages (French, German, Luxembourgish) must be on the product information. No separate Luxembourg language version is needed on shared packs.",
+      "details": "Dutch is not a national language; Luxembourg data may be missing from the Dutch text. The DPM \"strongly\" encourages BE/LU or Benelux packs because they carry two of the three languages. The MAH must make sure that professionals and patients understand the text; the Commission d'experts can ask for extra national measures if the language creates a risk.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, pp. 3, 5 ; DPM procedures v5.3, p. 4",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-cmdh",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Luxembourg entry in the CMDh Blue-box document (NP/MRP/DCP)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"No specific requirements.\" for the labelling and \"No specific requirements.\" for the package leaflet.",
+      "details": "Conflict with national guidance: the DPM asks for the Luxembourg MA number on the labelling and the Luxembourg ADR details in SmPC and PL and calls this \"a legal obligation\". Both items are fields of the general QRD template, so the two documents can be read together; follow the DPM guideline.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; DPM packaging guideline v2, pp. 4, 7",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-cp",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Centrally authorised products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"There are no additional requirements.\" The EU MA number is sufficient.",
+      "details": "Before launch the MAH asks the DPM for \"national numbers\" (NN) for each pack; they are needed for price setting, not for the label.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "European Commission, Guideline on the packaging information of medicinal products for human use authorised by the Union, Rev. 14.9, Annex, p. 32 ; DPM packaging guideline v2, p. 3 ; DPM procedures v5.3, p. 8",
+        "abschnitt": null,
+        "link": "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf#page=32"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=3",
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=8"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No price on the pack is required.",
+      "details": "Price setting is done by the Ministry, Department of Social Security (pharma@mss.etat.lu), after the MA. A change of the country whose pack is used affects the price and must be reported there.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; DPM procedures v5.3, pp. 6, 13",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=13"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No reimbursement statement on the pack is required.",
+      "details": "Reimbursement (40, 80 or 100 %) follows the positive list of the Caisse nationale de santé (CNS).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; Santé LU, remboursement",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/medicaments-humains/remboursement-medicaments.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Luxembourg wording for the legal status is required. On shared packs the legal status (Rx/OTC) must be the same in all countries of the pack.",
+      "details": "The Commission d'experts sets the prescription mode and any restriction at the end of the national phase; the MAH may propose one. Check that it matches the other country before printing.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; DPM packaging guideline v2, p. 3 ; DPM procedures v5.3, p. 4",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=3",
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "smpc",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Luxembourg MA number and national number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The Luxembourg MA number (10 digits) stands in the MA-number section of SmPC and labelling. The national number per pack (NN, 7 digits) is optional.",
+      "details": "Until the number is known, use a placeholder such as \"LUXXXXXXX\" and replace it before printing. An NN that is already printed need not be removed. Clarified: the \"legal obligation\" in Q2 refers to the MA number and the ADR details; only the NN is optional. No deadline for packs that still lack the data, but add them \"as soon as possible\".",
+      "textvorgabe": "\"{LU: MA number (10 digits)*}\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, pp. 4, 5, 7 ; DPM procedures v5.3, p. 12",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=12"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Luxembourg rule for a local representative on pack or PL.",
+      "details": "The DPM says that Luxembourg has no national requirement beyond the QRD template.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; DPM packaging guideline v2, p. 4",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-smallpacks",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small containers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reduced particulars are allowed without a derogation. Blister in a compliant carton: name, MAH name, expiry date, batch number. Small containers: name, method of administration, expiry date, batch number, contents by weight, volume or units.",
+      "details": "Further exemptions on request. The DPM cites Article 11 of the regulation of 15 December 1992.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, p. 5",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=5"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other national items",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The only Luxembourg-specific items are the MA number (optionally the NN) and the ADR reporting details.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, p. 4",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Pictograms",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Luxembourg pictogram is required on pack or PL.",
+      "details": "Pictograms that the partner country requires on a shared pack are not addressed in the DPM guideline. The black triangle follows EU rules.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; Commission guideline Rev. 14.9, p. 32",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf#page=32"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-symbols-dhpc",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "DHPC \"hand\" logo (letters, not packs)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Letters to professionals (DHPC) should carry the official hand logo in the letterhead and explain the abbreviation in the footer.",
+      "details": "French text required, German if possible. Include the black triangle with sentence where relevant and the ADR details of Appendix V. Submit to pharmacovigilance@ms.etat.lu.",
+      "textvorgabe": "\"Communication directe aux professionnels de la santé\" at the beginning of the letter",
+      "symbol": "logo file saved as quellen/symbole/LU-dhpc-logo.png",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM-COM-2021-002, Version 3.0, 06/2024, pp. 1–2 ; logo",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/politique-sante/ministere-sante/direction-sante/div-pharmacie-medicaments/DHPC-submission-and-approval-requirements.pdf"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/dhpc-logo-lu-2022.png"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Unique identifier and LMVO",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Products on prescription under Luxembourg law carry the unique identifier (Data Matrix) and an anti-tampering device. The product code is a GTIN.",
+      "details": "The Luxembourg Medicines Verification Organisation (LMVO) runs the system and shares its database (NMVS) with Belgium (BeMVO). Products outside the scope may carry a 2D code with GTIN, batch and expiry only, never a unique identifier. LMVO advises against a Data Matrix and a linear barcode on the same pack. No Luxembourg number in the code is mentioned.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "LMVO ; LMVO, MAH page ; LMVO FAQ",
+        "abschnitt": null,
+        "link": "https://www.lmvo.lu/"
+      },
+      "weitere_links": [
+        "https://www.lmvo.lu/mah",
+        "https://www.lmvo.lu/faq"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Luxembourg rule beyond the EU rule was found; the DPM states no national requirement beyond the QRD template.",
+      "details": "Which languages need Braille on a shared pack is not addressed in the DPM guideline.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, p. 4 ; CMDh/258/2012 Rev. 28, October 2026, p. 43",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Not reviewed, keep available",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"LU does not review mock-ups, but they should remain available upon request.\"",
+      "details": "Mock-ups of shared packs may be sent in the national phase of a new MA or with an Art. 61 (3) notification for comment. Other countries of the pack, such as Belgium, may review them; this decides the submission route (see LU-text-changes).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM procedures v5.3, p. 4 ; DPM packaging guideline v2, p. 4",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Routes for variations and Art. 61 (3)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The EU Variation Regulation and the CMDh best practice guides apply. Dossier (eCTD) through CESP. After the end of the procedure at the RMS, send an e-mail to maa.hum@ms.etat.lu to close the national step.",
+      "details": "Attach the RMS approval e-mail and the updated product information in track mode. Data in the e-mail: product, MAH, procedure and variation number, scope, CESP number, LU MA number, NN if only some packs are concerned, RMS approval date, contact. Type IA, IB and 61 (3): silent approval, no letter. Type II: add the national form \"Formulaire (AMM) variation Type II\" and the fee amount; the signed form comes back as approval. A new MA letter is issued only if its data change. The national form for Type IA was abolished in 2025. For national MAs: approval of the country of origin is attached for IA and 61 (3); Type IB and II must run as worksharing with the country of origin.",
+      "textvorgabe": "e-mail subject for IA/IB/61 (3): \"Variation <Ia/Ib> - <DCP/MRP/RUP> - <name of product> - <n° of procedure> - LU: <n° of LU authorisation>\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM procedures v5.3, pp. 2, 4–5, 9–10 ; DPM, AMM page",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains/autorisation-mise-sur-le-marche.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes-sharedpack",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Adding Luxembourg data to a shared pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Preferred route: editorial change within a variation that affects the product information. If none is planned: Type IA C.z or Art. 61 (3), depending on the case.",
+      "details": "Art. 61 (3): (a) national MA, pack other than BE-LU, mock-ups not reviewed by the country of origin; (b) MRP/DCP, pack other than BE-LU, only the LU MA number is added and mock-ups are not reviewed. Type IA C.z: always for BE-LU packs, and for MRP/DCP if MA number and ADR details are both added. The IA C.z can go into the annual update or, under conditions, a super-grouping. The category was C.I.z before version 2 of the guideline.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, pp. 2, 3, 5–8",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=5"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes-newma",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National phase of new MAs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Send the proposed texts (SmPC, PL, labelling) in at least one official language with the LU ADR details and LU MA number by e-mail, in parallel to the national phase in the other countries.",
+      "details": "State the planned pack (BE/LU, DE/LU, FR/LU, AT/LU, Benelux). At least one of FR, DE, BE or AT must take part in the procedure. BE/LU: one common text sent in parallel to FAMHP and DPM. DE, AT, FR: no combined version; each authority approves its own text and the MAH compiles the print version. No fixed number of days for translations is stated.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM procedures v5.3, pp. 3–4",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes-packcountry",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changing the partner country of the pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A change, e.g. from a French to a Belgian pack, is possible if the new country is part of the procedure and the language rule is met (BE, FR, DE, AT).",
+      "details": "Attach the current texts of the new country (MRP/DCP). Applies to all registered presentations. Inform the Department of Social Security because the price changes. Not possible in a purely national procedure.",
+      "textvorgabe": "e-mail subject starts \"Change country of origin - …\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM procedures v5.3, pp. 6, 9, 11",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=6"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Art. 61 (3) notifications are free. Variations: 50 EUR per dossier for Type IA/IB, 150 EUR per dossier for Type II.",
+      "details": "One dossier = one procedure number = one fee. Since January 2025 payment comes before submission, with proof of payment in the eCTD (module 1/12form/lu).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM, Fees in relation to marketing authorizations, V6, October 2025, pp. 1–2",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/politique-sante/ministere-sante/direction-sante/div-pharmacie-medicaments/fees-in-relation-to-marketing-authorizations-in-luxembourg-v6-102025-human.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Implementation and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Luxembourg implementation or sell-off period after text changes is stated in the DPM documents read.",
+      "details": "For missing LU data the DPM sets no deadline; the MAH plans the change without causing shortages.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, p. 7 ; DPM procedures v5.3",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=7"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "PL of shared packs and publication",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL carries the LU ADR details. The sections on MA date and revision (SmPC 9 and 10, and the matching PL section) may be identical to those of the other country.",
+      "details": "Luxembourg has no own online PL database; the DPM refers to the databases of Belgium, France and Germany. PLs not found there can be requested at maa.hum@ms.etat.lu.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, p. 5 ; DPM, Médicaments à usage humain ; Santé LU",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=5"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains.html",
+        "https://santesecu.public.lu/fr/espace-citoyen/departement-sante/medicaments-humains.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "BE/LU e-PIL pilot (hospital products)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "In the pilot, selected centrally authorised hospital-only products marketed in Belgium and/or Luxembourg have no paper PL; the PL is online on trusted websites. It rests on a derogation from Article 58 of Directive 2001/83/EC.",
+      "details": "Start 1 August 2018 with about 15 products, planned for 24 months. For all other products the paper PL stays mandatory. Current status: see LU-leaflet-epil-status.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA workshop presentation \"E-PIL Belgium & Luxembourg Pioneer Pilot Project\", pp. 3–5",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/presentation/presentation-e-pil-belgium-luxembourg-pioneer-pilot-project-n-lambot_en.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-leaflet-epil-status",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Extension of the pilot",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "According to search-engine summaries the pilot was extended to 1 August 2022 and again to 1 August 2025, and the Luxembourg page (updated January 2026) still lists it as a pilot for hospital-only products.",
+      "details": "The Luxembourg e-PIL pages returned \"404\" and were not read. Do not remove a paper PL on this basis.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "web search summary of santesecu.public.lu and afmps.be pages, 2026-12-19 (pages not read); compare recherche/laender/BE.md",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "LU-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Conditions for shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Shared packs are the normal case. Conditions: same name and strength; same product information in all countries; consistent with the SmPC; readable; same legal status; blue-box information of each country fulfilled.",
+      "details": "Accepted partners in the DPM documents: BE, Benelux, DE, FR, AT. French packs (FR/LU) are therefore explicitly possible (the earlier version of this file left this open). For products not marketed in Luxembourg a shared pack is recommended, not mandatory.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM packaging guideline v2, pp. 3–6 ; DPM procedures v5.3, p. 4",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-otc",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "No Luxembourg labelling rule for OTC products found.",
+      "details": "OTC products must not carry a unique identifier unless in the EU scope (see LU-safety-features).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 43 ; LMVO FAQ",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=43"
+      },
+      "weitere_links": [
+        "https://www.lmvo.lu/faq"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Luxembourg reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Luxembourg details in the language of the text.",
+      "details": "guichet.lu offers one route for professionals and one for patients, to the DPM or the CRPV Nancy.",
+      "textvorgabe": "French: \"Centre Régional de Pharmacovigilance de Nancy ou Division de la pharmacie et des médicaments de la Direction de la santé / Site internet : www.guichet.lu/pharmacovigilance\". German: \"Centre Régional de Pharmacovigilance de Nancy oder Abteilung Pharmazie und Medikamente (Division de la pharmacie et des médicaments) der Gesundheitsbehörde in Luxemburg / Website : www.guichet.lu/pharmakovigilanz\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V, Version 36, 27.10.2026 ; DPM packaging guideline v2, p. 4 ; guichet.lu",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf#page=4",
+        "https://guichet.public.lu/fr/entreprises/sectoriel/sante/medecins/notification-effets-indesirables-medicaments.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-other-child-warning",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Child-safety sentence",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Use the sentence of the QRD template in the language of the pack; no Luxembourg variant.",
+      "details": "For the German sentence see DE.md, DE-bluebox-child-warning.",
+      "textvorgabe": "French: \"Tenir hors de la vue et de la portée des enfants.\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "French MRP/DCP/referral product information template v4.2",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/fr/documents/template-form/mutual-recognition-decentralised-referral-product-information-template-version-42_fr.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-other-shortage",
+      "thema": "Other",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Shortages, zero-day procedure, derogations",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A stop of marketing, temporary or final, is notified at the latest two months before, except in exceptional circumstances. In shortages the DPM can agree to a zero-day MRP; a product registered in FR, DE, BE or AT is needed.",
+      "details": "Contacts: infoshortages@ms.etat.lu ; derogations to the MA: regulatorydpm@ms.etat.lu. The conditions for a derogation with foreign-language packs are not published in the documents read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM, Indisponibilité (quoting Article 8-3 (2) of the regulation of 15 December 1992) ; DPM procedures v5.3, pp. 7, 12–13",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/indisponibilite-commercialisation.html"
+      },
+      "weitere_links": [
+        "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=7"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-other-herbal",
+      "thema": "Other",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Traditional herbal products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "National simplified registration with eCTD through CESP, national texts and the MA of Belgium or another country of origin.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM procedures v5.3, p. 11",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/procedures-for-marketing-authorisation-applications-in-luxembourg-en.pdf#page=11"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-other-rmp-material",
+      "thema": "Other",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Educational material",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Material for additional risk minimisation (guides, patient cards) needs DPM approval before distribution; for new products submit at least three months before launch.",
+      "details": "Send mock-ups as PDF to pharmacovigilance@ms.etat.lu; for changes a Word file with tracked changes.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM-COM-2021-001, Version 4.0, 06/2024, pp. 1–2",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/politique-sante/ministere-sante/direction-sante/div-pharmacie-medicaments/RMA-submission-and-approval-requirements.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LU-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Changes to watch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No published plan for new national labelling rules found in the sources read.",
+      "details": "Watch new versions of the two DPM documents, which changed several times since 2025, and the future of the e-PIL pilot.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DPM, Procédures internes",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains/autorisation-mise-sur-le-marche/procedures-luxembourg.html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

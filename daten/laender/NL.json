@@ -1,0 +1,1077 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "NL",
+    "name": "Niederlande",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Benelux"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/NL.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "NL-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MEB assesses the whole pack, not only the mandatory text. Legal basis: Geneesmiddelenwet (Medicines Act) chapter 7, Arts. 50(2), 51(1), 69; Regeling Geneesmiddelenwet (Medicine Law Regulation) chapter 4a, Art. 3.7.",
+      "details": "Further policy documents: MEB 8 (excipients), MEB 13 (names, 01.11.2024), MEB 14 (parallel import, 29.04.2026), MEB 37 (legal status, 19.01.2026), MEB 39 (RVG numbers), MEB 45 (risk minimisation measures, August 2026), MEB 47 (combination packs). The law itself was not read on wetten.overheid.nl (bot check); articles are quoted as given by the MEB.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, ch. 1–2, pp. 6–7 ; MEB policy documents page (see above)",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=6"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Dutch is mandatory",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Text on outer and primary pack and the leaflet must be in Dutch, clearly legible and indelible (Art. 4a.3 of the Regulation). More languages are allowed if the company declares that all versions give the same information (blue box data excepted).",
+      "details": "Dutch names of cities and countries are used (\"Praag\", \"Boekarest\").",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, ch. 2–3.1, pp. 7–8, Annex 1 no. 11, p. 46 ; MEB 5, ch. 2, p. 5",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=7"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-languages-02",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Exemption from Dutch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only in very exceptional cases and only for products given exclusively by professionals: critical product with few users, or a manufacturing process that does not allow different language packs (e.g. some radiopharmaceuticals). English is the only accepted alternative. If the patient administers the product, the pack must be in Dutch.",
+      "details": "Request with reasons and English mock-up to NLtranslationexemptionCP@cbg-meb.nl; explain why a multilingual pack (e.g. with Belgium) is impossible. The dossier still needs a Dutch label text. The Dutch leaflet may in such cases come WITH instead of IN the pack. Orphan medicines: through EMA. Temporary exemption in shortages: Medicine Shortages and Defects Notification Centre (https://www.medicineshortagesdefects.nl/).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 3.1.3, pp. 8–9 ; MEB 5, 5.3, pp. 13–14",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-languages-03",
+      "thema": "Languages",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "MA without Dutch texts (product not marketed)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP products that will not be marketed in NL can be authorised with English SmPC and leaflet and without mock-ups. Tell the MEB within two weeks after the end of the procedure; if the MEB receives neither translations nor a message in that time, it assumes the product will not be marketed.",
+      "details": "Before launch, submit Dutch texts, mock-ups and the latest EU texts by national Art. 61(3) procedure and wait for approval.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 41, ch. 2, pp. 4–6",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/binaries/medicines-evaluation-board/documenten/policy-documents/2023/01/01/meb-41-meb-policy-concerning-marketing-authorisations-without-dutch-translations-of-the-product-information-and-or-mock-ups/MEB41-161018EN-HandelsvergunningenzonderNLvertaling.pdf#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "OTC: accepted, not required. Rx: the price could be printed on the pharmacy label, not mandatory.",
+      "details": "MEB 6 does not mention the price.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 45",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=45"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"The reimbursement conditions are accepted but not required on the labelling.\"",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 45",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=45"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "One of four classes must be printed on outer and primary pack (not on blisters and small packs).",
+      "details": "MEB 6 gives only the abbreviations without full stops – the safest choice. \"NR\" is a collective term for all OTC classes, not a pack term. The MEB fixes the class. Switch Rx→OTC: type II (C.z); to AV: type II, or type IB if the substance is already on the GS list. After a change of class the inspectorate (IGJ) gives up to 12 months to adapt, unless public health needs immediate action.",
+      "textvorgabe": "- Rx: \"UR\" or \"Uitsluitend Recept\" (prescription only) - \"UA\", \"U.A.\" or \"Uitsluitend apotheek\" (pharmacy only) - \"UAD\", \"U.A.D.\" or \"Uitsluitend apotheek en drogist\" (pharmacy and drugstore only) - \"AV\", \"A.V.\" or \"Algemene verkoop\" (general sale)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 45 ; MEB 6, Annex 1 no. 14, p. 48, Annex 2, p. 54 ; Q&A Non-variations, ch. 3, pp. 7–8 ; \"Enforcement term after change in legal status of supply\" – local file quellen/english.cbg-meb.nl/enforcement-term-after-change-in-legal-status-of-supply.html",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=45"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "RVG / RVH number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "NP/MRP/DCP products carry the national number: \"RVG\" (or \"RVH\" for homeopathics), capitals without full stops, followed by the number. It must also be in section 6 of the leaflet. CP products use the EU number without RVG.",
+      "details": "Combined numbers are printed in full, e.g. \"RVG 08916//104217\" or \"RVG 55595=03869\". Parallel imports: own number // number of the reference product. Not needed on blisters and small primary packs (Annex 2). Combination packs have their own number. A bar code (EAN) is accepted, not required. The ZI number (Z-Index) is mentioned in none of the documents read.",
+      "textvorgabe": "\"RVG\" / \"RVH\" + number ; leaflet: \"Dit medicijn is in het register ingeschreven onder <RVG><RVH><EU> nummer.\" (This medicine is registered under number …)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, pp. 45–46 ; MEB 6, Annex 1 no. 12, p. 48, Annex 2, p. 54 ; MEB 5 (NL), Annex 1, p. 26",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=45"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MAH address, representative, distributor",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH name and address must be on the pack. A second address for enquiries (representative) is allowed. The term \"local representative\" is NOT accepted; a distributor may not be named as such.",
+      "details": "No PO box; street, number and city. The country can be left out for Dutch addresses; foreign addresses need the country. Phone: general company number only, no patient-support lines. No copyright statements. Pharmacy chains and licence holders may not be listed.",
+      "textvorgabe": "preferred heading \"Voor correspondentie en inlichtingen:\" (For correspondence and information:)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, Annex 1 no. 11, pp. 46–48 (NL version p. 48) ; MEB 5, Annex 1, pp. 25–26",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=46"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Patented indications (leaflet sentence)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If a patented indication is left out of the printed leaflet, section 1 must contain a fixed sentence.",
+      "details": "Conflict: Rev. 28 (p. 46) has an older wording: \"Product bevat als werkza(a)m(e) bestandde(e)l(en) <…>, dat (die) ook is (zijn) goedgekeurd voor andere aandoeningen die niet in deze bijsluiter staan vermeld. Vraag uw arts of apotheker als u nog nadere vragen heeft.\" The meaning is the same; the national MEB text is recommended. Removing an indication always needs a variation.",
+      "textvorgabe": "MEB 5 (July 2025): \"<Productnaam> bevat als werkzame stof <stofnaam>, dat ook is goedgekeurd voor andere aandoeningen die niet in deze bijsluiter staan vermeld. Vraag het uw arts of apotheker als u nadere vragen heeft.\" (EN: <Product> contains <substance>, which is also approved for other conditions not listed in this leaflet. Ask your doctor or pharmacist if you have further questions.)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 5 (NL), Annex 1, p. 21 ; MEB 5, 4.2, p. 7 ; CMDh/258/2012 Rev. 28, October 2026, p. 46",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-5-package-leaflet-of-pharmaceutical-products/MEB+5-2507-EN-Labelling+of+pharmaceutical+products.pdf#page=21"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Pharmacy sticker texts and child resistance",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Texts of usual pharmacy stickers may be pre-printed if the standard sticker layout is used. For child-resistant packs only one claim is accepted. Claims for seniors are not allowed.",
+      "details": "The claim must be substantiated in the dossier. It replaces \"child resistant\", \"child safe\" etc. from the European text. \"Seniorvriendelijke verpakking\" is refused.",
+      "textvorgabe": "\"Moeilijk te openen door kinderen\" (Difficult for children to open) ; sticker example \"niet om in te nemen\" (not for oral use)",
+      "symbol": "example: blue band with white text",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 4.4.6, p. 24, 5.8, p. 29 ; MEB 5, 4.7, p. 11",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=24"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-bluebox-other-03",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "In-use shelf life of OTC products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "National rule since September 2016, beyond the EU rules: OTC, traditional herbal and homeopathic products in resealable packs must state the shelf life after opening on outer and primary pack, in SmPC and leaflet – even if it equals the normal shelf life.",
+      "details": "For MRP/DCP the blue box can be used. Existing products: add it by Art. 61(3) if the SmPC already has the data, otherwise type IB B.II.f.1.z.",
+      "textvorgabe": "\"Deze datum geldt ook als de <verpakking><flacon><tube><…> is geopend.\" (This date also applies after opening) ; \"Na opening van de <verpakking><flacon><tube><…> nog <XX dagen/weken/maanden> houdbaar.\" (After opening, keeps for XX days/weeks/months)",
+      "symbol": "optional pictograms F2–F13 of the Positive List",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, Annex 1 no. 8, pp. 44–46 (NL version p. 45) ; MEB 5, Annex 1, pp. 24–25",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=44"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Positive List of Pictograms (voluntary)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No pictogram is mandatory unless it is a condition of the marketing authorisation (e.g. valproate). If used, take only the standard pictograms of the MEB Positive List, together with the fixed Dutch caption, after MEB approval.",
+      "details": "Groups: A use, B route, C warnings, D time of intake, E contact, F storage, G general. The caption can be short or long. The pictogram may not be modified. CP: announce the pictograms at the start of the linguistic review. MRP/DCP: not part of the common texts, decided in the national phase. Files (.eps, .pdf, .svg, .png) are ordered with an MEB form (https://fd8.formdesk.com/collegeterbeoordelingvangenees/aanvraagpictogrammenset) – not used here. Images taken from the MEB 6 PDF (screen quality): overview quellen/symbole/NL-positive-list-pictograms-overview.png ; single examples NL-driving-caution.png, NL-driving-prohibited.png, NL-pregnancy-prohibited.png, NL-store-in-refrigerator.png, NL-general-warning.png.",
+      "textvorgabe": "captions of the list, e.g. C2 \"Autorijden: let op\" (driving: caution) ; C3 \"Autorijden: verboden\" (driving: prohibited) ; C9 \"Zwanger: verboden\" (pregnant: prohibited) ; C11 \"Drink geen alcohol\" (do not drink alcohol) ; F1 \"Bewaren in de koelkast\" (store in refrigerator) ; G1 \"Let op!\" (caution)",
+      "symbol": "at least 0.7 cm high and wide ; fixed colours (white and light blue on dark blue; yellow triangle = caution, red circle with cross = prohibited, green box with tick = safe) ; black and white only with reasons ; no mix of colour and black/white on one pack",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 4.4.2, pp. 18–19, Annex 5, pp. 60–70 ; CMDh/258/2012 Rev. 28, October 2026, p. 45 ; MEB 5, 4.5, pp. 9–11 ; MEB page \"Medicine pictograms\" – local file quellen/english.cbg-meb.nl/mah-medicine-pictograms.html",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=18"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other images, logos, recycling signs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only the MAH logo is allowed. Graphic elements may cover at most one third of the face. No photographs except of the dosage form (one unit only, true to the product). Recycling and bottle-bank signs may not stand on the outside of the pack (inside flap or bottle label is fine).",
+      "details": "A parent company may be shown only with the MAH logo on the same face and a text such as \"part of Company Y group\". Slogans such as \"We care for your health\" and references to doctors, pharmacists or science are refused as promotion. Other images are assessed case by case. No CE mark of a device in the leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 4.3–4.4.3, pp. 15–21 ; MEB 5, 4.5.3, p. 11",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=15"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Data Matrix and anti-tampering device",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "As in Delegated Regulation (EU) 2016/161. The Netherlands use no national number: \"NN\" does not appear on the pack and is shaded grey in the label text.",
+      "details": "Product code = GTIN according to the MEB FAQ. Codes should stand on the same side as the Data Matrix; another side only for lack of space. A seal over text must be transparent. Anti-tampering devices on OTC packs are allowed, unique identifiers are not (unless Annex II). Packs not in scope: \"Niet van toepassing\" (not applicable) in sections 17/18 (Dutch QRD wording; check the template). Verification organisation: NMVO. A QR link may be included in the Data Matrix.",
+      "textvorgabe": "PC, SN (readable), \"Lot\"/\"Batch\", \"Exp\"",
+      "symbol": "GS1 Data Matrix ; its position must be shown on the mock-up",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MEB 6, 4.4.4–4.4.5, pp. 22–23, Annex 1 nos. 17–18, pp. 50–51 ; MEB FAQ Falsified Medicines Directive",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/topics/marketing-authorisation-product-information-requirements/mah-falsified-medicines-directive/faq"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The product name must be in Braille on the outer pack. A completed MEB Braille declaration is always required, also when Braille is left out.",
+      "details": "Exemption for products given only by professionals and not handed to patients. If space is short, the salt, the company name and (OTC) additions such as flavour can be left out. No sample box is needed. Parallel import: foreign Braille name is enough.",
+      "textvorgabe": null,
+      "symbol": "uncontracted (grade 1) Braille; contracted Braille is not accepted, not even on small packs ; Marburg Medium strongly recommended ; may run across printed text",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 3.1.2, p. 8, Annex 1 no. 16, pp. 49–50, Annex 2, p. 55",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Colour mock-ups of outer and primary pack in final layout are needed before marketing, as digital files only. All strengths and forms; not every pack size if the layout is the same.",
+      "details": "Wallet packs need a physical sample. Sticky notes are allowed for small text changes during a procedure, not for layout or colour and not in the implementation stage. A company style can be assessed by national Art. 61(3) notification (60 days). The same product may not have different colour schemes at the same time except while old stock is sold out. White boxes with a full label are possible case by case. No mock-up of the leaflet is needed, but a \"Declaration regarding the technical aspects of the readability\" – except if pictograms or a QR code are added to the leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, ch. 3.2, pp. 10–13, 5.1, p. 25 ; MEB 5, 3.3, p. 6, 4.5.1, p. 9, Annex 2, p. 29 ; MEB page \"Labelling\" – local file quellen/english.cbg-meb.nl/mah-labelling.html",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=10"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-content",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Text rules that differ from common practice",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name, strength and form as one unit exactly as in SmPC 1, active substance on the second line. \"µg\" is never allowed; write \"microgram\" in full, \"mcg\" only for lack of space.",
+      "details": "One or two active substances: full composition on the main face. Expiry: month as 2 digits or at least 3 letters, year with 4 digits. No percentages for strength except where usual (e.g. sodium chloride 0.9 %). Claims such as \"alcohol-free\" or \"sodium-free\" are refused. Blisters: name, strength, form, active substance, MAH, batch, expiry; batch and expiry may be punched instead of printed (show the place on the mock-up).",
+      "textvorgabe": "\"microgram\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 5.5, pp. 27–28, Annex 1 nos. 1–3 and 8, pp. 36–43",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=27"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Route",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Text changes that follow from a type I or II variation are part of that variation. Changes only to leaflet, labelling or logo: Art. 61(3) notification. The MEB aims at 90 days; there is no tacit approval after 90 days.",
+      "details": "Documents for 61(3): clean and track-changes versions, signed declaration that nothing else was changed, mock-up for label changes. Changes of the Dutch text only (MRP/DCP) are notified only in NL. Purely national products: one identical change for several products is possible, with one form and one eCTD per product. Electronic submission through CESP is mandatory. Change of MAH: outside the Variation Regulation, 60 days, with mock-ups.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Q&A Non-variations, ch. 1–2, pp. 2–6 ; \"Submission via CESP\"",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/topics/marketing-authorisation-submitting-a-dossier/mah-submission-via-cesp"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Timelines and when a change may be used",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National products: type IA valid within 30 days, notified after implementation. Type IB: may be implemented 30 days after start unless the MEB objects. Type II: only after written approval (164 days; new indication 194 days).",
+      "details": "Date of revision: IA = own implementation date; IB national = day 30; II national = MEB approval; MRP = date of approval by the RMS. When NL is CMS, the MEB sends a national approval only if the product information changes.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Q&A Variations, Q 4.1, 4.2, 4.4, pp. 6–9",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/qa-variations/261106en-qa-variaties.pdf#page=6"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Implementation period",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "For type IB and II the applicant must propose an implementation date on the form; without it the application is invalid. Up to 6 months is in general acceptable, longer needs reasons. Safety-relevant changes as fast as possible.",
+      "details": "\"With the next scheduled production run\" is an accepted proposal. If the MEB does not object, the proposed date counts as approved. A separate sell-off period for released packs is not given; MEB 6 accepts old and new layout side by side until old packs are sold out.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Q&A Variations, Q 4.2, pp. 7–8 ; MEB 6, 3.2.6, p. 12",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/qa-variations/261106en-qa-variaties.pdf#page=7"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Dutch texts and mock-ups: when to send",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National procedures: Dutch texts with the application. Mock-ups: type IA and IB with the application; type II at the start of the national implementation phase (MRP) or in the second round (national).",
+      "details": "MEB 41 asks for mock-ups only if layout or colours change. A missing mock-up does not make a type IA invalid; the MEB will request it. For MRP translations the MEB refers to the CMDh best practice guides and gives no own number of days.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Q&A Variations, Q 2.3 and 2.5, pp. 3–4 ; MEB 41, ch. 4, p. 7",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/qa-variations/261106en-qa-variaties.pdf#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Nearly all variations are covered by the annual fee. Exceptions are listed in Arts. 7.2–7.4 of the Medicine Law Regulation.",
+      "details": "Fees went up by 5.8 % on 1 January 2026.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB page \"Fees and product types\" (2026) – local file quellen/english.cbg-meb.nl/mah-fees-and-product-types.html",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/latest/news/2026/01/01/meb-fee-rate-change-as-of-january-2026"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Dutch leaflet: national additions",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The leaflet follows the QRD template plus national sentences. Dutch, simple language; literal translations from English may be refused.",
+      "details": "Not accepted: doping warnings, names of patient associations, CE mark. Readability test for new applications and important changes (bridging possible). References to a toxicological centre are replaced by the nearest emergency department.",
+      "textvorgabe": "- \"Dit medicijn is in het register ingeschreven onder <RVG><RVH><EU> nummer.\" (registration number) - \"Meer informatie over dit medicijn is beschikbaar op de website van het CBG (www.cbg-meb.nl)\" (more information on the MEB website) – section \"other information sources\" - \"Gedetailleerde informatie over dit medicijn staat op de website van het CBG: www.geneesmiddeleninformatiebank.nl.\" (detailed information is on the MEB website; printed leaflet, p. 21) - \"De volgende informatie is alleen bestemd voor artsen of andere beroepsbeoefenaren in de gezondheidszorg.\" (only for healthcare professionals) – if such a part is added",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 5, pp. 5–7, 11, Annex 1, pp. 20–27 (Dutch version for wording)",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-5-package-leaflet-of-pharmaceutical-products/MEB+5-2507-EN-Labelling+of+pharmaceutical+products.pdf#page=5"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "QR codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed on pack and leaflet for approved product information and risk-minimisation material, not for advertising. The full URL must be printed next to the code. Less prominent than mandatory text.",
+      "details": "Submit a declaration (CP: EMA form; MRP/DCP: CMDh Annex 2; national: MEB form) and actual-size mock-ups. Deadline in a new application: DCP/MRP day 106, national second round. The MEB web page still shows an older sentence; MEB 5 (July 2025) is the newer policy text.",
+      "textvorgabe": "last sentences of the leaflet (MEB 5, Dutch version p. 29): \"… is de meest actuele informatie op onderstaande 3 manieren te vinden: • Scan de QR-code met de camera op uw smartphone of tablet. • Ga naar de volgende link: <…> • Ga naar www.geneesmiddeleninformatiebank.nl. Typ de naam van uw medicijn in de zoekbalk.\" (EN: the latest information can be found in 3 ways: scan the code, go to the link, or search on the MEB database)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 5, Annex 2, pp. 28–29 ; MEB 6, Annex 3, pp. 56–57 ; MEB page \"QR code\" – local file quellen/english.cbg-meb.nl/mah-qr-code.html",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-5-package-leaflet-of-pharmaceutical-products/MEB+5-2507-EN-Labelling+of+pharmaceutical+products.pdf#page=28"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-leaflet-03",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "e-PIL pilot in hospitals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Since 1 January 2025 certain medicines used only in hospitals may be supplied without paper leaflet (pilot). All other products need the paper leaflet.",
+      "details": "The pilot was planned until the end of 2026. The European Commission (letter signed 18.06.2026) supports an extension until the electronic leaflet is implemented under the new Pharmaceutical Directive, expected by the end of 2028. The formal Dutch extension decision and the product list were not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "European Commission, SANTE.D.1 letter ; Kamerstuk 29 477, nr. 973, 28.05.2026, pp. 20–21",
+        "abschnitt": null,
+        "link": "https://www.tweedekamer.nl/downloads/document?id=2026D63163"
+      },
+      "weitere_links": [
+        "https://zoek.officielebekendmakingen.nl/kst-29477-973.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Packs for several countries are allowed if content, layout and font size meet Dutch rules, information is the same in every language and each language block is marked with the country code (e.g. \"NL\").",
+      "details": "MA data and blue box items may differ and need no translation. A shared leaflet with Belgium has one Dutch text with the blue box items of both countries. Non-EEA countries only if the SmPC is identical.",
+      "textvorgabe": "country code \"NL\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 3.1.4, p. 9 ; MEB 5, 5.1, p. 12",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=9"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "The pack must show at least indications and contraindications in plain language; dosage may be added; if space is short refer to the leaflet. An abbreviated indication on the front is optional and must come from the MEB 21 list or be approved.",
+      "details": "The abbreviated indication must be less prominent than the name and never replaces the full indication. New abbreviated indications are requested within an application or a variation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, Annex 1 no. 15, pp. 48–49, 4.4.3, p. 21 ; MEB 21, ch. 2–3, pp. 3–4",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=48"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reporting body to be named in SmPC 4.8 and leaflet section 4.",
+      "details": "",
+      "textvorgabe": "\"Nederlands Bijwerkingen Centrum Lareb / Website: www.lareb.nl\" (Netherlands Pharmacovigilance Centre Lareb)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA QRD Appendix V, version 36, 27.10.2026",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-other-01",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Hospital unit-dose packs (EAV/EAG)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Every single unit must carry the minimum blister particulars.",
+      "details": "If material and size are already approved, EAV packs can be added by a national Art. 61(3) notification; no MRP variation is needed. Packs that differ must be listed separately in the dossier and SmPC 6.5.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB 6, 5.5, pp. 27–28 ; MEB 5, 5.5, pp. 14–15",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=27"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-other-02",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Dutch label on the outer pack with name and address of the company responsible for the packaging. Warnings, indications and dosage as on the Dutch reference product.",
+      "details": "The primary pack can stay without a Dutch label if labelling would harm the patient (e.g. loss of sterility) and the leaflet explains it. New unique identifier needed. Foreign indications that are not approved in NL must be covered.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MEB 6, 5.3, pp. 25–27 ; MEB FAQ Falsified Medicines Directive (see NL-safety-features)",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/site/binaries/site-content/collections/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products/MEB+6-2505-EN-Labelling+of+pharmaceutical+products.pdf#page=25"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-other-03",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shortages: temporary foreign pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A pack from another EEA country can be supplied for a limited time (generally up to 3 months) with permission, if it differs only in the packaging.",
+      "details": "Dutch leaflet in or with the pack; nationally licensed products get a label with RVG number, Dutch name and MAH; safety features must be present. Request through the shortages notification centre.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MEB page \"Temporarily supply of a medicinal product in a different packaging\" – local file quellen/english.cbg-meb.nl/mah-temporarily-supply-of-a-medicinal-product-in-a-different-packaging.html",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "NL-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "New EU legislation",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No change of duties yet. The minister announced a low-policy implementation: digital-only leaflets will not be introduced broadly at once.",
+      "details": "Under the revised EU rules paper and electronic leaflets are both required unless a Member State allows digital only; patients keep the right to a free paper version (minister's answer, May 2026).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Kamerstuk 29 477, nr. 973, 28.05.2026, pp. 20–21",
+        "abschnitt": null,
+        "link": "https://zoek.officielebekendmakingen.nl/kst-29477-973.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

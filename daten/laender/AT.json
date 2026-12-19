@@ -8,19 +8,62 @@
     "gruppen": []
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Fassung gültig ab Oktober 2026 – Abgleich noch offen"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/AT.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "AT-preis",
-      "thema": "Blue Box",
+      "id": "AT-authority",
+      "thema": "Authority and legal basis",
       "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is the BASG (Bundesamt für Sicherheit im Gesundheitswesen), with AGES Medizinmarktaufsicht. Legal basis: AMG § 15 (Fachinformation = SmPC), § 16 (Gebrauchsinformation = PL), § 17 (Kennzeichnung = labelling), § 17a (homeopathics), § 24 (changes), § 25a (transition after changes); KennV 2008; GebrauchsinfoV 2008.",
+      "details": "§ 49 KennV: centrally authorised products are outside the KennV except for country-specific information. Contacts in the mock-up guide: nat@basg.gv.at (national), basg-cms@basg.gv.at (AT as CMS), rms@basg.gv.at (AT as RMS).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG, consolidated 19.12.2026 ; KennV 2008, consolidated 19.12.2026, § 49 ; BASG L_Z116_03, p. 8",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827",
+        "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z116_Leitfaden_zur_Aufmachung_Mock-up_von_Arzneispezialitaeten.pdf#page=8"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Preis",
-      "anforderung": "nicht_erwuenscht",
+      "angabe": "German; further languages with identical content",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -29,19 +72,1442 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Preis auf der Packung nicht erwünscht.",
-      "details": "",
+      "kurz": "Labelling and PL must be in German. Labelling uses Latin letters and Arabic numerals. Several languages are allowed if all give the same information, except company- and country-specific particulars.",
+      "details": "Minimum type size: capital letters at least 1.8 mm high for the product name block (§ 3 KennV) in every case and for the other particulars where space allows; in the PL at least 1.8 mm. The BASG guide equates 1.8 mm with 8 pt. Braille is needed in every language on the label (§ 26 KennV).",
       "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG §§ 16 (1), 17 (1) ; KennV §§ 2, 26 ; GebrauchsinfoV § 2",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-languages-exemptions",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "English packs (exemption § 16 (6) / § 17 (10) AMG)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "BASG can waive particulars or the German language if the product is not given directly to the patient or if there are serious availability problems. The permanent exemption is meant for English multi-country packs.",
+      "details": "Only English is accepted as the other language. The exemption covers printed materials only; the outer pack must carry all Austrian blue-box items; an electronic-only PL is not accepted. Application by e-mail to qrd@basg.gv.at with form F_Z90, justification letter, texts with deviations shaded grey and final mock-ups; decision within 45 days. Multilingual packs that include German need no exemption.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG §§ 16 (6), 17 (10) ; BASG L_Z173, 31.05.2024",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z173_Guideline_Exemptions_AMG.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-cmdh",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Austrian entry in the CMDh Blue-box document (NP/MRP/DCP)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Label: price and reimbursement \"not required and not wanted\"; legal status; batch-release statement for vaccines and blood derivatives; EAN accepted, not required; \"The marketing authorisation number is required on the labelling (Z.Nr.: …)\"; driving warning with symbol; self-adhesive label for blood derivatives and vaccines; recycling symbols accepted, not required. PL: Z.Nr.; anti-doping note if applicable; driving warning, symbol optional.",
+      "details": "The entry agrees with the KennV and GebrauchsinfoV on these points. Small differences: the CMDh label template for the adhesive label uses \"Ch.B.:\", the KennV allows several batch prefixes; the anti-doping sentence differs slightly from the BASG FAQ (see AT-symbols-other).",
+      "textvorgabe": "\"rezept- und apothekenpflichtig\" ; \"apothekenpflichtig\" ; \"Z.Nr.: …\" ; \"Achtung: Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen.\" ; \"Charge staatlich freigegeben\" ; \"Charge verkehrsfähig\"",
+      "symbol": "driving symbol based on the danger sign of the Austrian Road Traffic Act, colour free (see AT-symbols-driving)",
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements, Rev. 1 (2013)",
-        "abschnitt": "Austria",
-        "link": null
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, pp. 2–4",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
       },
-      "stand": "2013",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "zu_pruefen"
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-cp",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Blue box for centrally authorised products (European Commission guideline)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Same main items as for NP/MRP/DCP: no price, no reimbursement; legal status; batch-release statement; EAN accepted, not required; adhesive label (name, expiry, batch) on each primary pack of blood derivatives and vaccines; driving pictogram with text; Grüner Punkt accepted; anti-doping warning in the PL.",
+      "details": "The Austrian entry was updated in August 2026. \"If the supply is not restricted to pharmacies, this has to be declared appropriately.\"",
+      "textvorgabe": "\"rezept- und apothekenpflichtig\" ; \"apothekenpflichtig\" ; \"Charge staatlich freigegeben\" ; \"Charge verkehrsfähig\" ; \"Achtung: dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen.\"",
+      "symbol": "driving pictogram",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "European Commission, Guideline on the packaging information of medicinal products for human use authorised by the Union, Rev. 14.9 (update August 2026 for AT), Annex, pp. 14–15",
+        "abschnitt": null,
+        "link": "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf#page=14"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"The price is not required and not wanted on the labelling.\"",
+      "details": "Same statement in the Commission guideline for CPs.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 2 ; Commission guideline Rev. 14.9, p. 14",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf#page=14"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"The reimbursement conditions are not required and not wanted on the labelling.\"",
+      "details": "Same statement in the Commission guideline for CPs.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 2 ; Commission guideline Rev. 14.9, p. 14",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf#page=14"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Prescription / pharmacy status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Prescription-only products and pharmacy-only products must say so. Blue box: \"rezept- und apothekenpflichtig\" for prescription products, \"apothekenpflichtig\" for non-prescription products.",
+      "details": "Products not reserved to pharmacies carry a notice on retail sale; § 22 (2) KennV gives no fixed sentence and the blue box says it must be \"declared appropriately\". The KennV accepts \"verschreibungspflichtig\" as an equal alternative; the Blue-box document lists only the \"rezept-\" form, so use that one for new MRP/DCP packs.",
+      "textvorgabe": "\"rezeptpflichtig\" or \"verschreibungspflichtig\" ; \"apothekenpflichtig\" ; combined \"rezept- und apothekenpflichtig\" or \"verschreibungs- und apothekenpflichtig\". Radiopharmaceuticals: \"Rezeptpflichtig. Abgabe nur an Inhaber einer Bewilligung für den Umgang mit radioaktiven Stoffen gemäß Strahlenschutzgesetz\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 2 ; KennV §§ 21, 22",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Z.Nr., batch, expiry, EAN",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The marketing authorisation number is required on the label and in the PL. Expiry date as month and year. Batch number with prefix. EAN code accepted, not required.",
+      "details": "Correction: \"EXP\"/\"Exp.\" and \"Lot.\" are allowed on all packs, not only on blisters and small containers. For EAN on serialised packs see AT-safety-features: AMVO asks to remove it.",
+      "textvorgabe": "number: \"Z. Nr.\" or \"Zul. Nr.\" (registration: \"R. Nr.\" or \"Reg. Nr.\"), also \"Z.-Nr.\" / \"R.-Nr.\" ; expiry: \"Verwendbar bis\", \"Verw. bis\", \"EXP\" or \"Exp.\" ; batch: \"Charg. B\", \"Ch. B.\", \"Ch.-B\", \"Charg. Nr.\", \"Ch. Nr.\", \"Ch.\" or \"Lot.\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, pp. 2–3 ; KennV §§ 15, 19, 20, 38 ; GebrauchsinfoV § 30",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-pzn",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Austrian Pharmazentralnummer (PZN)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No rule in the KennV or the blue box asks for the PZN in print. For products with safety features the PZN is part of the product code (NTIN) and must be uploaded through the EU Hub as \"National Code\", for single- and multi-market packs.",
+      "details": "Seven digits: six identify the item, the seventh is the check digit. Issued by ARGE Pharma in the Fachverband der Chemischen Industrie Österreichs. Published in the \"Warenverzeichnis\" of the Österreichischer Apothekerverlag.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AMVO, Coding Rules for Austria, Version 5, 09/2026, pp. 5–7, 11",
+        "abschnitt": null,
+        "link": "https://www.amvs-medicines.at/media/ipdmnf0b/amvo_coding-rules_v5_en.pdf#page=5"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MAH, distributor",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and address of the MAH (with country if abroad). No Austrian rule asks for a local representative on the pack.",
+      "details": "Telephone, fax or e-mail address may be added on label and PL. MAH websites are not accepted, and a PO box alone is not sufficient (BASG style guide). A distributor in Austria is notified to BASG, alone or with a text-relevant variation; the annual flat fee covers it. The PL names MAH and manufacturer with address.",
+      "textvorgabe": "prefix \"Zulassungsinhaber\", \"Registrierungsinhaber\" or \"Pharmazeutischer Unternehmer\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV § 18 ; GebrauchsinfoV § 27 ; BASG L_Z44 version 09, p. 3 ; BASG FAQ distributor",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829",
+        "https://basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z44_Stilistische_Belange.pdf#page=3",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/distributor-in-austria"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-traceability",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Self-adhesive labels for blood products and vaccines",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products made from human blood or plasma (not if albumin is only a stabiliser) and vaccines may be supplied only with self-adhesive labels in the pack, one per unit or possible single dose, attached to the inner packaging.",
+      "details": "Capital letters at least 1.6 mm; material must stay legible and adhere to the documentation.",
+      "textvorgabe": "per label: product name, expiry with prefix, batch with prefix. Blue-box layout: \"< Product name > / Verw. bis: / Ch.B.:\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 50a–50c ; CMDh/258/2012 Rev. 28, October 2026, p. 3",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Further label particulars of the KennV",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "§ 4 INN up to three active substances; § 7 avoid decimals, write out \"Mikrogramm\", \"Nanogramm\" and \"Million(en)\"; § 8 excipients with known effect, all excipients for injectables, topicals and eye products; § 11 (3) space for the prescribed dosage; § 12 child-safety notice; § 14 preparation notices; § 23 reference to the PL; § 44 bundles; § 47 dental; § 48 samples.",
+      "details": "§ 12 demands a notice to store \"außerhalb der Reich- und Sichtweite von Kindern\" but no fixed sentence; the German QRD template uses \"Arzneimittel für Kinder unzugänglich aufbewahren.\" The sample text must not be removable. Additional useful information is allowed if it agrees with the PL (§ 40).",
+      "textvorgabe": "§ 23: \"Gebrauchsinformation beachten\" or \"Packungsbeilage beachten\" ; § 14: \"Die Zubereitung hat durch den Apotheker oder Arzt zu erfolgen\" + \"Gebrauchsfertig gemacht am/um:\" + \"Nach Zubereitung innerhalb von ... Stunden/Tagen/Monaten zu verwenden\" ; § 44 inner pack: \"Teil einer Bündelpackung, Einzelverkauf unzulässig\", outer wrap: \"Bündelpackung, Verkauf in Teilmengen unzulässig\" ; § 47: \"Dentalarzneimittel\" ; § 48: \"Unverkäufliches Ärztemuster\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 4, 7, 8, 11, 12, 14, 23, 40, 44, 47, 48 ; German MRP/DCP template v4.2",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/de/documents/template-form/mutual-recognition-decentralised-referral-product-information-template-version-42_de.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-bluebox-smallpacks",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small containers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Blister: name (§ 3), § 4 particulars, expiry, MAH name (short form possible), batch. Small containers up to 10 ml: name, INN, content, route/method of use, expiry, batch, short name of MAH.",
+      "details": "The name must stay readable until the last unit is taken out. The pharmaceutical form may be left out on small containers if safe. Up to 20 ml can count as small by agreement with BASG in justified cases (§ 37 (2)).",
+      "textvorgabe": "prefixes may be left out on blisters if space is short",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 29, 30, 37, 38 ; AMG § 17 (7), (8)",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-symbols-driving",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Driving warning: danger sign + text (mandatory)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If the product can impair reactions or driving, the label must carry the warning text with a clearly visible and recognisable danger sign in front of it.",
+      "details": "BASG style guide: use the warning on label and PL when PL section 4 / SmPC 4.8 lists effects that could impair driving, without contradiction to SmPC 4.7. BASG consumer page: required for the categories with moderate or major influence. Difference: law and blue box make the sign optional in the PL; the style guide (p. 4) describes the warning there with triangle.",
+      "textvorgabe": "\"Achtung: Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen\"",
+      "symbol": "danger sign under § 50 Z 16 StVO 1960 (\"Andere Gefahren\"); the colour rules of the StVO need not be met, so any colour is possible; position: before the text; no size rule. No image file offered by BASG. No image found in the text read.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV § 13 ; GebrauchsinfoV § 14 ; StVO § 50 Z 16 ; CMDh/258/2012 Rev. 28, October 2026, pp. 3–4 ; BASG L_Z44 version 09, p. 4 ; BASG",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829",
+        "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336&Paragraf=50",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=3",
+        "https://basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z44_Stilistische_Belange.pdf#page=4",
+        "https://www.basg.gv.at/konsumentinnen/wissenswertes-ueber-arzneimittel/verkehrstuechtigkeit"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-symbols-pictograms-general",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Pictograms and images",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "BASG views pictograms critically. Their meaning must be explained in words. Images must not mislead or advertise.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "allowed: picture of the dosage form, medicinal plant, company logo, calendar days. Not allowed: toys, advertising.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG, Leitfaden zur Aufmachung (Mock-up) von Arzneispezialitäten, L_Z116_03, valid from 16.01.2026, p. 5",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z116_Leitfaden_zur_Aufmachung_Mock-up_von_Arzneispezialitaeten.pdf#page=5"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-symbols-blacktriangle",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Additional monitoring",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL must contain the black triangle and statement for products under additional monitoring (§ 16 (2) Z 19 AMG).",
+      "details": "No Austrian rule puts the triangle on the pack.",
+      "textvorgabe": "German QRD template text",
+      "symbol": "black inverted equilateral triangle (EU standard); no Austrian variant",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG § 16 (2) Z 19 ; BASG FAQ SmPC and PL",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/smpc-and-pl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-symbols-other",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Anti-doping note, recycling, radiopharmaceuticals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PL of products that can give positive doping tests must carry the note. Recycling symbols (\"Der Grüne Punkt\" or other) are accepted, not required. Radiopharmaceuticals follow § 17 (6) AMG and § 36 KennV.",
+      "details": "Place in PL section 2 above the part on other medicines; not in the SmPC; not for homeopathics. Blue box adds: where misuse for doping is possible, the corresponding risks should be stated.",
+      "textvorgabe": "BASG: \"Die Anwendung des Arzneimittels <Phantasiebezeichnung/…> kann bei Dopingkontrollen zu positiven Ergebnissen führen.\" Blue box: \"Die Anwendung des Arzneimittels kann bei Dopingkontrollen zu positiven Ergebnissen führen.\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG § 16 (4) Z 2, § 17 (6) ; BASG FAQ anti-doping ; CMDh/258/2012 Rev. 28, October 2026, p. 3",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/anti-doping-warning",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Data Matrix, NTIN, plain text",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Rx products (except Annex I) and Annex II products, including free samples, carry the unique identifier and tamper-evidence. Single-market packs use the NTIN built from the Austrian PZN as product code; multi-market packs use a GTIN or, if no other national numbers are coded, the NTIN of another country (e.g. Germany).",
+      "details": "NTIN = \"0\" + 908888 + first six PZN digits + check digit. Expiry coded YYMMDD; if the pack shows only month and year, code the last day of the month. PC and SN in plain text may be left out if the two longest dimensions add up to 10 cm or less. AMVO: EAN-13 \"should no longer be applied\" to serialised packs and be removed with planned artwork changes; avoid QR codes near the Data Matrix. A product code other than the Austrian NTIN must be linked to the PZN in the \"Warenverzeichnis\". Non-verified products must not carry a serial number.",
+      "textvorgabe": "plain text: \"PC\", \"SN\", \"Ch.-B.\" or \"Lot.\", \"Verw. bis\" or \"EXP\"",
+      "symbol": "GS1 DataMatrix ECC 200",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMVO, Coding Rules for Austria, Version 5, 09/2026, pp. 5–13 ; AMVS FAQ ; AMG § 17 (5)",
+        "abschnitt": null,
+        "link": "https://www.amvs-medicines.at/media/ipdmnf0b/amvo_coding-rules_v5_en.pdf#page=5"
+      },
+      "weitere_links": [
+        "https://www.amvs-medicines.at/infothek/faqs/",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-safety-features-operation",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "System operation and stickers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Since 09.02.2026 the Austrian system runs in full operation; all rules on serialisation and verification apply in full, and a pack with an open alarm may not be dispensed. The identifier must in principle be printed on the pack; stickers need a BASG permission under § 3a AMBO 2009.",
+      "details": "Sticker application: NP/MRP/DCP through CESP, CP by e-mail to cp@basg.gv.at. Operator: AMVS GmbH for AMVO.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG, Safety features – AMVS",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/safety-features-amvs"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Name and strength",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack shows name and strength in Braille (name only if there is one strength), in every language used on the label.",
+      "details": "Other Braille text is optional. Braille must not damage the surface; line breaks stay on the same side; stickers only in justified exceptions; understandable abbreviations are allowed if space is short. Exempt (§ 42): products used only by professionals, products under § 7a AMG and registrations under § 11 AMG. BASG FAQ: for small packs (e.g. up to 10 ml) without enough space, abbreviations or special arrangements can be applied for. Adding Braille is a free notification; put the Braille text in Module 1.3.6.",
+      "textvorgabe": null,
+      "symbol": "Braille; BASG recommends Marburg Medium, uncontracted",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG § 17 (4) ; KennV §§ 25–28, 39, 42 ; BASG FAQ Braille",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/braille-writing-system"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "BASG guide L_Z116_03 (valid from 16.01.2026)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Mock-ups of outer and inner packaging, to scale and in original colours, for the smallest pack of each strength, form and container marketed in Austria. Due: with the application (draft or common English version possible), with the German texts if the product is marketed at once, at MAH transfer (if marketed), before first marketing, and on request.",
+      "details": "Checked points: text equals the approved text; required particulars prominent and legible; name, strength and form once as a unit; Braille position visible; space for dosage; blister data readable to the last unit; strengths easy to tell apart. During the EU procedure an English mock-up with space for the blue box is enough. Submit in the dossier, through the eService portal or by e-mail with the texts. Mock-ups are approved with the decision; BASG does not review or approve mock-ups sent in outside the listed cases.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG L_Z116_03, pp. 2–8 ; BASG FAQ mock-ups ; AMG §§ 9a, 11",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z116_Leitfaden_zur_Aufmachung_Mock-up_von_Arzneispezialitaeten.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/mock-ups",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-mockups-style",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Style rules for texts (L_Z44)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "BASG style rules for SmPC, PL and labelling texts.",
+      "details": "Labelling text as one document; mock-ups as one PDF per strength; decimal comma; \"Arzneimittel\" instead of \"Medikament\"; ® or ™ once only; \"Mikrogramm\" written out in the name; QR code preferably under \"Weitere Informationsquellen\"; special rule for sodium statements.",
+      "textvorgabe": "SmPC heading preferably \"REZEPTPFLICHT/APOTHEKENPFLICHT\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG L_Z44, version 09, valid from 22.05.2026, pp. 1–5",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z44_Stilistische_Belange.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Routes for text and artwork changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The EU Variation Regulation applies to MRP/DCP and, since 04.08.2013, to purely national MAs. Changes of the label text only: Art. 61 (3) notification, or within another text-relevant variation (state it in the cover letter). Design changes that do not touch the label content need no BASG procedure but must meet the mock-up guide.",
+      "details": "§ 24 AMG still governs registered products and changes of prescription status (form). QR codes can be added through an MA application, an Art. 61 (3) notification or certain variations.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG L_Z116_03, pp. 4, 7 ; BASG FAQ § 24 AMG / Variation Regulation ; AMG § 24 ; BASG FAQ SmPC and PL",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z116_Leitfaden_zur_Aufmachung_Mock-up_von_Arzneispezialitaeten.pdf#page=4"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/application-for-variation/aenderungen-gemaess-verordnung-ec-nr-1234/2008-variation-regulation/-aenderung-gemaess-24-amg",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/smpc-and-pl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-submission",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National texts after the procedure",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New MAs (MRP/DCP): final German texts within 5 days after the end of the procedure. Type II: within 5 days after finalisation. Type IB: German texts already with the submission. Type IA: German texts can be used at once.",
+      "details": "Dossiers go through CESP, texts through the BASG eService portal as Word files (tracked changes for national variations). New MA package: SmPC, PL, accessible PL (PDF/UA), labelling in one document, mock-ups in one document. Type IB texts may be used after the end of the procedure on the MAH's responsibility. Type II texts not earlier than 30 days after finalisation unless BASG has replied. National Type IA: 4 days to correct deficiencies.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG ; BASG FAQ variations MRP/DCP ; BASG FAQ national variations ; BASG eService FAQ",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/mrp/dcp-authorisation/mrp/dcp-national-translations"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/application-for-variation/variations-to-mrp-and-dcp-authorisations",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/application-for-variation/variations-to-national-authorisations",
+        "http://www.basg.gv.at/fuer-unternehmen/online-service/faq-online-service/faq-online-service-zulassung-lifecycle-asp"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "§ 25a (1) AMG: after a change under Regulation 1234/2008 or §§ 24/25 AMG, products without the change may be placed on the market until their expiry date, unless this is not justifiable for safety reasons. Parallel importers must implement within one year (§ 25a (2)).",
+      "details": "For Type IB/II the Qualified Person releases according to the changed dossier from the BASG approval date. The MAH may propose a later implementation date in the eAF or cover letter. Batches already released stay marketable.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AMG § 25a ; BASG FAQ implementation",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/application-for-variation/implementierungsfrist"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-conditional",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Conditional MA without Austrian texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If no launch in Austria is planned, the MA, renewal or variation can be granted without national texts. The texts must reach BASG at least 4 months before the planned launch.",
+      "details": "Request with form F_Z130 through eServices. Without an open procedure the texts are sent through CESP. Text changes approved in the meantime must be included. The date of the conditional MA counts for the sunset clause.",
+      "textvorgabe": "comment field at later submission: \"Erfüllung einer Auflage\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG, Conditional authorisation",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/mrp/dcp-authorisation/conditional-authorisation"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-faq",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Revision date in the texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL shows month and year of creation or last change, year with four digits (§ 29 GebrauchsinfoV).",
+      "details": "BASG FAQ: Type IA = implementation date; Type IB/II in MRP/DCP = end of procedure at the RMS.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "GebrauchsinfoV § 29 ; BASG FAQ SmPC and PL",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/smpc-and-pl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-publication",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Publication of texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "BASG publishes SmPC and PL in its public database, since 10.02.2026 called \"Medikamente Info Austria\" (before: medicinal product index). The accessible PL is published instead of the normal version.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG, Messages in brief, 10.02.2026 ; BASG FAQ accessible PL",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/market-surveillance/official-announcements/messages-in-brief"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/accessible-patient-information-leaflet"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees follow the BASG fee regulation in force on the day of application. Braille notifications are free; distributor notifications are covered by the annual flat fee.",
+      "details": "Amounts not listed here; see the consolidated regulation on the BASG page.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BASG, Fees ; BASG FAQ distributor ; BASG FAQ Braille",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/about-us/fees"
+      },
+      "weitere_links": [
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/distributor-in-austria",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/braille-writing-system"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet rules",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A German PL in line with the SmPC is mandatory in each pack. It lists all pack sizes authorised in Austria, MAH and manufacturer, Z.Nr. and revision date. Advertising is forbidden.",
+      "details": "The PL may be printed on the container or carton if clearly separate from the labelling. Additional safety information must be clearly separate. The PL for HCP-only or shortage cases can be reduced with a BASG exemption. No rule that allows an electronic PL only; L_Z173 excludes it for exempted packs.",
+      "textvorgabe": "list of names (§ 28): \"Dieses Arzneimittel ist in den Mitgliedsstaaten des Europäischen Wirtschaftsraumes (EWR) unter der/den folgenden Bezeichnung(en) zugelassen:\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "GebrauchsinfoV §§ 1–3, 26–30 ; AMG § 16 ; BASG L_Z173",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441",
+        "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z173_Guideline_Exemptions_AMG.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-leaflet-accessible",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Accessible PL (PDF/UA)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "An accessible version of the PL in PDF/UA format must be submitted. The MAH must also provide formats for blind and visually impaired people at the request of patient organisations.",
+      "details": "Content must equal the approved PL (confirmation box in the portal). BASG reminded companies on 01.07.2026 to avoid font licence infringements in these files.",
+      "textvorgabe": "file name ending \"_barrierefrei.pdf\" ; alternative texts \"Symbol: Wichtig\" and \"Symbol: Achtung\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG FAQ accessible PL ; AMG § 16c ; BASG Messages in brief",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/accessible-patient-information-leaflet"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441",
+        "https://www.basg.gv.at/en/market-surveillance/official-announcements/messages-in-brief"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-leaflet-faq",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "User testing",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL must reflect the results of consultation with target patient groups and follow the EU readability guideline.",
+      "details": "BASG: needed for products authorised after 2 January 2006, also for generics; results in Module 1.3.4, in a DCP they may follow during clock stop.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "GebrauchsinfoV § 2 (2) ; AMG § 16c (2) ; BASG FAQ SmPC and PL",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/smpc-and-pl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Multilingual packs with German need no exemption if all languages give the same information. Austrian particulars must be present: Z.Nr., legal status, driving warning with sign where relevant, adhesive labels where relevant.",
+      "details": "Coding see AT-safety-features (GTIN or foreign NTIN, link to the Austrian PZN). AMVO gives an AT/DE example. Liechtenstein: Austrian MRP/DCP approvals are recognised there on request; Austrian MA number and texts apply.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV § 2 (3) ; BASG L_Z173 ; AMVO Coding Rules V5, pp. 10–12 ; BASG agreement AT–LI",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z173_Guideline_Exemptions_AMG.pdf",
+        "https://www.amvs-medicines.at/media/ipdmnf0b/amvo_coding-rules_v5_en.pdf#page=10",
+        "https://www.basg.gv.at/en/market-surveillance/official-announcements/detail/agreement-between-austria-and-liechtenstein"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "The label must show all therapeutic indications of the PL; umbrella terms are allowed (§ 24 KennV).",
+      "details": "Products for retail sale need a notice on this, without fixed wording (§ 22 (2)). OTC products outside Annex II must not carry a serial number; a Data Matrix without it is allowed.",
+      "textvorgabe": "\"apothekenpflichtig\" (if reserved to pharmacies)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 22, 24 ; AMVS FAQ",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.amvs-medicines.at/infothek/faqs/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Austrian reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 print the Austrian details in full. A version that only refers to Appendix V is not needed for the national texts.",
+      "details": "BASG accepts small deviations if the data are correct, e.g. without \"http://\" or, in national texts, without the heading \"Österreich\". L_Z186 gives two model layouts for the PL.",
+      "textvorgabe": "\"Bundesamt für Sicherheit im Gesundheitswesen / Traisengasse 5 / 1200 WIEN / ÖSTERREICH / Fax: + 43 (0) 50 555 36207 / Website: http://www.basg.gv.at/\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V, Version 36, 27.10.2026 ; BASG L_Z186, valid from 16.12.2025, pp. 1–4",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z186_Guidance_for_the_national_implementation_of_reporting_of_adverse_reactions.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-batchrelease",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Vaccines, blood products, sera",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Vaccines and blood derivatives show the official batch-release status.",
+      "details": "Sera: particulars on the donor animal (§ 45 KennV).",
+      "textvorgabe": "\"Charge staatlich freigegeben\" ; if exempted from official release: \"Charge verkehrsfähig\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 45, 46 ; CMDh/258/2012 Rev. 28, October 2026, p. 2",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=2"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-homeopathic-herbal",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Homeopathic and traditional herbal products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Registered homeopathics and traditional herbal products carry fixed statements.",
+      "details": "",
+      "textvorgabe": "homeopathic: \"Homöopathische Arzneispezialität ohne genehmigte therapeutische Anwendungsgebiete\", plus advice to see a doctor if symptoms persist. Traditional herbal (content of § 31): use is based solely on long-standing use, and the user should consult a doctor if symptoms persist.",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 31, 32, 41 ; AMG §§ 16 (3), 17 (3), 17a",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-storage-disposal",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Storage and disposal",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Special storage conditions must be on the label; special disposal precautions where needed.",
+      "details": "BASG may agree to other understandable storage wording in justified cases (§ 37 (1)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV §§ 16, 17, 37 ; GebrauchsinfoV § 19",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005829"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-samples",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Free samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Samples carry a permanent, non-removable sample statement, and Rx samples carry the safety features.",
+      "details": "Later sample labelling is a manufacturing step and needs release by a Qualified Person. No separate PZN for samples.",
+      "textvorgabe": "\"Unverkäufliches Ärztemuster\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV § 48 ; AMVO Coding Rules V5, p. 6 ; BASG FAQ Ärztemuster",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [
+        "https://www.amvs-medicines.at/media/ipdmnf0b/amvo_coding-rules_v5_en.pdf#page=6",
+        "https://basg.gv.at/en/inspections/gmp/-gdp/faq-gmp/gdp/faq-aerztemuster"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-parallel-import",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Texts must match the Austrian reference product. Label changes of the reference product are implemented within one year (§ 25a (2) AMG).",
+      "details": "",
+      "textvorgabe": "for bundles the two sentences of § 44 KennV (see AT-bluebox-other)",
+      "symbol": "driving sign need not be coloured",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG FAQ parallel import ; AMG §§ 10c, 25a",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/faq-marketing-authorisation-life-cycle/parallelimport"
+      },
+      "weitere_links": [
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010441"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-other-clinicaltrial",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Investigational products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "§ 50 KennV still contains labelling rules for investigational products.",
+      "details": "How § 50 relates to Regulation (EU) 536/2014 Annex VI was not checked.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KennV § 50",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "AT-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes to watch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "No published draft amendment of KennV or GebrauchsinfoV found in the sources read. Plan the removal of EAN-13 from serialised packs with the next artwork change (AMVO Coding Rules V5).",
+      "details": "BASG announced a QRD template version 11 consultation in its RMS news of 30.06.2025; follow up with EMA.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AMVO Coding Rules V5, p. 6 ; BASG RMS news",
+        "abschnitt": null,
+        "link": "https://www.amvs-medicines.at/media/ipdmnf0b/amvo_coding-rules_v5_en.pdf#page=6"
+      },
+      "weitere_links": [
+        "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/austria-as-rms/rms-news"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
     }
   ]
 }

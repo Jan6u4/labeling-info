@@ -26,18 +26,34 @@ const VERFAHREN = [
   { id: 'NP', titel: 'National procedure' },
   { id: 'MRP', titel: 'Mutual recognition procedure' },
   { id: 'DCP', titel: 'Decentralised procedure' },
-  { id: 'CP', titel: 'Centralised procedure – content to follow' }
+  { id: 'CP', titel: 'Centralised procedure' }
 ];
 
 const BEREICHE = [
   { id: 'aeussere_umhuellung', name: 'Outer packaging' },
   { id: 'primaerpackmittel', name: 'Inner packaging' },
   { id: 'packungsbeilage', name: 'Package leaflet (PL)' },
-  { id: 'smpc', name: 'SmPC' }
+  { id: 'smpc', name: 'SmPC' },
+  { id: 'prozess', name: 'Process / artwork' }
+];
+
+/* Documents of the knowledge base (wissen/*.md), shown in the view "Guides" */
+const GUIDES = [
+  { id: 'what-goes-where', titel: 'What goes where', kurz: 'Which information belongs in SmPC, package leaflet, outer and inner packaging and blue box – EU baseline and national additions.' },
+  { id: 'how-to-submit-text-changes', titel: 'How to submit text changes', kurz: 'Type IA, IB, II and Article 61(3): when, where, with which documents – with worked examples and national routes.' },
+  { id: 'text-changes', titel: 'Text changes – triggers and rules', kurz: 'What triggers a change, timelines, translations, implementation, checklist.' },
+  { id: 'eu-framework', titel: 'EU framework', kurz: 'Directive 2001/83/EC Title V, QRD templates and appendices, Commission guidelines, safety features, symbols.' },
+  { id: 'eu-updates', titel: 'EU updates', kurz: 'What EMA, CMDh, QRD and the Commission have published since 2025.' },
+  { id: 'symbols', titel: 'Symbols and pictograms', kurz: 'All required or accepted symbols across countries.' },
+  { id: 'maintenance', titel: 'Keeping the data current', kurz: 'Which source to watch for which data, how to spot a new version, calendar of next dates.' },
+  { id: 'STATUS', titel: 'Coverage and open points', kurz: 'Coverage per country, contradictions to settle with authorities, gaps, sources that could not be read.' },
+  { id: 'laender/_nordic-packages', titel: 'Nordic packages', kurz: 'Shared packs for DK, FI, IS, NO, SE.' },
+  { id: 'laender/_baltic-packages', titel: 'Baltic packages', kurz: 'Common Baltic package procedure and CZ/SK shared packs.' },
+  { id: 'bluebox/_changes-rev28', titel: 'Blue box: changes in Rev. 28', kurz: 'What changed in the CMDh blue-box document versus Rev. 27.' }
 ];
 
 const TXT = {
-  anforderung: { pflicht: 'Mandatory', nicht_gefordert: 'Not required', nicht_erwuenscht: 'Not wanted' },
+  anforderung: { pflicht: 'Mandatory', nicht_gefordert: 'Not required', nicht_erwuenscht: 'Not wanted', siehe_text: 'See text' },
   kategorie: { eu_standard: 'EU standard', nationale_vorgabe: 'National requirement', besonderheit: 'Special case', offen: 'Open' },
   herkunft: { legislation: 'Legislation', authority_guidance: 'Authority Guidance', authority_notice: 'Authority Notice', experience: 'Experience' },
   status: { belegt: 'Verified', zu_pruefen: 'To be checked', platzhalter: 'Placeholder' },
@@ -53,6 +69,7 @@ const daten = {
   uebersicht: [],          // from laender.json
   news: [],
   allgemein: null,
+  guides: new Map(),       // id -> Markdown text (loaded on demand), null = failed
   fehler: []
 };
 
@@ -163,13 +180,15 @@ const anforderungBadge = a => badge('a-' + a, TXT.anforderung[a] || a);
 const statusBadge = s => s === 'belegt' ? '' : badge('s-' + s, TXT.status[s] || s, 'Review status');
 const kategorieBadge = k => k ? badge('k-' + k, TXT.kategorie[k] || k) : '';
 
-function quelleHtml(q, stand_, geprueft) {
+function quelleHtml(q, stand_, geprueft, a) {
   if (!q) return '<div class="quelle quelle-fehlt">Source missing</div>';
   const teile = [esc(q.dokument)];
   if (q.abschnitt) teile.push(esc(q.abschnitt));
-  const link = q.link
-    ? ` · <a href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">Open source ↗</a>`
-    : ' · <span class="quelle-fehlt">Link missing</span>';
+  const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t} ↗</a>`;
+  let link = q.link
+    ? ' · ' + ext(q.link, a?.link_abgeleitet ? 'Open source (from the source list)' : 'Open source')
+    : (a ? ` · <a href="#/guides/laender/${esc(landAusId(a.id))}">Sources in the country file</a>` : ' · <span class="quelle-fehlt">Link missing</span>');
+  (a?.weitere_links || []).forEach((u, i) => { link += ' · ' + ext(u, 'Source ' + (i + 2)); });
   const zeit = [];
   if (stand_) zeit.push('as of ' + datum(stand_));
   if (geprueft) zeit.push('checked ' + datum(geprueft));
@@ -183,6 +202,7 @@ function angabeHtml(a, { haken = false } = {}) {
   const details = [];
   if (a.details) details.push(`<p>${esc(a.details)}</p>`);
   const fuer = [];
+  fuer.push(a.id);
   fuer.push('Procedure: ' + (a.verfahren ? a.verfahren.join(', ') : 'all'));
   fuer.push('Legal status: ' + (a.abgabestatus ? a.abgabestatus.map(x => TXT.abgabeKurz[x]).join(', ') : 'all'));
   if (a.multipack) fuer.push('Multi-country pack: ' + TXT.multipack[a.multipack]);
@@ -203,8 +223,9 @@ function angabeHtml(a, { haken = false } = {}) {
       </div>
       <div class="angabe-text">${esc(a.kurz)}</div>
       ${a.textvorgabe ? `<div class="klein">Required text: <span class="textvorgabe">${esc(a.textvorgabe)}</span></div>` : ''}
+      ${a.symbol ? `<div class="klein">Symbol: ${esc(a.symbol)}</div>` : ''}
       <details class="mehr"><summary>Details</summary>${details.join('')}<div class="klein">${bereiche}</div></details>
-      ${quelleHtml(a.quelle, a.stand, a.zuletzt_geprueft)}
+      ${quelleHtml(a.quelle, a.stand, a.zuletzt_geprueft, a)}
     </div>
   </div>`;
 }
@@ -643,6 +664,7 @@ function viewAllgemein() {
   return `
   <h1>General information</h1>
   <p class="lead">Legislation and guidelines that apply to all countries. As of ${datum(a.datenstand.zuletzt_aktualisiert)}.</p>
+  <div class="info"><p>The detailed and sourced version is in <a href="#/guides/eu-framework">Guides → EU framework</a>. The cards below are the earlier short overview.</p></div>
   ${a.abschnitte.map(s => `
     <div class="karte">
       <div class="angabe-kopf" style="margin-bottom:6px"><h3 style="margin:0">${esc(s.titel)}</h3>${herkunftBadge(s.herkunft)}${statusBadge(s.status)}</div>
@@ -650,6 +672,87 @@ function viewAllgemein() {
       ${s.punkte.length ? `<ul>${s.punkte.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
       ${quelleHtml(s.quelle, s.stand)}
     </div>`).join('')}`;
+}
+
+/* ---------- View: Guides (Markdown documents of the knowledge base) ---------- */
+
+function mdInline(t) {
+  let s = esc(t);
+  s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+  s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  s = s.replace(/(^|[\s(])(https?:\/\/[^\s<|]+[^\s<|.,;:)])/g, '$1<a href="$2" target="_blank" rel="noopener noreferrer">$2</a>');
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  return s;
+}
+
+function mdHtml(md) {
+  const z = md.replace(/\r/g, '').split('\n');
+  const out = [];
+  let i = 0, liste = false;
+  const listeZu = () => { if (liste) { out.push('</ul>'); liste = false; } };
+  while (i < z.length) {
+    const l = z[i];
+    if (/^```/.test(l)) {
+      listeZu(); const code = []; i++;
+      while (i < z.length && !/^```/.test(z[i])) code.push(z[i++]);
+      out.push(`<pre>${esc(code.join('\n'))}</pre>`); i++; continue;
+    }
+    if (/^\|/.test(l) && i + 1 < z.length && /^\|[\s:|-]+\|?\s*$/.test(z[i + 1])) {
+      listeZu();
+      const zellen = r => r.replace(/^\||\|\s*$/g, '').split('|').map(c => c.trim());
+      const kopf = zellen(l); i += 2; const zeilen = [];
+      while (i < z.length && /^\|/.test(z[i])) zeilen.push(zellen(z[i++]));
+      out.push(`<div class="tabelle-wrap"><table><thead><tr>${kopf.map(c => `<th>${mdInline(c)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(r => `<tr>${r.map(c => `<td>${mdInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      continue;
+    }
+    const h = l.match(/^(#{1,4})\s+(.*)$/);
+    if (h) { listeZu(); const n = Math.min(h[1].length + 1, 5); out.push(`<h${n} class="md-h">${mdInline(h[2])}</h${n}>`); i++; continue; }
+    const li = l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)$/);
+    if (li) {
+      if (!liste) { out.push('<ul>'); liste = true; }
+      let t = li[1]; i++;
+      while (i < z.length && /^\s{2,}\S/.test(z[i]) && !/^\s*(?:[-*]|\d+\.)\s+/.test(z[i])) t += ' ' + z[i++].trim();
+      out.push(`<li>${mdInline(t)}</li>`); continue;
+    }
+    if (!l.trim()) { listeZu(); i++; continue; }
+    listeZu();
+    let p = l; i++;
+    while (i < z.length && z[i].trim() && !/^(#{1,4}\s|\||```|\s*(?:[-*]|\d+\.)\s)/.test(z[i])) p += ' ' + z[i++].trim();
+    out.push(`<p>${mdInline(p)}</p>`);
+  }
+  listeZu();
+  return out.join('\n');
+}
+
+function ladeGuide(id) {
+  if (daten.guides.has(id)) return;
+  daten.guides.set(id, undefined);
+  fetch('wissen/' + id + '.md', { cache: 'no-cache' })
+    .then(r => r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))
+    .then(t => daten.guides.set(id, t), () => daten.guides.set(id, null))
+    .then(() => { if (aktuelleView().view === 'guides') render(); });
+}
+
+function viewGuides() {
+  const teile = location.hash.replace(/^#\/?/, '').split('/').slice(1).map(decodeURIComponent);
+  const id = teile.join('/');
+  if (!id || !/^[A-Za-z0-9_\-]+(\/[A-Za-z0-9_\-]+)?$/.test(id)) {
+    const codes = LAENDER_ALLE.map(l => l.code);
+    return `
+  <h1>Guides</h1>
+  <p class="lead">The knowledge base behind the data: procedures, rules and overviews, each statement with its source.</p>
+  ${GUIDES.map(g => `<div class="karte"><h3 style="margin:0 0 4px"><a href="#/guides/${g.id}">${esc(g.titel)}</a></h3><p style="margin:0">${esc(g.kurz)}</p></div>`).join('')}
+  <div class="karte"><h3 style="margin:0 0 4px">Country files (full text with sources and open points)</h3>
+    <p class="chips">${codes.map(c => `<a class="chip" href="#/guides/laender/${c}">${c}</a>`).join(' ')}</p>
+    <h3 style="margin:10px 0 4px">Blue box per country (CMDh Rev. 28 next to national sources)</h3>
+    <p class="chips">${codes.map(c => `<a class="chip" href="#/guides/bluebox/${c}">${c}</a>`).join(' ')}</p></div>`;
+  }
+  ladeGuide(id);
+  const md = daten.guides.get(id);
+  const zurueck = '<p class="nicht-drucken"><a href="#/guides">← All guides</a></p>';
+  if (md === undefined) return zurueck + '<p class="grau">Loading …</p>';
+  if (md === null) return zurueck + '<div class="leer">This document could not be loaded.</div>';
+  return `${zurueck}<article class="md">${mdHtml(md)}</article>`;
 }
 
 /* ---------- View: Maintenance ---------- */
@@ -708,7 +811,7 @@ function viewPflege() {
 
 const VIEWS = {
   einstellungen: viewEinstellungen, ergebnis: viewErgebnis, vergleich: viewVergleich, multipack: viewMultipack,
-  lexikon: viewLexikon, news: viewNews, allgemein: viewAllgemein, pflege: viewPflege
+  lexikon: viewLexikon, news: viewNews, guides: viewGuides, allgemein: viewAllgemein, pflege: viewPflege
 };
 
 function aktuelleView() {

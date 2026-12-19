@@ -199,3 +199,19 @@ dialog::backdrop { background: rgba(28, 31, 36, .45); }
   a { color: inherit; }
   .quelle a::after { content: " (" attr(href) ")"; font-size: 8pt; word-break: break-all; }
 }
+
+/* "See text" badge and Markdown documents (Guides) */
+.a-siehe_text { background: var(--akzent-hell); color: var(--akzent); border-color: var(--akzent-mittel); }
+.md { max-width: 100%; overflow-wrap: anywhere; }
+.md .md-h { margin: 1.4em 0 .4em; }
+.md h2.md-h { font-size: 1.6rem; margin-top: 0; }
+.md h3.md-h { font-size: 1.25rem; }
+.md h4.md-h { font-size: 1.05rem; }
+.md h5.md-h { font-size: .95rem; }
+.md ul { padding-left: 20px; }
+.md li { margin: 2px 0; }
+.md pre { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); padding: 10px 12px; overflow-x: auto; font-size: .85rem; }
+.md code { background: var(--flaeche); border-radius: 3px; padding: 0 3px; font-size: .9em; }
+.md .tabelle-wrap { overflow-x: auto; margin: 10px 0; }
+.md td, .md th { vertical-align: top; text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--linie); font-size: .9rem; }
+.md th { overflow-wrap: normal; white-space: nowrap; }

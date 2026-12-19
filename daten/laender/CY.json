@@ -1,0 +1,878 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "CY",
+    "name": "Zypern",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/CY.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "CY-authority-01",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legislation",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Marketing authorisations and labelling are decided by the Drugs Council (Συμβούλιο Φαρμάκων). The Pharmaceutical Services (Φαρμακευτικές Υπηρεσίες), Ministry of Health, 1475 Nicosia, run the procedures; their director signs as Registrar of the Drugs Council. Core law: \"Medicinal Products for Human Use (Control of Quality, Supply and Prices) Law\", Law 70(I)/2001 as amended; labelling and leaflet are in Sections 35–38.",
+      "details": "General e-mail in the 2018 circular: phscentral@phs.moh.gov.cy.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services, Circular \"Implementation of Commission Delegated Regulation (EU) 2016/161\", 01.08.2018, PDF p. 1, 20 ; CMDh Contact Points, CMDh/245/2011 Rev. 164, November 2026, Cyprus ; section numbers: Law 70(I)/2001, 2004 version, p. 32–38",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/Contact_points/CMDh_245_2011_Rev164_2026_11_-_CMDh_Contact_points.xlsx",
+        "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=32"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Greek, or Greek and/or English: sources differ by version",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "2004 version of the law: labelling and leaflet must be in Greek; further languages are allowed if all languages carry the same information (s. 35(7), 36(6)). A law-firm survey of 2026 describes the current s. 35(7) as requiring the labelling particulars \"in Greek and/or English\", and says the same for the leaflet. Plan with Greek until the current text has been checked.",
+      "details": "The survey is not an official source and does not quote the law. KEFEA, the association of research companies, stated on 16.10.2015 that leaflet and pack must be in Greek, or in Greek and English.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 35(7), 36(6) ; IBA Healthcare and Life Sciences Law Committee, Trade and Distribution of Therapeutic Products Survey – Cyprus (2026), question 12, p. 6",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=34"
+      },
+      "weitere_links": [
+        "https://www.ibanet.org/document?id=Healthcare-Survey-2026-Cyprus"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price is accepted but not required.",
+      "details": "The 2004 version of the law lets the Council require it (s. 35(9)(α)). A price decision still matters for the procedure: pack sizes with a Cyprus price count as \"marketed\" (see CY-mockups-01).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 12 ; Law 70(I)/2001, 2004 version, s. 35(9)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=12"
+      },
+      "weitere_links": [
+        "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=34"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are accepted but not required. No national reimbursement number is required in the unique identifier (position of 01.08.2018).",
+      "details": "No later circular on the reimbursement number was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 12 ; Pharmaceutical Services circular 01.08.2018, PDF p. 3 (Greek), 16 (English)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=12"
+      },
+      "weitere_links": [
+        "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=16"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The legal status is accepted but not required.",
+      "details": "The 2004 version of the law lets the Council require it (s. 35(9)(β)). The CMDh document gives no wording.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 12 ; Law 70(I)/2001, 2004 version, s. 35(9)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=12"
+      },
+      "weitere_links": [
+        "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=34"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Marketing authorisation number and product code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The marketing authorisation number is a mandatory particular (s. 35(1)(ιβ), 2004 version). The product code is the GTIN (Drugs Council decision of 22.11.2017). There is no separate national product number in the code.",
+      "details": "An EAN barcode is accepted but not required (CMDh/258/2012 Rev. 28, October 2026, p. 12). This conflicts with the 2018 circular for packs with a data matrix, see CY-safety-features-02. A GTIN with a Greek prefix (520, 521) does not conflict with the Cyprus prefix 529, according to the verification organisation KOEF.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 15–16 ; KOEF Q&A 1.5–1.9 ; Law 70(I)/2001, 2004 version, s. 35(1)",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=15"
+      },
+      "weitere_links": [
+        "https://koef.org.cy/qa/",
+        "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=32"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The 2004 version requires name and address of the marketing authorisation holder; it does not list a local representative.",
+      "details": "Whether a Cyprus representative may or must appear was not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 35(1)(ια), 36(2)(α)(v)",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols and pictograms",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols or pictograms may explain particulars if they agree with the SmPC, are useful for health education and are not promotional (s. 35(2), 36(4), 2004 version). No mandatory national symbol was found.",
+      "details": "Black triangle: EU rule, see EU-SYM-BLACKTRI.",
+      "textvorgabe": null,
+      "symbol": "none found. Radionuclides carry the international radioactivity symbol on the vial (s. 35(5)).",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 35(2), 35(5), 36(4)",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Scope and content of the unique identifier",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Safety features are required on prescription medicines not listed in Annex I, and on non-prescription medicines listed in Annex II, of Reg. (EU) 2016/161. The unique identifier is a 2D data matrix plus human-readable data: GTIN, serial number (up to 20 characters), batch number, expiry date.",
+      "details": "The unique identifier on products outside the scope: the Council decides case by case on request, for prescription or reimbursed products (s. 35B). An anti-tampering device outside the scope is permitted, with notice to the Council at least 30 days before placing on the market.",
+      "textvorgabe": null,
+      "symbol": "2D data matrix",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 15–16",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=15"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-safety-features-02",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "No linear barcode next to the data matrix",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The data matrix replaces the EAN barcode. Both codes must not be on the pack together.",
+      "details": "In 2018 both codes were tolerated for a transition period without an end date; the linear code was to be replaced \"as soon as possible\". Whether the tolerance still exists is open. Note for shared packs: Greece has its own barcode rules (see GR file).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 16–17",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=16"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-safety-features-03",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Stickers and resealing need prior approval",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The unique identifier must be printed on the pack. A sticker is accepted only with prior approval of the Drugs Council in exceptional circumstances. It must be tamper-evident, applied by a licensed manufacturer under GMP, and must not impair readability or sit on another sticker. Resealing a lawfully opened pack (e.g. to replace the leaflet) also needs prior approval.",
+      "details": "A resealing request needs a description, explanation, mock-ups, pictures and samples of the original and the replacement device. The new device must fully seal the pack and cover the old one.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 18–20",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=18"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-safety-features-04",
+      "thema": "Safety features",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Verification organisation KOEF",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The marketing authorisation holder needs a contract with KOEF (Cyprus Medicines Verification Organisation, CyMVO), which runs the system CyMVS, and pays an annual fee.",
+      "details": "Fee for 2026: EUR 3,250 less 50 % discount, plus VAT where applicable. Packs shared by Greece and Cyprus must be uploaded for both markets in full quantity.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "KOEF, Annual Fees for MAHs for 2026 ; KOEF Q&A 2.3, 6.1",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2025/11/Fee-announcement-in-EN-for-2026.pdf"
+      },
+      "weitere_links": [
+        "https://koef.org.cy/qa/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Product name in Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The name of the product must be in Braille on the pack (s. 35A of the current law, as reported by the 2026 survey).",
+      "details": "Section 35A is not in the 2004 version. Its text, exemptions and the language or code to use were not read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "IBA survey 2026, question 12, p. 6",
+        "abschnitt": null,
+        "link": "https://www.ibanet.org/document?id=Healthcare-Survey-2026-Cyprus"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Electronic mock-ups for all pack sizes with a Cyprus price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submit mock-ups in electronic format for all marketed pack sizes. \"Marketed\" means the pack size has received a price in Cyprus, whether or not it is on the market.",
+      "details": "The circular sets this for the safety-feature update. It also asks holders who filed without mock-ups to send them with the next procedure that affects the product information. Alternative at that time: mock-ups without safety features plus a signed declaration (Annex II template).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, Annex I, PDF p. 22–23",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=22"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-mockups-02",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups with the marketing authorisation application",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "One or more samples or mock-ups of outer and immediate packaging and a draft leaflet go to the Drugs Council with the application. The Council refuses the authorisation if they do not comply or do not match the SmPC (s. 38(1)–(2), 2004 version).",
+      "details": "The 2026 IBA survey confirms that the Council reviews and approves labelling and leaflet mock-ups as part of the authorisation process.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 38 ; IBA survey 2026, p. 6",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=37"
+      },
+      "weitere_links": [
+        "https://www.ibanet.org/document?id=Healthcare-Survey-2026-Cyprus"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes not linked to the SmPC: Drugs Council, 90 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submit every intended change to the labelling or leaflet that is not linked to the SmPC to the Drugs Council. If the Council has not opposed it within 90 days, it may be implemented (s. 38(3), 2004 version).",
+      "details": "Same rule as Art. 61(3) Directive 2001/83/EC (see EU-DIR-61). The 2018 circular names \"article 61(3) notification\" as a route in use. No separate rule for pure artwork changes was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 38(3) ; Pharmaceutical Services circular 01.08.2018, PDF p. 21",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=37"
+      },
+      "weitere_links": [
+        "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=21"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Routes, documents and grouping (example: safety features)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pack changes go through renewal, a Type I or Type II variation, or an Art. 61(3) notification. Documents for MRP/DCP and national products: cover letter; module 1.3.1 labelling as clean and tracked working documents; electronic mock-ups. Grouping is accepted only for different strengths of the same product.",
+      "details": "Written for the safety-feature update of 2018–2019; general guidance for other changes was not accessible. Implementation before approval was allowed there only if nothing else on the mock-up changed and readability was not affected.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, Annex I, PDF p. 21–22",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=21"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Where to submit; translations; fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New applications, variations and renewals: the Registrar, Drugs Council, Pharmaceutical Services, 1475 Nicosia. Responses in MRP/DCP: through CESP. National translations: mrp-dcpnew@phs.moh.gov.cy (new applications) and mrp-dcpvar@phs.moh.gov.cy (variations, renewals) – \"Submission of Initial translations only\".",
+      "details": "Fees are paid only by card through JCC Smart (https://www.jccsmart.com/eBills/Pharmaceutical); fee list: https://www.moh.gov.cy/moh/phs/phs.nsf/fees_table_el/fees_table_el?openform (not readable for us). The list gives no national translation deadline; central procedure: see EU-CP-LING.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh Contact Points, CMDh/245/2011 Rev. 164, November 2026, Cyprus",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/Contact_points/CMDh_245_2011_Rev164_2026_11_-_CMDh_Contact_points.xlsx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Selling off old packs: notification up to 6 months, otherwise request to the Council",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "To sell stock on which a leaflet or packaging variation is not yet implemented, use the portal service \"Εξάντληση αποθεμάτων\" (stock exhaustion). A notification (Γνωστοποίηση) is enough if all four questions are answered \"No\": Is the sell-off period longer than 6 months? Is there a batch made after the variation/implementation date? Does the variation concern safety? Is the product withdrawn or its authorisation expired? Any \"Yes\" requires a request to the Drugs Council (Αίτημα στο Συμβούλιο Φαρμάκων).",
+      "details": "No deadline for filing the notification is stated in the guide. No short notification or supply deadline for new artwork was found in the sources read (circular of 7.12.2023 and current law not read). File one notification or request per pack size. Data: batch number, production date and quantity of each batch; the variation not implemented with its reference number; documents; contact person. A submitted notification cannot be changed. Based on the Drugs Council circular of 7.12.2023, file 5.21.2.1, which was not accessible.",
+      "textvorgabe": "\"Η περίοδος εξάντλησης είναι μεγαλύτερη από 6 μήνες;\" / English guide: \"Is exhaustion period more than 6 months?\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Pharmaceutical Services, user guide \"Εξάντληση αποθεμάτων\" v1.0, wizard screenshots and slides 22–29 ; English version ; portal",
+        "abschnitt": null,
+        "link": "https://www.phs.moh.gov.cy/assets/files/guides/Stock_Exhaustion_EL_v1.0.pdf#page=23"
+      },
+      "weitere_links": [
+        "https://www.phs.moh.gov.cy/assets/files/guides/Stock_Exhaustion_EN_v1.0.pdf",
+        "https://www.phs.moh.gov.cy/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet is mandatory",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Each pack contains a leaflet unless all its information is on the outer or immediate packaging. It follows the SmPC and must be legible and understandable for patients (s. 36, 2004 version).",
+      "details": "No national rule or pilot for electronic-only leaflets was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 36",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=34"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Packs shared with Greece",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Shared Greek/Cypriot packs are used, and the verification organisation has rules for them: upload the full quantity for both countries. Several languages on one pack are allowed if the content is identical (2004 version, s. 35(7)).",
+      "details": "Check both countries before designing: Greece also requires safety features on reimbursed non-prescription medicines and has its own EOF code (GR-safety-features-01); Cyprus does not want a linear barcode next to the data matrix (CY-safety-features-02).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "KOEF Q&A 1.9, 2.3 ; Law 70(I)/2001, 2004 version, s. 35(7)",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/qa/"
+      },
+      "weitere_links": [
+        "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=34"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-otc-01",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Indications on the pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Non-prescription products must state the indications for use on the outer pack (s. 35(1)(ιδ), 2004 version).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 35(1)",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=32"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Use the Cyprus entry of QRD Appendix V in SmPC section 4.8 and leaflet section 4.",
+      "details": "The online reporting form is https://www.phs.moh.gov.cy/yellowcard; it is not named in Appendix V.",
+      "textvorgabe": "\"Κύπρος / Φαρμακευτικές Υπηρεσίες / Υπουργείο Υγείας / CY-1475 Λευκωσία / Τηλ: +357 22608607 / Φαξ: + 357 22608669 / Ιστότοπος: www.moh.gov.cy/phs\" (country, authority, ministry, address, telephone, fax, website; \"/\" marks a line break)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V ; portal",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://www.phs.moh.gov.cy/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-other-01",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Art. 126a authorisations",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Products authorised under Art. 126a Directive 2001/83/EC must carry the safety features required by the authority of the Member State of the reference product. For labelling updates, submit the reference authority's approval or acceptance and electronic mock-ups.",
+      "details": "Which language such packs may carry is not stated in the circular.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 17, 22",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=17"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-other-02",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Parallel importers submit a cover letter and electronic mock-ups for all marketed pack sizes. Those who repack must deactivate the original code and apply new safety features.",
+      "details": "According to the 2026 IBA survey, the importer's details and the parallel import licence number must appear at least on the outer pack.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pharmaceutical Services circular 01.08.2018, PDF p. 17–18, 22 ; KOEF Q&A 1.10 ; IBA survey 2026, p. 6",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2018/08/Circular-Implementation-of-Commission-Delegated-Regulation-EU-2016161-Safety-Features.pdf#page=22"
+      },
+      "weitere_links": [
+        "https://koef.org.cy/qa/",
+        "https://www.ibanet.org/document?id=Healthcare-Survey-2026-Cyprus"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CY-other-03",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Homeopathic products (simplified registration)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only the listed particulars plus a clear statement that it is a homeopathic medicinal product (s. 37, 2004 version).",
+      "details": "Check the current wording before use.",
+      "textvorgabe": "\"οµοιοπαθητικό φαρµακευτικό προϊόν\" (homeopathic medicinal product); \"φαρµακευτικό προϊόν χωρίς εγκεκριµένες θεραπευτικές ενδείξεις\" (medicinal product without approved therapeutic indications)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 70(I)/2001, 2004 version, s. 37",
+        "abschnitt": null,
+        "link": "https://www.kysoa.org.cy/uploads/Nomothesia/8a40815hXi.pdf#page=36"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "CY-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Upcoming changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No national labelling change was found. The EU reform applies to Cyprus as well: see EU-REF-STATUS and EU-REF-EPI.",
+      "details": "The news pages of the Pharmaceutical Services could not be read, so this is not proof that nothing is planned.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    }
+  ]
+}

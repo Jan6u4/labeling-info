@@ -1,0 +1,942 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "LT",
+    "name": "Litauen",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Baltics"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/LT.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "LT-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Authority: Valstybinė vaistų kontrolės tarnyba prie Lietuvos Respublikos sveikatos apsaugos ministerijos (VVKT, State Medicines Control Agency), Studentų str. 45A, 08107 Vilnius. Detailed labelling and leaflet rules: Labelling Description in Order V-596. Changes: Rules, chapter on changes, points 33¹–47.",
+      "details": "Contacts: vvkt@vvkt.lt (applications, variations, renewals), response@vvkt.lt (responses in MRP/DCP), registracija@vvkt.lt (translations in MRP/DCP).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law, Art. 8(8¹); Order V-596, Labelling Description points 1–2 (URLs above) ; CMDh contact points, CMDh/245/2011 Rev. 164, November 2026, Lithuania (hma.eu)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.280067/yrxhULQsRN/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Lithuanian language, minimum type size",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pack and leaflet in Lithuanian. The same information may also be given in other languages. MAH and manufacturer names and addresses are not translated, except the country name.",
+      "details": "Legal minimum sizes: pack 7 pt (or x-height 1.4 mm); leaflet 9 pt if in one language, 8 pt if multilingual; distance between baselines at least 3 mm. The invented name must not be adapted to Lithuanian. Orphan medicines are exempt from the national labelling and language rule (Law Art. 8(8¹)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 3, 4, 6.1 ; Law Art. 8(8¹) (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-languages-exemptions",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Foreign-language packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Four routes exist. (1) Temporary permit (Law Art. 8(16)): supply disruption or increased demand; VVKT decides within 7 working days, for a specific quantity, at most one year for non-reimbursed products. (2) Healthcare institutions only (Art. 8(16¹)): EEA-language pack and leaflet in Latin script allowed. (3) Individual patients (Art. 8(16²)): for non-reimbursed products if supply has been interrupted or ended, or if a CP product is not supplied in Lithuanian packs, and no substitute exists. (4) Simplified labelling with a Lithuanian sticker (see LT-languages-sticker).",
+      "details": "Data must match the Lithuanian registration dossier, except name, labelling and leaflet. The packs need safety features where these are mandatory. The detailed procedure for temporary permits is in a separate ministerial order (V-698), which was not read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law Art. 8(16), (16¹), (16²) (URL above) ; Order V-596, Labelling Description point 3¹",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.280067/yrxhULQsRN/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-languages-sticker",
+      "thema": "Languages",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Simplified labelling (Lithuanian sticker on an EEA pack)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "A Lithuanian sticker may be applied to a pack in another EEA language (Latin script) if all conditions are met: no active substance of narcotic/psychotropic List II; and either Rx with at most 4,000 packs sold per calendar year or a hospital product (\"stacionaro\").",
+      "details": "Only a manufacturer named in the dossier may apply the sticker; it must not cover or damage safety features. Sticker text = approved Lithuanian labelling text. Name, strength, form, active substance, expiry and batch must stay visible in the foreign language. The inner pack may stay in the foreign language. An approved Lithuanian inner labelling text is still needed.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 26–30 (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-languages-translations",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Deadline for Lithuanian texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New MRP/DCP: Lithuanian texts within 5 working days after the end of procedure. MRP/DCP variations and worksharing: also within 5 working days after the end of the variation procedure.",
+      "details": "VVKT decides on a new MRP/DCP registration within 30 days of receiving good-quality translations; time for corrections by the applicant does not count. Send to registracija@vvkt.lt.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, MRP/DCP Description point 11; Rules point 36 (URL above) ; CMDh contact points (see LT-authority)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No price in the national list of pack particulars; the Lithuanian blue box entry has no price item.",
+      "details": "Conclusion from the complete lists; no text says expressly \"not required\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description point 6 ; Blue box Rev. 28, p. 42 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No reimbursement particulars in the national list; none in the blue box entry.",
+      "details": "No national reimbursement number is listed as an element of the unique identifier (see LT-safety-features).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 6, 6¹ ; Blue box Rev. 28, p. 42 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Supply status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The supply status is mandatory on the outer pack.",
+      "details": "The Order gives the two words, not a full sentence. The blue box document only says that the status is required and gives no Lithuanian wording. The sentence \"Receptinis vaistinis preparatas\" in the earlier version of this file was not found in a binding source.",
+      "textvorgabe": "\"receptinis\" (prescription) / \"nereceptinis\" (without prescription); hospital products: \"Skirtas tik sveikatos priežiūros įstaigoms\" (only for healthcare institutions)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description point 6.14 ; Blue box Rev. 28, p. 42 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Registration number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Number of the registration certificate on the outer pack. No EAN/GTIN requirement outside the unique identifier was found.",
+      "details": "The format \"LT/1/…\" could not be confirmed in the texts read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description point 6.12 ; Blue box Rev. 28, p. 42 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MAH name and address mandatory on the outer pack; the representative for Lithuania if possible (\"jei yra galimybė\"). Leaflet: a local representative is not mandatory, but if there is one, it must be named. Logo on the outer or inner pack: only the MAH's logo, not that of a distributor or local representative.",
+      "details": "Phone, fax and e-mail are also \"if possible\". The representative may be based in another country but must be able to advise in Lithuanian. Change of representative: see LT-text-changes-letter.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 6.11, 13.6.6 ; VVKT FAQ questions 1, 5, 6, 25 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Fixed warnings, expiry and batch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fixed sentences on the outer pack, space for the prescribed dose, expiry as year + month.",
+      "details": "\"EXP\" instead of \"Tinka iki\" and \"Lot\" instead of \"Serija\" are allowed on the outer pack only if the pack must carry a unique identifier or is multilingual. On blisters and small inner packs EXP/Lot may be used, or the lead-in omitted. If \"EXP\" is used, the leaflet must explain it. Switching between \"Tinka iki\"/\"Serija\" and \"EXP\"/\"Lot\" needs a variation that touches the labelling and leaflet, or a national non-variation change; adapt the expiry warning in leaflet section 5 (FAQ 9). Month of expiry in letters: asked about English letters, VVKT answers that the pack must be in Lithuanian and that the full Lithuanian word is allowed (FAQ 26). In multilingual packs other date formats are allowed. \"Mikrogramai\" and \"nanogramai\" are not abbreviated (\"µg\" only on blisters without space). Form in the plural if the pack holds more than one unit. Blister minimum: name, strength, form, active substance, MAH, expiry, batch. Small packs: the same identification plus method of use, expiry, batch, quantity.",
+      "textvorgabe": "\"Laikyti vaikams nepastebimoje ir nepasiekiamoje vietoje\" (keep out of the sight and reach of children); \"Prieš vartojimą perskaitykite pakuotės lapelį\" (read the leaflet before use); expiry \"Tinka iki {year 4 digits} {month 2 digits}\", e.g. \"Tinka iki 2005 01\"; batch \"Serija\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 6.1.2.7, 6.1.3, 6.5, 6.6, 6.8.1, 6.13, 10, 11, 13.6.1 ; VVKT FAQ questions 9, 26 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols and pictograms",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Optional on outer pack and leaflet if they explain listed information or other information useful to the patient, agree with the SmPC and are not promotional. Radiopharmaceuticals: international radioactivity symbol on the vial.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "no national mandatory symbol found (no driving or prescription symbol)",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 7, 15, 21, 23.3 (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-symbols-black-triangle",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Additional monitoring",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflet of products under additional monitoring: black symbol, then the sentence, then the explanatory sentence.",
+      "details": "",
+      "textvorgabe": "\"Vykdoma papildoma šio vaisto stebėsena\"",
+      "symbol": "▼ (inverted black triangle); not for the pack",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description point 13¹ (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Unique identifier and anti-tampering device",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Safety features on Rx products (except Annex I) and on OTC products listed in Annex II of Regulation (EU) 2016/161; radiopharmaceuticals are excluded.",
+      "details": "Elements listed for the code: product code, serial number, batch, expiry – no national number. A sticker with the unique identifier is possible if printing is technically impossible, with conditions (applied by the manufacturer in the dossier, tamper-evident, not on top of another sticker, Braille stays readable). The reasons go into the dossier. A voluntary anti-tampering device on other products is allowed; VVKT must be notified (Law Art. 8(8²); Rules point 57).",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix + human-readable product code and serial number + anti-tampering device",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law Art. 8(8¹), (8²) ; Order V-596, Labelling Description points 6.17, 6.18, 6¹, 6² ; Rules points 6.17, 57 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.280067/yrxhULQsRN/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name, strength, form (and target group, if stated) in Braille, without contractions or abbreviations. If not all fits: name + strength; or the name alone if only one strength is registered.",
+      "details": "Use the Lithuanian Braille system of LST ISO 17049:2017 with the national annex LST ISO 17049:2017/NA:2019. Herbal products: name only is possible. Small packs (container up to 10 ml): extra label allowed. Hospital products: Braille may be omitted with a reasoned explanation. Leaflet for blind and partially sighted people on request of patient organisations. Expiry in Braille \"if possible\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 6.8, 6.16, 16.4 ; VVKT FAQ question 2 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Colour layouts, 10 days before first supply",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) With the registration application: labelling texts and colour layouts (\"spalvotos išklotinės\") of outer and inner pack. (2) At least 10 days before first supply after registration, renewal or a change of the pack: mock-ups or layouts of the outer and inner packs to be marketed, by e-mail to pakuotes@vvkt.lt. VVKT gives this as its answer to \"What to do when the pack design changes?\".",
+      "details": "One strength or one pack size is enough if the applicant confirms that the design of the others is identical. MA transfer: layouts if the design changes. The MAH is responsible that the marketed pack matches the approved text (point 58). No formal design approval is described in the Order or the FAQ.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Rules points 6.17, 57, 58 ; transfer description point 7.4 ; VVKT FAQ question 10 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-route",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) Change of labelling or leaflet connected with an SmPC change: \"reglamentinis\" change = IA/IB/II under Regulation 1234/2008. (2) Change of pack and/or leaflet not connected with the SmPC, and change of supply classification: separate national application on the VVKT form with supporting documents and proof of payment; decision within 90 days.",
+      "details": "The Order speaks of a decision within 90 days; it contains no rule on silent approval. Pure design change without text change: the FAQ names only the 10-day notice with layouts (LT-mockups), no application. Approved non-variation changes are published as an Excel list three times a month. Updating the annexes to a new template: with the next variation that changes them (name it in the scope), or as a separate Type IB C.I.z.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Rules points 33¹–34, 38 ; VVKT FAQ questions 10, 22, 24 (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-letter",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Small changes by official letter",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Three changes can be made with any pending variation that changes the same text or, if none is filed or planned soon, by official letter to vvkt@vvkt.lt: (1) local representative or its contact data in the leaflet; (2) active substance written in Lithuanian or Latin in section 1 of the labelling; (3) format of the expiry date on the pack.",
+      "details": "The FAQ states no fee and no deadline for this route.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "VVKT FAQ 23.12.2025 – , questions 1, 7, 8",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1766478510/18982/Nereglamentini%C5%B3%20keitim%C5%B3%20DUK_2025-12-23.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-qr",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "QR code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A QR code may link to the annexes of the marketing authorisation (e.g. leaflet), additional risk-minimisation material and visual instructions for use. The content must be agreed with VVKT and be useful to patients or health professionals; no advertising.",
+      "details": "MRP/DCP product whose QR code (video) is already approved in the RMS: add it by a national non-variation change, with the renewal, or with a Type IB/II clinical variation that changes the leaflet. With a variation or renewal, name the QR code in the cover letter and/or scope. Attach: RMS-approved English leaflet and video transcript with Lithuanian translations, a working URL, and the CMDh declaration form.",
+      "textvorgabe": null,
+      "symbol": "QR code",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "VVKT FAQ 23.12.2025 – , questions 3, 4",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1766478510/18982/Nereglamentini%C5%B3%20keitim%C5%B3%20DUK_2025-12-23.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-transfer",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "MA transfer",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "VVKT decides within 30 days of receiving the documents; the applicant answers questions within 30 days (clock stop). File as eCTD. Only the MAH data may differ in the texts, apart from adjustments to the VVKT templates.",
+      "details": "Old packs on the Lithuanian market, or made and released for it, may be sold until expiry. Same legal entity with new name or address: Type IAIN A.1, not a transfer. Product name contains the MAH name or trademark: also file Type IB A.2. VVKT recommends finishing other procedures first. MRP/DCP: no transfer during the national phase.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "VVKT FAQ 23.12.2025 – , questions 11–20, 24",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1766478510/18982/Nereglamentini%C5%B3%20keitim%C5%B3%20DUK_2025-12-23.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "State fees for a pack/leaflet change not connected with the SmPC",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National EUR 162; MRP/DCP with LT as CMS EUR 158; MRP/DCP with LT as RMS EUR 404. Change of supply classification: EUR 97 (validation) + EUR 641 (assessment).",
+      "details": "One fee for several strengths or forms if the change is identical, submitted at the same time and with common documentation. Type IA: EUR 121 (national), 73 (CMS), 200 (RMS).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Government Resolution No. 1458 (state fees), consolidated version from 03.10.2026, points 4.53, 4.57, 4.58",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.116101/CyVwxLgPbt/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No general sell-off period was found in the Law, Order V-596 or the VVKT FAQ. Exception: after an MA transfer old packs may be sold until expiry (LT-text-changes-transfer). If marketed packs do not match the approved text, VVKT informs the MAH; the MAH sends a risk assessment within 30 days; VVKT then decides on further marketing, based on criteria approved by its head.",
+      "details": "The criteria (\"pagrindai dėl vaistinių preparatų pakuočių išpardavimo po registracijos pažymėjimo sąlygų keitimo arba … perregistravimo\") exist according to the Order, but their text was not found. In case of a serious risk to public health, supply is stopped and the product recalled.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Rules point 49 (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflet inserted in or attached to the outer pack by the manufacturer named in the dossier, based on the SmPC and on consultation with patients.",
+      "details": "Printed leaflet names only the manufacturer that released the batch. Excipients with the information from the EU excipients annex. Date of last approval. Minimum type size 9 pt (one language) or 8 pt (multilingual).",
+      "textvorgabe": "– (reporting call: see LT-adr-reporting)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 4, 12–16 (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Baltic pilot without paper leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "LT takes part in the Baltic pilot for medicines administered by healthcare professionals. Phase 2 runs until the end of 2026.",
+      "details": "One application form for one or more products, packs and Baltic states, by e-mail to vvkt@vvkt.lt; assessed within one month; decision by e-mail, then listed on the VVKT site (new list from 01.06.2026). Not suitable: products needing a printed leaflet for risk minimisation, or use outside healthcare settings. Tell VVKT about the first batch without paper leaflet (name, batch number, date); later batches need no notice. No extra requirements for the outer pack. Batches released in the pilot may be sold until expiry. An older Q&A copy on the Estonian and Latvian sites (no separate decision, notice of all batches) is outdated for LT. Phase 3 is planned from 01.01.2027 but still under discussion and needs approval from the European Commission.",
+      "textvorgabe": null,
+      "symbol": "QR code not required; a voluntary QR code needs a variation or notification",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "VVKT memo for MAHs 2026 ; ePIL Q&A 2026, questions 4–17",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1782103824/20176/2026%20Atmintin%C4%97%20registruotojams.pdf"
+      },
+      "weitere_links": [
+        "https://vvkt.lrv.lt/public/canonical/1782103760/20175/DUK%20ePIL%202026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Baltic and Polish–Lithuanian packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Multilingual packs are allowed. For EE/LV/LT packs the Order refers to the \"Common Baltic Package Guidance\" of the three agencies, which may be taken into account. PL–LT packs: joint procedure of VVKT and URPL.",
+      "details": "Practical effect of multilingual packs under Lithuanian law: \"EXP\" and \"Lot\" allowed, other date formats allowed, leaflet minimum 8 pt. Baltic contact: baltic_labelling@vvkt.lt. Polish pack elements still apply (see PL.md).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 2–4, 6.8.1, 6.13 (URL above) ; _baltic-packages.md",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-otc",
+      "thema": "OTC",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC-specific particulars",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Outer pack of non-prescription products: instructions for use (indications, dosage recommendations, and where needed other warnings and contraindications) and the status \"nereceptinis\".",
+      "details": "Retail shops outside pharmacies may sell only listed products whose pack and leaflet are in Lithuanian.",
+      "textvorgabe": "\"nereceptinis\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 5.4, 6.14, 6.15 ; Law, rules on retail outside pharmacies (URLs above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "National reporting system (Appendix V)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Lithuanian Appendix V entry. The leaflet must call on patients to report suspected side effects to a health professional or to VVKT.",
+      "details": "Order V-596 still names the old address www.vvkt.lt; use the Appendix V text.",
+      "textvorgabe": "\"Valstybinė vaistų kontrolės tarnyba prie Lietuvos Respublikos sveikatos apsaugos ministerijos / Tel.: +370 800 73 568 / Informacija pranešimo formos pildymui ir pateikimui: https://vvkt.lrv.lt/lt/\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EMA QRD Appendix V, v36, 27.10.2026 ; Order V-596, Labelling Description point 13² (URL above)",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/product-information-reference-documents-guidelines"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-other",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Homeopathic, herbal, hospital products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fixed statements on pack and leaflet for special groups.",
+      "details": "Hospital products may carry a reduced set on the outer pack: supply status, MAH, unique identifier data and the small-pack minimum (point 8). The wording was changed from \"vaistinis preparatas\" (original text of 2007) to \"vaistas\"; check old artwork.",
+      "textvorgabe": "Homeopathic: \"Homeopatinis vaistas\"; simplified registration: \"Homeopatinis vaistas be patvirtintų terapinių indikacijų\", \"Prieš vartodami vaistą pasitarkite su gydytoju homeopatu\", \"Jei vartojant vaistą simptomai išlieka, kreipkitės į bendrosios praktikos gydytoją\"; special homeopathic procedure: \"Indikacijos pagrįstos tik homeopatijos principais\". Traditional herbal: \"Tradicinis augalinis vaistas, kurio indikacijos pagrįstos tik ilgalaikiu vartojimu\" and \"Jei vaisto vartojimas neveiksmingas arba sukelia šalutinį poveikį, nepaminėtą ant pakuotės ar pakuotės lapelyje, būtina pasitarti su gydytoju arba vaistininku\".",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Order V-596, Labelling Description points 8, 17–20 (URL above)",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.301861/aKeNpcIdda/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LT-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Expected changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "ePIL phase 3 planned from 01.01.2027 (subject to confirmation).",
+      "details": "No adopted change of Order V-596 after 01.01.2025 is shown on e-seimas. Draft acts were not searched systematically.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "_baltic-packages.md, BALTIC-epil ; e-seimas page of Order V-596",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.301861/asr"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    }
+  ]
+}

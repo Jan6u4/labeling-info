@@ -1,0 +1,1009 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "PL",
+    "name": "Polen",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/PL.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "PL-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority: Prezes Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych (URPL), Al. Jerozolimskie 181C, 02-222 Warszawa; website now www.gov.pl/web/urpl (urpl.gov.pl redirects). Serialisation guidance: Główny Inspektorat Farmaceutyczny (GIF). Labelling law: PF Art. 26 (pack, labelling, leaflet, Braille), Art. 23a (availability categories), Art. 4b/4c (foreign-language packs), Art. 31 (changes). Content and format rules: RozpOzn with Annex 1 (labelling) and Annex 2 (leaflet).",
+      "details": "Dz.U. 2020 poz. 1847 is the current consolidated text; it replaces Dz.U. 2015 poz. 1109 and includes the amendment Dz.U. 2018 poz. 1626. The Sejm register shows status \"in force\" and no later amendment. Approval of the MA includes approval of SmPC, leaflet and packs including their labelling (PF Art. 23(2)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PF Art. 23(2), 23a, 26, 31 ; RozpOzn ; URPL",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=81"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf",
+        "https://www.gov.pl/web/urpl"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Polish; other EU/EEA languages allowed in addition",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and leaflet must be in Polish. Information may be given at the same time in other official languages of EU/EFTA-EEA states, provided the content agrees with the Polish text (RozpOzn § 17).",
+      "details": "MRP/DCP: SmPC, labelling and leaflet are submitted in Polish and English (PF Art. 19b(2)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 17 ; PF Art. 19b(2)",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=7"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=67"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-languages-exemptions",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Foreign-language packs and omission of particulars",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(a) Orphan medicines: the President of the Office may agree to foreign-language labelling for a defined number of packs (PF Art. 4b). (b) For public-health reasons the President may, for a limited time and a defined number of packs, exempt from placing certain particulars, or fully/partly from the Polish-language requirement – for products of category Rpz or Lz, or other products with serious availability problems (PF Art. 4c).",
+      "details": "Application in Polish by the MAH with: name, substance, strength, category, MA number; date until which the consent is needed; exact number of packs with GTIN; expiry date and batch number; justification incl. market availability; power of attorney (stamp duty PLN 17); register extract. Separate route: \"import docelowy\" (PF Art. 4) for products not authorised in Poland, on a doctor's order confirmed by a consultant.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PF Art. 4b, 4c ; URPL Art. 4c page ; URPL orphan page",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=28"
+      },
+      "weitere_links": [
+        "https://www.gov.pl/web/urpl/-zgoda-prezesa-urzedu-na-obcojezyczna-tresc-opakowania-produktow-wydawanych-z-przepisu-lekarza-do-zastrzezonego-stosowania-i-produktow-stosowanych-w-lecznictwie-zamknietym",
+        "https://www.gov.pl/web/urpl/-zgoda-prezesa-urzedu-na-obcojezyczna-tresc-oznakowania-opakowania-produktow-sierocych"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-outer-content",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Content of outer pack, blister and small containers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "RozpOzn § 3(1) lists the outer-pack particulars. First item group, in this order: name and common name (up to three active substances, separated by \"+\"), strength, pharmaceutical form, statement whether for infants/children/adults, pack size. Further: composition; excipients (all of them for parenteral, topical and eye products); method/route; child warning; storage; special warnings; availability category; expiry date; disposal precautions; name and address of the MAH and, where applicable, of its representative; MA number; batch number; instructions for use (non-prescription products); EAN barcode; safety features; traditional-herbal statements.",
+      "details": "Blister (§ 4(1)): name with strength, form, common name; MAH name; expiry; batch. Small immediate packs (§ 4(2)): name, route if needed, method if needed, expiry, batch, contents. No promotional elements (§ 18). Information must be durable and not removable without destroying the pack (§ 15).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn §§ 3, 4, 15, 18",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=2"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price is not required and not wanted on the pack (blue box document). The national list of pack particulars (RozpOzn § 3) contains no price element.",
+      "details": "National list and blue box document agree.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 3 ; CMDh/258/2012 Rev. 28, October 2026, p. 49",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are not required and not wanted on the pack (blue box document). No reimbursement statement is in the list of pack particulars. GIF states that the \"national reimbursement number\" element of the unique identifier does not apply in Poland (\"Nie obowiązuje w Polsce\").",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 3 ; GIF, \"Weryfikacja autentyczność produktów leczniczych – wymagania i wyjaśnienia\", 08.10.2025, footnotes ; CMDh/258/2012 Rev. 28, October 2026, p. 49",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/attachment/635014e1-cf70-4312-b206-91d4b3c3e6d5#page=6"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Availability category on the outer pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The availability category under PF Art. 23a(1) must be on the outer pack (RozpOzn § 3(1)(8)).",
+      "details": "Difference: the blue box document gives abbreviation plus a short sentence; the statute names the categories in longer wording and the regulation requires only \"the category\". Use abbreviation plus sentence from the blue box document. No rule on position or size was found beyond the general 7-point minimum. Contraceptives are Rp (Art. 23a(1a)).",
+      "textvorgabe": "Boxed area (blue box document): \"OTC – Lek wydawany bez recepty\" ; \"Rp – Lek wydawany na receptę\" ; \"Rpz – Lek wydawany na receptę\" (restricted prescription) ; \"Rpw – Lek wydawany na receptę\" (special prescription, e.g. narcotic) ; \"Lz – Lek stosowany w lecznictwie zamkniętym\" (hospital use only). Statutory category names: \"wydawane bez przepisu lekarza – OTC\" (without prescription) ; \"wydawane z przepisu lekarza – Rp\" (on prescription) ; \"wydawane z przepisu lekarza do zastrzeżonego stosowania – Rpz\" (prescription, restricted use) ; \"wydawane z przepisu lekarza, zawierające środki odurzające lub substancje psychotropowe, określone w odrębnych przepisach – Rpw\" (narcotic/psychotropic) ; \"stosowane wyłącznie w lecznictwie zamkniętym – Lz\" (inpatient use only)",
+      "symbol": "no graphic symbol prescribed",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "PF Art. 23a ; RozpOzn § 3(1)(8) ; CMDh/258/2012 Rev. 28, October 2026, p. 49",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=81"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=3",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EAN barcode, GTIN and MA number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack carries the MA number (§ 3(1)(12)) and an EAN barcode (\"kod kreskowy EAN UCC\", § 3(1)(15)). The GTIN is part of the MA itself (\"numer GTIN zgodny z systemem GS1\", PF Art. 23(1)(10)). The blue box document lists the GTIN as required. No separate national article number was found.",
+      "details": "On MAH transfer the GTIN stays unchanged; a new GTIN needs a separate request under Art. 155 of the Code of Administrative Procedure. The phrase \"Pozwolenie nr\" was not found in the law.",
+      "textvorgabe": null,
+      "symbol": "EAN barcode",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 3 ; PF Art. 23(1)(10) ; URPL MAH transfer page ; CMDh/258/2012 Rev. 28, October 2026, p. 49",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=80",
+        "https://www.gov.pl/web/urpl/zmiana-podmiotu-odpowiedzialnego3",
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Representative of the MAH",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Where the MAH has a representative, its name and address go on the outer pack (§ 3(1)(11)); the leaflet names the representative in Poland (§ 6).",
+      "details": "Adding or changing the representative is a notification under PF Art. 31(1c).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn §§ 3, 6 ; URPL MAH transfer page",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://www.gov.pl/web/urpl/zmiana-podmiotu-odpowiedzialnego3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Homeopathics, dietetic products, free samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fixed statements for special product groups.",
+      "details": "",
+      "textvorgabe": "homeopathic with indications: \"Homeopatyczny produkt leczniczy\" ; without indications: \"Homeopatyczny produkt leczniczy bez wskazań leczniczych\" ; special nutritional purposes: \"Ważne informacje\" and \"do leczenia dietetycznego...\" (for the dietary treatment of…) ; samples: \"próbka bezpłatna – nie do sprzedaży\" (free sample – not for sale)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn §§ 10, 11, 14 ; PF Art. 54",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=184"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Pictograms: optional, but must be approved",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols or pictograms may be used on the outer pack and in the leaflet if they agree with the SmPC, are useful for health promotion and are not promotional. They must be approved in the marketing-authorisation procedure (RozpOzn § 7).",
+      "details": "The blue box document recommends (does not require) three of them: prohibition-to-enter road sign, warning road sign (triangle), radioactivity pictogram. These are examples of allowed pictograms, not obligations: no mandatory driving-warning symbol was found for Poland.",
+      "textvorgabe": null,
+      "symbol": "Examples in Annex 1 point 10 (described in words; no colour or size given): prohibitory road sign (strongly impairing; absolute ban on driving for 24 hours) ; warning road sign (may impair) ; eye ; ear ; nose ; face profile with aerosol ; radioactivity.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 7 and Annex 1 point 10 ; CMDh/258/2012 Rev. 28, October 2026, p. 49",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=10"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-symbols-blacktriangle",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Additional monitoring",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The leaflet of a product under additional monitoring carries the black symbol and a fixed sentence (RozpOzn § 6(3)).",
+      "details": "Compare with the sentence in the current Polish QRD template before use; that template could not be downloaded.",
+      "textvorgabe": "\"Ten produkt leczniczy podlega dodatkowemu monitorowaniu z uwagi na konieczność pozyskiwania szczegółowych danych dotyczących bezpieczeństwa jego stosowania.\" (This medicinal product is subject to additional monitoring because detailed data on the safety of its use need to be collected.)",
+      "symbol": "black triangle under Art. 23 Reg. (EC) 726/2004",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 6(3)",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-symbols-educational",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "\"WAŻNA INFORMACJA\" hand for educational materials and DHPCs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Since 28.05.2025 URPL has a graphic sign for educational tools and DHPCs approved by URPL. It is only for materials approved by URPL and is not a pack or leaflet symbol.",
+      "details": "",
+      "textvorgabe": "\"WAŻNA INFORMACJA\" (important information; inside the sign)",
+      "symbol": "red stylised hand; first page, top left; at least 20 × 20 mm; at least 10 mm margin; clear zone = height of the letter \"W\". Files: quellen/symbole/PL-wazna-informacja-hand.svg and .png.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "URPL, Informacja Prezesa z 28.05.2025",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/web/urpl/informacja-prezesa-urzedu-z-dnia-28-maja-2025-roku-w-sprawie-wprowadzenie-znaku-graficznego-dla-narzedzi-edukacyjnych-i-komunikatow-do-fachowych-pracownikow-ochrony-zdrowia-lub-pacjentow-zawierajacych-informacje-zatwierdzone-przez-prezesa-urzedu-rejestracji-produktow-leczniczych-wyrobow-medycznych-i-produktow-biobojczych2"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Safety features per Reg. (EU) 2016/161. GIF: no national extension of the scope at the date of its guide (08.10.2025); the national number in the code does not apply in Poland.",
+      "details": "A transparent anti-tampering sticker over the 2D code is allowed if the code stays readable, but not over batch/expiry. Voluntary anti-tampering device is possible on Annex I prescription products and on OTC products outside Annex II (PF Art. 26a). Replacement in parallel trade: PF Art. 42a. Verification organisation: KOWAL (nmvo.pl).",
+      "textvorgabe": null,
+      "symbol": "Data Matrix; no other visible 2D barcode besides the unique identifier; human-readable data not needed if the two longest dimensions total ≤ 10 cm",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "GIF guide, 08.10.2025 – (scope p. 6, codes p. 8, stickers p. 9–10) ; PF Art. 26a ; Art. 42a – same file",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/attachment/635014e1-cf70-4312-b206-91d4b3c3e6d5#page=6"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=92"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Product name in Braille on the outer pack (PF Art. 26(1a)); plus strength if several strengths exist and pharmaceutical form if several forms exist (RozpOzn § 2).",
+      "details": "Not required for category Lz (Art. 26(1b)). Also exempt by separate regulation: products given only by a doctor, dentist, \"felczer\", nurse, midwife or paramedic; special nutritional products; packs not exceeding 10 ml in volume; contents not above the recommended daily dose; herbal teas.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "PF Art. 26 ; RozpOzn § 2 ; Rozporządzenie MZ z 18.12.2009, Dz.U. 2009 Nr 218 poz. 1700, § 1",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=91"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=2",
+        "https://eli.gov.pl/eli/DU/2009/1700/ogl/pol/pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Submission of mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MA application contains \"wzory opakowań bezpośrednich i zewnętrznych przedstawione w formie opisowej i graficznej\" (immediate and outer packs in text and graphic form) and the leaflet with its readability-test report (PF Art. 10(2)(12)). URPL assesses graphic designs of packs and leaflets in national, MRP and DCP procedures.",
+      "details": "Variations: graphic labelling is attached only if the change affects its content, and only those passages may change (URPL notice of 18.02.2015). MAH transfer: only text versions, mock-ups are not assessed; the MAH data may be updated in the artwork. After assessment URPL asks for final authorised sets, an electronic version and (new MA) declarations of identity.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PF Art. 10(2)(12) ; URPL \"Druki informacyjne\" ; URPL, Informacja Prezesa z 18.02.2015 ; URPL MAH transfer page",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=41"
+      },
+      "weitere_links": [
+        "https://www.gov.pl/web/urpl/druki-informacyjne",
+        "https://archiwum.urpl.gov.pl/sites/default/files/Komunikaty/Druki/20.%20Informacja%20Prezesa%20z%20dnia%2018%20lutego%202015%20r.%20w%20sprawie%20zmian%20opakowa%C5%84%20bezpo%C5%9Brednich%20i%20zewn%C4%99trznych%20w%20formie%20graficznej.pdf",
+        "https://www.gov.pl/web/urpl/zmiana-podmiotu-odpowiedzialnego3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-mockups-design",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Design rules in the regulation",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling: at least 7 points (or x-height ≥ 1.4 mm), line spacing at least 3 mm. Leaflet: at least 8 points, line spacing at least 3 mm, paper at least 40 g/m². Name, strength and form in one field of view (different fonts/lines allowed); the active substance may stand below in the same field of view.",
+      "details": "Expiry: month as 2 digits or at least 3 letters, year 4 digits = last day of the month. Doses 1–999 mg in mg; avoid decimals; \"micrograms\" written out unless 7 points are impossible; biologicals \"j.m.\"; single-dose parenterals per ml and per total volume. Good contrast; red only for very important warnings. If space is short: enlarge the label or turn text by 90°; safety information has priority.",
+      "textvorgabe": "\"EXP\" may be used if the batch is \"Lot\"; \"Tw\" if the batch is \"S\". The abbreviation must be explained on the pack or, if impossible, in leaflet section 5: \"Termin ważności (EXP)\" / \"Termin ważności (Tw)\" (expiry date), \"Numer serii (Lot)\" / \"Numer serii (S)\" (batch number)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "RozpOzn Annex 1 and 2",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- Type IA/IB/II under Reg. (EC) 1234/2008 (NP, MRP, DCP): eAF, eCTD, via CESP; MRP/DCP at the same time to RMS and CMS. Since 15.01.2026 the Commission guideline C/2025/5045 applies and eAF + eCTD are mandatory for national MAs too. - Labelling/leaflet changes not connected with the SmPC (= Art. 61(3)), incl. pure artwork changes and representative details: notification under PF Art. 31(1c); deemed accepted if there is no objection within 90 days. - Products outside Reg. 1234/2008 (e.g. traditional herbals, homeopathics without indication): national regulation of 12.05.2014 (Dz.U. 2014 poz. 679), own form; IA 30, IB 90, II 180 days; texts in Word (clean + tracked) and PDF.",
+      "details": "URPL times for national variations under 1234/2008: IA 30, IB 30, II 30/60/90 days. Documents: cover letter, eAF, proof of fee, power of attorney; product information in Polish. Mock-ups: see PL-mockups. Document list and submission channel for an Art. 31(1c) notification: not found on the new website (see Open points).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "URPL, national ; MRP/DCP ; outside 1234/2008 ; PF Art. 31(1c) ; URPL, Informacja z 28.11.2025 ; URPL notice 18.02.2015 (link under PL-mockups)",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/web/urpl/zmiany-z-rozporzadzenia-12342008"
+      },
+      "weitere_links": [
+        "https://www.gov.pl/web/urpl/zmiany-mrpdcp-z-rozporzadzenia-12342008",
+        "https://www.gov.pl/web/urpl/zmiany-z-rozporzadzenia-ministra-zdrowia",
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=96",
+        "https://www.gov.pl/attachment/ea8861af-4497-4484-a4fa-f98650f949d6"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-text-changes-translations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Polish texts after MRP/DCP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Polish-specific deadline was found on the URPL pages. CMDh: IA/IB translations with the application; Type II, new MA and renewal within 7 calendar days after the end of the procedure.",
+      "details": "An older CMDh Q&A (CMDh/275/2012 Rev. 1, October 2017) says 5 days; plan for 5.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/255/2012 Rev. 1 (February 2017) and CMDh/132/2009 Rev. 67 (December 2026), question 2.6 – local files in quellen/www.hma.eu/",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Implementation date and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The change decision may set the implementation date proposed by the MAH, at most 6 months later; not for safety changes or EC decisions (PF Art. 31(1a)).",
+      "details": "No general statutory sell-off period for packs with superseded texts was found. Related rules: MAH transfer – effective within 6 months; MA not renewed/expired – 6 more months of manufacture and marketing, then sale until expiry (Art. 29(5), (6)). National variations: if the MA is changed, the decision follows within 6 months (IA/IB) or 2 months (II); texts are published within 14 days.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PF Art. 31(1a) ; Art. 29(5), (6) – same file  ; URPL",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=96"
+      },
+      "weitere_links": [
+        "https://www.gov.pl/web/urpl/zmiany-z-rozporzadzenia-12342008"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees pointer",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees: Rozporządzenie MZ z 16.06.2015 (Dz.U. 2015 poz. 958): Art. 31(1c) notification PLN 420; MAH transfer PLN 4,200.",
+      "details": "Text as published in 2015; later amendments were not checked, so confirm amounts before payment.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Dz.U. 2015 poz. 958, annex",
+        "abschnitt": null,
+        "link": "https://eli.gov.pl/api/acts/DU/2015/958/text.html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet content, test and accessible formats",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet goes into every pack unless all leaflet information is on the pack (RozpOzn § 5). Content per § 6. The readability-test report is part of the MA application (PF Art. 10(2)(12)). On request through patient organisations the MAH provides formats for blind and partially sighted people (PF Art. 26(1c)).",
+      "details": "Separate leaflets per strength/form unless the information is identical. Hospital products: a pad of patient leaflets and a detachable section for health professionals are allowed. A4/A5 suggested for long leaflets; avoid capitals.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn §§ 5, 6, Annex 2 ; PF Art. 26(1c)",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=12"
+      },
+      "weitere_links": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=91"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Electronic leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No rule replacing the paper leaflet was found. The Ministry of Health is preparing a narrow national model for selected products used in controlled settings: statement and QR code on the pack, paper on request; talks with the Commission are ongoing.",
+      "details": "Described as narrower than, and transitional to, the EU ePI.",
+      "textvorgabe": null,
+      "symbol": "QR code (planned)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ministry of Health, reply of 23.07.2026 to parliamentary question 17982, copy published by opieka.farm",
+        "abschnitt": null,
+        "link": "https://opieka.farm/wp-content/uploads/2026/07/odpowiedz-mz-interpelacja-17982-epi-ulotki.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "PL-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Common packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Multilingual packs are allowed if the other languages are official EU/EEA languages and the content matches the Polish text (RozpOzn § 17). For common PL–LT packs there is an agreed procedure, described by the Lithuanian authority.",
+      "details": "See _baltic-packages.md for the PL–LT procedure. No page on it was found in the URPL site map.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 17 ; VVKT page (read in the earlier research pass)",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=7"
+      },
+      "weitere_links": [
+        "https://vvkt.lrv.lt/en/baltic-package-procedure/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "The outer pack of non-prescription products includes instructions for use (§ 3(1)(14)) and the category OTC (§ 3(1)(8)).",
+      "details": "Traditional herbals carry additional statements.",
+      "textvorgabe": "category \"OTC\" (see PL-bluebox-legalstatus)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RozpOzn § 3(1)",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2020/1847/text/O/D20201847.pdf#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V entry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Use the Polish reporting details in SmPC 4.8 and PL section 4. The leaflet says that adverse reactions can be reported to a health professional, the MAH or the President of URPL (RozpOzn § 6).",
+      "details": "The SMZ site says that since 31.05.2023 the new system is at https://smz2.ezdrowie.gov.pl/. Appendix V still gives the old address.",
+      "textvorgabe": "\"Departament Monitorowania Niepożądanych Działań Produktów Leczniczych Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych / Al. Jerozolimskie 181C / 02-222 Warszawa / Tel.: + 48 22 49 21 301 / Faks: + 48 22 49 21 309 / Strona internetowa: https://smz.ezdrowie.gov.pl\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V, EMA/67830/2013, Version 36, 27.10.2026 ; SMZ",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://smz.ezdrowie.gov.pl/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-other",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The parallel-import application contains labelling designs in text and graphic form. The importer gives notice at least 30 days before marketing (PF Art. 21a).",
+      "details": "Art. 21a also lists the permitted product names.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PF Art. 21a",
+        "abschnitt": null,
+        "link": "https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text/U/D20011381Lj.pdf#page=78"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PL-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) National ePIL model for selected products (see PL-leaflet-epil). (2) Transposition of the new EU medicines directive: two years after publication, according to the Ministry.",
+      "details": "The latest PF amendment (Dz.U. 2026 poz. 1518, in force 03.12.2026) concerns pharmacy advertising only, not labelling.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ministry of Health, reply of 23.07.2026",
+        "abschnitt": null,
+        "link": "https://opieka.farm/wp-content/uploads/2026/07/odpowiedz-mz-interpelacja-17982-epi-ulotki.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    }
+  ]
+}

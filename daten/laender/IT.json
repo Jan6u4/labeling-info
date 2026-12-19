@@ -1,0 +1,1201 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "IT",
+    "name": "Italien",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/IT.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "IT-authority-01",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Competent authority and core legislation",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority: AIFA (Agenzia Italiana del Farmaco). Labelling/PL rules: Legislative Decree 24 April 2006 n. 219, Titolo V: Art. 73 outer labelling (national additions: \"Titolare AIC\" before the MAH name, space for the prescribed posology, supply classification, price, reimbursement conditions); Art. 74 blisters and small immediate packs; Art. 75 Braille; Art. 76–77 leaflet; Art. 78 changes not involving the SmPC; Art. 79 signs and pictograms (only with prior AIFA authorisation); Art. 80 language; Art. 81 legibility; Art. 82 non-compliance (AIFA sets a deadline, then may suspend the MA) and sale of existing packs until expiry; Art. 83–84 radiopharmaceuticals; Art. 85 homeopathics.",
+      "details": "The order of words in Art. 73(1)(f) differs slightly from the current QRD sentence; the QRD template is what AIFA assesses (Determina DTS/56/2025 refers to it throughout). The AIFA PDF is an undated consolidation; the official consolidated text is on Normattiva, whose page shows only the article navigation to automated readers.",
+      "textvorgabe": "Art. 73(1)(m): \"Titolare AIC\" (marketing authorisation holder) must precede name and address of the MAH. Art. 73(1)(f): \"Tenere il medicinale fuori dalla portata e dalla vista dei bambini\" (keep the medicine out of the reach and sight of children).",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006, Art. 73–85, AIFA consolidation",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=36"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-authority-02",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "AIFA national Blue Box requirements document",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "AIFA publishes \"Italian Blue-Box requirements to appear in the outer labelling of [centrally authorised medicinal products]\" in Italian and English. Most recent version found: 16.07.2026 (earlier versions 12.01.2026, 07.05.2021, 02.04.2021).",
+      "details": "The 16.07.2026 version was read (paraphrased by the fetch tool; the last part on opioid warnings was cut off). The document itself shows no change log; latest legal references cited: D.Lgs. 10/2025, DM 20.05.2025, DTS/56/2025. Statements based on it are marked verified but the verbatim Italian wording must be copied from the PDF (the fetch tool returned only short quotes).",
+      "textvorgabe": "see IT-bluebox-* and IT-symbols-* entries",
+      "symbol": "SOP/OTC pictogram and doping pictogram (17 mm)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, Italian Blue Box requirements EN, 16.07.2026 – (retrieved 2026-12-19); earlier: 12.01.2026 EN ; 12.01.2026 IT",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_12.01.2026.pdf",
+        "https://www.aifa.gov.it/documents/20142/1099847/BLUE_BOX_REQUISITI_ITALIANI_IT_12.01.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-authority-03",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Other relevant national acts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "D.Lgs. 6 February 2025 n. 10 (alignment with Delegated Reg. (EU) 2016/161 – safety features, end of the bollino for UI-medicines); Ministry of Health decree 6 March 2025 (Data Matrix technical specifications, GU n. 84 of 10.04.2025); Ministry of Health decree 20 May 2025 (anti-counterfeiting device / \"carta valori\" substrate, GU n. 157 of 09.07.2025); AIFA Determinazione DTS/56/2025 of 17.07.2025 + Annex 1 (application instructions); AIFA Determinazione n. 821/2018 (stock depletion / smaltimento scorte); AIFA Determinazione DTS/85/2025 (Banca Dati Stampati, from 01.02.2026); AIFA Determinazione DTS/95/2024 (silence-assent for type I variations).",
+      "details": "see topic entries below.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA \"Caratteristiche di sicurezza imballaggio medicinali\" (published 17.07.2025, updated 22.12.2025) ; AIFA \"Chiarimenti caratteristiche sicurezza imballaggio medicinali\" 30.09.2025 – (retrieved 2026-12-19)",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/caratteristiche-sicurezza-imballaggio-medicinali"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Italian; German additionally in the Province of Bolzano; complementary foreign languages",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Art. 80 D.Lgs. 219/2006: (1) the information in Art. 73 (label), 77 (leaflet) and 79 (signs) must be in Italian and, only for medicines marketed in the Province of Bolzano, also in German. The German leaflet may be made available to the buyer in the pharmacy or point of sale at the time of sale, as set by ministerial decree. (2) For some orphan medicines AIFA may, on reasoned request, accept the Art. 73 label in only one official Community language. (3) Complementary foreign languages are allowed if the texts correspond exactly to the Italian; the MAH must inform AIFA beforehand and keep a sworn translation available. (4) If the medicine is not supplied directly to the patient, AIFA may waive certain label/PL particulars and the Italian (and German) leaflet.",
+      "details": "Exemption request for CP products (Art. 63(3) Dir. 2001/83/EC = Art. 80(4)): only after the CHMP positive opinion or EMA notification; by PEC to protocollo@pec.aifa.gov.it or on paper, subject \"UPC - …\", stamp duty EUR 16, one zip with signed application, type of exemption, languages, colour copy of the labelling in Italian and in the language(s) to be used, Italian PL, reasons, sales forecast, safety impact, risk minimisation. Not found: the ministerial decree that sets how the German leaflet is provided.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006 Art. 80 ; AIFA, \"Richiesta di esenzione dalla traduzione…\", rev. 17.10.2025 ; AIFA Nota esplicativa 10.02.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=40"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Richiesta_esenzione_traduzione_etichettatura_FI_17.12.2025.pdf",
+        "https://www.aifa.gov.it/documents/20142/1099847/Nota_esplicativa_procedura_silenzio-assenso_BDS_10.02.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "AIC number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The AIC (Autorizzazione all'Immissione in Commercio) number is assigned by AIFA per pack presentation: 9 digits, the first is 0, the last a check digit. It must be human-readable on the outer pack. If it is printed next to the Data Matrix it need not be repeated in the Blue Box. In the Data Matrix it is encoded with GS1 Application Identifier (716). Change for centrally authorised products: the suffix \"/E\" after the 9 digits is abolished; from 10 February 2027 it must not appear on any identifier, including the bollino ottico and the Blue Box.",
+      "details": "\"/E\" transition: artwork and stickers with \"/E\" may be used until 9 February 2027; batches produced, packed or released by then may be sold until expiry. The notice of 22 June 2026 replaces one of 15 June 2026. CMDh Rev. 28 (NP/MRP/DCP): the AIC number must be human-readable on the outer label and on the peelable sticker.",
+      "textvorgabe": "human-readable prefix \"AIC\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 35 ; AIFA, \"Eliminazione del suffisso «/e» dal codice di AIC…\", 22.06.2026 ; Ministero della Salute, Decreto 6 marzo 2025, Allegato A points 4–6, GU SG n. 84, 10.04.2025 ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=35"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/-/eliminazione-suffisso-e-codice-aic-procedura-centralizzata",
+        "https://www.gazzettaufficiale.it/eli/gu/2025/04/10/84/sg/pdf",
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Dispensing classification (\"regime di fornitura\")",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The dispensing classification decided by AIFA must appear on the outer pack (Art. 73(1)(q) D.Lgs. 219/2006) with the wording below.",
+      "details": "Article numbers refer to D.Lgs. 219/2006. CMDh Rev. 28 has the same wording for NP/MRP/DCP, with three differences: hospital use reads \"Uso riservato agli ospedali o alle cliniche e alle case di cura. Vietata la vendita al pubblico.\" (clinics and nursing homes only if the AIFA determination says so); a special text for hospital radiopharmaceuticals exists: \"Uso riservato ad ospedali, alle cliniche e alle case di cura autorizzati all'impiego di radiofarmaci. Vietata la vendita al pubblico\"; narcotics text with \"<Tabella medicinali sezione <A><B><C><D><E>> <Allegato III bis>\", marked with a double red line.",
+      "textvorgabe": null,
+      "symbol": "SOP/OTC pictogram (see IT-symbols-02); narcotics: double red line (DM 26 March 1979)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 35–36 ; AIFA, Italian Blue Box requirements EN, 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=35"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "The public price must be on the outer pack (Art. 73(1)(r) D.Lgs. 219/2006), except for SOP/OTC medicines (Law 296/2006 Art. 1(801)). For NHS-reimbursed products it is the price in the AIFA determination, net of the reductions of the AIFA determinations of 3 July 2006 and 27 September 2006 where applicable. Radiopharmaceuticals: price per pack, otherwise with the unit (e.g. \"Euro xxx/MBq\").",
+      "details": "The price stays a pack element after the bollino phase-out: the 16.07.2026 document, which already covers the new safety features, keeps it as item 1. The former rule to show the ex-factory price on hospital packs (H/OSP) was removed in 2020. CMDh Rev. 28 and AIFA agree.",
+      "textvorgabe": "\"Prezzo: Euro xxx\" or \"Prezzo: € xxx\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 35 ; AIFA Blue Box 16.07.2026 ; AIFA, \"Aggiornamento dei requisiti nazionali da inserire in Blue Box\", 04.11.2020 ; D.Lgs. 219/2006 Art. 73",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=35"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf",
+        "https://www.aifa.gov.it/-/aggiornamento-dei-requisiti-nazionali-da-inserire-in-blue-box-artt-57-e-62-direttiva-2001-83-ce-e-successive-modificazioni-",
+        "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=36"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement statement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "For NHS-reimbursed products carrying a \"bollino ottico\" (peelable sticker), the text \"Confezione dispensata dal SSN\" appears under the sticker (visible once the pharmacist removes it). Products with the carta-valori device need no reimbursement sentence. Reimbursement class (A/H/C) itself is not required on the pack per this document.",
+      "details": "AIFA Determina DTS 20/2026 (P&R simplification) has no labelling content (read). The sentence is printed on the area below the sticker (CMDh). CMDh Rev. 28 does not yet mention the security device without sticker.",
+      "textvorgabe": "\"Confezione dispensata dal SSN\" (pack dispensed by the National Health Service)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 35 ; AIFA Blue Box 16.07.2026 (above); AIFA Determina DTS 20/2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=35"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1142605/Determina_DTS_20-2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative and distributor (optional)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Local representative optional – only if named in the PL; name, phone and/or e-mail, logo and postal address (address only if space permits) provided mandatory text stays legible. Distributor optional – requires notification to AIFA: \"Concessionario di vendita:\" + name, postal address, logo, if legibility is kept.",
+      "details": "CMDh lists phone and/or e-mail for the distributor, the AIFA document the postal address.",
+      "textvorgabe": "\"Rappresentante locale:\" (local representative, CMDh) ; \"Concessionario di vendita:\" (distributor)",
+      "symbol": "logos allowed",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 37 ; AIFA Blue Box 16.07.2026 (above)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=37"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Which security element on which pack (UI, carta valori device, bollino)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(a) Rx medicines (outside Annex I of Reg. 2016/161) and omeprazole 20/40 mg OTC: Data Matrix + tamper-evident element + self-adhesive \"carta valori\" security device placed in the Blue Box. (b) Non-prescription medicines: peelable bollino + tamper-evident element, no Data Matrix. (c) Rx medicines listed in Annex I: bollino, no Data Matrix, no tamper-evident duty. (d) Homeopathics, medical gases and radiopharmaceuticals: no bollino. Until 8 February 2027 the bollino farmaceutico may replace the Data Matrix, the device and the tamper-evident element.",
+      "details": "The sticker or device must not impair readability. The AIFA Blue Box text says the bollino is for non-prescription medicines \"listed in Annex I\"; the AIFA clarification table of 30.09.2025 shows the meaning: all non-prescription medicines except the Annex II ones. Conflict with AIFA: CMDh Rev. 28 (October 2026) still says that all medicines, Rx and non-Rx, carry the peelable State Mint sticker with the unique identifier in readable form and as 2D code. It does not mention the security device, the tamper-evident element or the end of the transition on 8 February 2027. AIFA and the decree of 6 March 2025 are more specific and were followed. CMDh exempts radiopharmaceuticals (not kits) and homoeopathics.",
+      "textvorgabe": null,
+      "symbol": "carta-valori device, 40 × 25 mm / bollino ottico (DM 30 May 2014)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 35 ; AIFA, Chiarimenti 30.09.2025, sections 2–5 and table ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=35"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf#page=3",
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Further national statements in the Blue Box",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Generic, alcohol, driving, potassium and opioid statements when they apply.",
+      "details": "The legal basis for the alcohol and driving warnings on the label is Art. 73(1)(g) D.Lgs. 219/2006. Additions in CMDh Rev. 28: immediate pack of IV potassium, in red: \"Potassio (K): mortale se non diluito\" (fatal if not diluted); leaflet, in bold: \"diluire prima della somministrazione: mortale se infuso non diluito\"; leaflet of generics: \"medicinale equivalente\".",
+      "textvorgabe": null,
+      "symbol": "red font (potassium); red frame (opioids)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 37–39 ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=37"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Doping pictogram and leaflet statement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Medicines with substances on the Italian doping list must carry the doping pictogram on the outer pack and a sport warning in the leaflet. Current basis: Ministerial Decree of 27 March 2025 (in force 3 June 2025), which repealed and replaced the decree of 19 May 2005; the pictogram is still the one in the annex to the decree of 24 September 2003.",
+      "details": "Apply from batches produced after the 90th day from entry into force; earlier packs may be sold until expiry. The list is revised every year (decree of 28 May 2025, then of 1 July 2026, GU n. 210 of 10.09.2026, S.O. 34): check each year whether a substance was added. Discrepancy: the AIFA Blue Box of 16.07.2026 still cites the repealed decree of 19 May 2005; the pictogram is the same. Conflict with the law: CMDh Rev. 28 (pp. 37–38) also cites the repealed decree of 2005, still lists a plasma expander sentence for class S5 and \"antidoping\" without hyphen, and has no text for S9 glucocorticoids. The decree of 27 March 2025 was followed.",
+      "textvorgabe": "- PL, special warnings: \"Per chi svolge attività sportiva: l'uso del farmaco senza necessità terapeutica costituisce doping e può determinare comunque positività ai test anti-doping\" (for athletes: use without therapeutic need is doping and may in any case cause a positive test) - PL, topical S5/S6 products (no pictogram): \"Attenzione per chi svolge attività sportive: il prodotto contiene sostanze vietate per doping. È vietata un'assunzione diversa, per schema posologico e per via di somministrazione, da quelle riportate\" - PL, inhaled and topical S9 glucocorticoids (no pictogram): the same with \"diversa per indicazioni terapeutiche, per schema posologico e per via di somministrazione\"",
+      "symbol": "circle with red prohibition sign and the word DOPING inside; minimum Ø 17 mm; red = 100 % magenta + 100 % yellow or Pantone 185 C; \"DOPING\" black capitals, Trade Gothic Condensed 8 pt. Larger sizes allowed in proportion; reduced graphics possible on very small packs. Image: quellen/symbole/IT-doping.png",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 37–38 ; Ministero della Salute, Decreto 27 marzo 2025, Art. 1, 2, 4, GU SG n. 126, 03.06.2025, p. 22–24 ; Decreto 24 settembre 2003, Allegato, GU SG n. 257, 05.11.2003 ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=37"
+      },
+      "weitere_links": [
+        "https://www.gazzettaufficiale.it/eli/gu/2025/06/03/126/sg/pdf#page=26",
+        "https://www.gazzettaufficiale.it/eli/gu/2003/11/05/257/sg/pdf#page=30",
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "SOP/OTC pictogram",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "All SOP and OTC medicines carry the non-prescription pictogram, diameter 17 mm (DM 1 February 2002), with the classification wording.",
+      "details": "Described from the image in the AIFA document. The colour codes of the decree of 1 February 2002 were not read (see Open points).",
+      "textvorgabe": "in the ring of the pictogram: \"FARMACO SENZA OBBLIGO DI RICETTA\" (medicine without prescription obligation); next to it \"Medicinale di automedicazione\" or \"Medicinale non soggetto a prescrizione medica\"",
+      "symbol": "white disc with thin black ring; text in black capitals around the edge; in the centre a red cross with white lines and a white smiling face. Ø 17 mm. Image: quellen/symbole/IT-sop-otc-farmaco-senza-obbligo-di-ricetta.jpg",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-02b",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Driving: text statement, no pictogram",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Italy requires (if relevant) the text \"Può alterare la capacità di guidare veicoli e di usare macchinari\" in the Blue Box; no driving pictogram (warning triangle) was found in the AIFA requirements.",
+      "details": "",
+      "textvorgabe": "\"Può alterare la capacità di guidare veicoli e di usare macchinari\"",
+      "symbol": "none",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Blue Box 16.07.2026 (above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-03",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Black inverted triangle (additional monitoring)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The black inverted equilateral triangle and its explanatory sentence appear in the SmPC and the leaflet, as in the rest of the EU. AIFA names no national deviation and does not ask for it on the pack.",
+      "details": "",
+      "textvorgabe": "Italian QRD statement (EU-harmonised)",
+      "symbol": "black inverted equilateral triangle",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, \"Triangolo equilatero rovesciato: che cos'è e a cosa serve\"",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/triangolo-equilatero-rovesciato-che-cos-e-e-a-cosa-serve"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-04",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Pictogram for Important Safety Information notes (NII) – not a pack symbol",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "AIFA introduced an official pictogram for \"Note Informative Importanti\" (DHPC-type communications). This concerns safety communications, not pack labelling.",
+      "details": "Listed for completeness (avoid confusion with pack pictograms).",
+      "textvorgabe": null,
+      "symbol": "AIFA NII pictogram",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, \"AIFA introduce pittogramma per le NIIS\"",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/aifa-introduce-pittogramma-per-le-niis"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "IT-symbols-05",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Environmental labelling of packaging (D.Lgs. 152/2006 Art. 219(5))",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"Tutti gli imballaggi devono essere opportunamente etichettati\": all packaging must be labelled under the UNI technical standards to help collection, reuse, recovery and recycling, and to inform consumers where the packaging goes. Producers must also state the packaging material, based on Commission Decision 97/129/EC. The law has no exemption for medicines in this paragraph.",
+      "details": "Added by D.Lgs. 116/2020. No AIFA position was found on how this fits Art. 79 D.Lgs. 219/2006 (signs on packs only with AIFA authorisation) or whether a digital channel is accepted for medicines.",
+      "textvorgabe": null,
+      "symbol": "material codes of Decision 97/129/EC",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 3 settembre 2020 n. 116, Art. 3, GU SG n. 226, 11.09.2020",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2020/09/11/226/sg/pdf#page=97"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-symbols-06",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Opioid warning box",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "All medicines that can be supplied to the public (not hospital-only packs) and contain a listed opioid must show the warning on the outer label, clearly visible, inside a rectangle with a red border, whatever the pharmaceutical form.",
+      "details": "Listed substances: buprenorphine, codeine, dihydrocodeine, fentanyl, hydrocodone, hydromorphone, methadone, morphine, oxycodone, oxymorphone, sufentanil, tapentadol, tramadol, pethidine. In 2020 the change was made by Art. 78 / Art. 61(3) notification with a colour copy of the label; implementation within 3 months.",
+      "textvorgabe": "\"Contiene OPPIOIDE\" / \"Può dare dipendenza\" (contains an opioid / can cause addiction)",
+      "symbol": "red-bordered rectangle, two centred lines, \"OPPIOIDE\" in capitals. Image: quellen/symbole/IT-opioid-warning-box.png. No size is given.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, \"Medicinali contenenti oppioidi: nuove avvertenze da riportare sull'etichetta\", corrected text 22.06.2020 (replaces 16.06.2020) ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/847366/comunicazione_nuove_avvertenze_etichette_oppioidi_22.06.2020.pdf"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal framework and end of bollino",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Italy applies Delegated Reg. (EU) 2016/161 via D.Lgs. 6 February 2025 n. 10. From 9 February 2025 the unique identifier (UI, 2D Data Matrix) is required on the packaging of prescription medicines (except Annex I) and of OTC medicines in Annex II (currently omeprazole 20 mg and 40 mg). The bollino farmaceutico continues for medicines not subject to the UI (Art. 5-bis D.Lgs. 540/1992).",
+      "details": "Stabilisation period 9 February 2025 – 8 February 2027: the bollino may replace the UI, the security-substrate device and/or the tamper-evident element. Batches released by 8 February 2027 with a bollino in place of UI/security device may be marketed until expiry without repackaging/relabelling.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, Chiarimenti in materia di caratteristiche di sicurezza dell'imballaggio dei medicinali, 30.09.2025 ; AIFA DTS/56/2025 Annex 1 – (retrieved 2026-12-19)",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/All-1_alla_Determina_DTS-56-2025.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-safety-features-02",
+      "thema": "Safety features",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Tamper evidence for ALL medicines and the \"carta valori\" security device",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Since 9 February 2025 a tamper-evident element (reference standard EN ISO 21976:2020) is required on all medicines in Italy except those in Annex I of Reg. 2016/161, including SOP/OTC. Medicines with a unique identifier also need the security device made by the State Mint (IPZS).",
+      "details": "DM 20 May 2025, in force 9 July 2025. Order only through the IPZS online platform; delivery within 60 days of the order. During the stabilisation period a version with AIC code, product name/strength/form/pack size, MAH and serial number may be used (Art. 6, Annex B). Over-stamps must leave the AIC and number readable. The device data are not sent to the central database after that period (Art. 2(3)). Regulatory route: IT-text-changes-02.",
+      "textvorgabe": "over-stamped on the device, in indelible ink, when it applies: \"CONFEZIONE OSPEDALIERA/AMBULATORIALE\" (packs for public and private health facilities); \"ESPORTAZIONE\" (export); \"CAMPIONE GRATUITO - VIETATA LA VENDITA\" (free samples); \"X\" (packs for destruction)",
+      "symbol": "self-adhesive label on watermarked security paper, 40 mm wide × 25 mm high, corner radius 2 mm, with a unique code; it destroys itself on removal; the manufacturer chooses the position. Reserve this area in the artwork.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Decreto 20 maggio 2025, Art. 2–6, Allegato A, GU SG n. 157, 09.07.2025, p. 15–19 ; AIFA Chiarimenti 30.09.2025, section 4",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2025/07/09/157/sg/pdf#page=22"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf#page=2"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-safety-features-03",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Data Matrix content and human-readable format (national)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Data Matrix (GS1 DataMatrix, ISO/IEC 16022:2006) contains: product code = GTIN (14 digits, GS1), serial number (alphanumeric, ≤20 characters), AIC code, batch (alphanumeric, ≤20 characters), expiry (YYMMDD, \"AAMMGG\"). Application Identifiers: (01) GTIN, (21) serial, (10) batch, (17) expiry, (716) AIC (\"NHRN – Italy AIC\"). Human-readable prefixes: PC, SN, LOTTO, SCAD, AIC; placed next to the code where possible; AIC may be elsewhere but as close as possible. Minimum print quality grade 1.5/C. Packs without a compliant code are not admitted to the distribution channel.",
+      "details": "Note: Italy uses GTIN + NHRN (AI 716) rather than an NTIN. QRD labelling sections 17 and 18 (UI statements) must be included in national labelling texts (DTS/56/2025 Annex 1). The 2D code must contain only UI data.",
+      "textvorgabe": "prefixes \"PC\", \"SN\", \"LOTTO\", \"SCAD\", \"AIC\"",
+      "symbol": "GS1 DataMatrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ministero della Salute, Decreto 6 marzo 2025, GU SG n. 84 del 10.04.2025, Art. 3(1), Allegato A points 4–6 – (retrieved 2026-12-19; last 20,000 characters of the GU issue not read)",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2025/04/10/84/sg/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-safety-features-04",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Introducing UI text (QRD sections 17/18) – procedure",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "CP: no AIFA notice. New NP/MRP/DCP applications: labelling to include sections 17 and 18. Pending applications: add via CESP sequence. Authorised products without pending procedure: notification Art. 61(3) (MRP/DCP) or Art. 78 D.Lgs. 219/2006 (NP). With pending renewal/labelling variation: include in that procedure (for Type IA limited to sections 17/18). Cover letter/application form must highlight the QRD update; submit authorised and proposed labels, clean and tracked.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA DTS/56/2025 Annex 1",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/All-1_alla_Determina_DTS-56-2025.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Art. 75 D.Lgs. 219/2006: the name followed by strength and pharmaceutical form, and any other essential information, must be in Braille on the outer pack, for all medicines except hospital-only (Art. 92) and specialist-only (Art. 94) ones. The MAH provides the leaflet in formats for blind and partially sighted people on request of patient organisations.",
+      "details": "National deviation: strength and form are always part of the Braille text, not only where needed. Until the planned ministerial decree on further details is adopted, the European Commission guideline applies (Art. 75(3)). No such decree was found.",
+      "textvorgabe": null,
+      "symbol": "Braille",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006 Art. 75",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=38"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "When AIFA wants mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No mock-ups for the database upload of approved texts: Word, clean text version, \"senza necessità dell'artwork delle confezioni\" (no pack artwork needed). Mock-ups or colour copies are asked for in special cases: after MRP/DCP with the translations where needed; when a security device reduces legibility (CP: mock-ups with Blue Box by PEC before implementation); parallel import (colour copy of every side); translation exemptions; labelling warnings ordered by AIFA such as the opioid box.",
+      "details": "No AIFA rule was found that asks for mock-ups of every pack before launch.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Nota esplicativa 10.02.2026 ; AIFA, \"Presentazione traduzioni RCP, FI, etichette\" ; DTS/56/2025 Annex 1, section 3 ; Istruzioni AIP 10.10.2024",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Nota_esplicativa_procedura_silenzio-assenso_BDS_10.02.2026.pdf"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/it/presentazione-traduzioni-rcp-fi-etichette",
+        "https://www.aifa.gov.it/documents/20142/1099847/All-1_alla_Determina_DTS-56-2025.pdf#page=7",
+        "https://www.aifa.gov.it/documents/20142/1075095/Istruzioni_domanda_di_autorizzazione_AIP_10.10.2024.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Banca Dati Stampati (BDS) from 1 February 2026",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "From 01.02.2026 (AIFA Determina DTS n. 85/2025 of 09.12.2025, GU SG n. 290 of 15.12.2025), updated RCP/FI/labels following type I variations (incl. grouping, super-grouping, worksharing) under the silence-assent procedure (DTS/95/2024) and changes under Art. 78 D.Lgs. 219/2006 (Art. 61(3) Dir. 2001/83/EC) must be uploaded to the new BDS via the AIFA \"Servizi On-line\" portal. Deadline: within 30 days of GU publication of the variation, or of the End of Procedure for Art. 61(3) procedures; for Art. 78 changes, from day 90 after submission.",
+      "details": "Silence-assent (DTS/95/2024) applies to type I variations for NP and MRP/DCP (IT RMS or CMS); not to homeopathics, type II, or type I grouped/worksharing led by a type II. Type I silence-assent variations published in GU Part II within 45 days after Reg. 1234/2008 deadlines. Variations involving a new pack (e.g. Q.II.a.3, Q.IV.1 – new classification guideline) are excluded from silence-assent. AIFA-requested C.5.z changes fall under silence-assent only if no stock-depletion period has to be set.",
+      "textvorgabe": "\"entro 30 giorni dalla data di pubblicazione della variazione nella Gazzetta Ufficiale\" (AIFA note 10.02.2026)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA news \"Nuove modalità trasmissione RCP, FI, ETI\" (18.12.2025) ; AIFA Nota esplicativa 10.02.2026 – (retrieved 2026-12-19)",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/nuove-modalita-trasmissione-rcp-fi-eti"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Nota_esplicativa_procedura_silenzio-assenso_BDS_10.02.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Route for label and leaflet changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- SmPC not affected: Art. 78 notification (NP) or Art. 61(3) notification (MRP/DCP). Under Art. 78 the change is deemed approved if AIFA does not object within 90 days of submission. - SmPC affected: variation type IA/IB/II. Type I is handled by silent approval (Determina DTS/95/2024); type II needs an AIFA decision. - New sign or pictogram on the pack or leaflet: prior AIFA authorisation (Art. 79). - Adding a distributor (\"concessionario di vendita\") to label and leaflet: not a variation; notice to AIFA's certification and parallel import office through its portal. - Security device with no effect on legibility: no submission. If legibility is affected: Art. 78 / Art. 61(3). If it affects the immediate container or closure: variation in group B.II.e.",
+      "details": "Format: NP applications via CESP sequence; Art. 78/79 changes electronically by PEC to protocollo@pec.aifa.gov.it. Include current and proposed texts, clean and tracked. No AIFA text was found on purely graphic changes that leave text and legibility unchanged. Fees: current AIFA list of 01.04.2026 (reduced type II fee for Module 1 changes that do not alter SmPC and PL).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006 Art. 78–79 ; DTS/56/2025 Annex 1 ; AIFA FAQ stampati database ; AIFA fee list 01.04.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=40"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/All-1_alla_Determina_DTS-56-2025.pdf#page=9",
+        "https://www.aifa.gov.it/documents/20142/3376601/FAQ-corso-webinar.pdf",
+        "https://www.aifa.gov.it/documents/20142/3462301/Tariffe_AIFA_con_incremento_Istat_01.04.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation and sell-off (Determina AIFA 821/2018)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- New batches: updated leaflet and labelling within 6 months (Art. 4) of publication in the Gazzetta Ufficiale (NP, MRP/DCP decision), of the RMS positive opinion where directly applicable, or of the Commission decision / EMA opinion (CP). - Batches already produced may be sold until expiry (Art. 1(1), 1(7)). - For ten safety-relevant change types (Art. 1(2): restricted indication or dosage, new contraindication, warnings, interactions, pregnancy/lactation, new or more frequent side effects, overdose, stricter storage, shorter in-use shelf life) the pharmacist must hand over the updated leaflet, paper or digital at the customer's choice. The MAH must make it available to pharmacists within 30 days (Art. 1(4)). - The MAH tells pharmacies about these changes and gives the first batch number with the new text and its expiry date (Art. 5). - AIFA may set a shorter maximum sell-off for safety reasons (Art. 3). Non-compliance can lead to suspension of the MA (Art. 2).",
+      "details": "CP products (AIFA clarification, updated 17.12.2025): 30 days run from the EC decision (major variations) or EMA opinion/closing sequence (minor variations). Requests for sell-off without leaflet handover or for more than 6 months: PEC to protocollo@pec.aifa.gov.it, one zip below 30 MB with signed request, pack list, decision and EUR 16 stamp duty, subject \"UPC - richiesta di smaltimento scorte/proroga implementazione stampati …\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Determina 821/2018, Art. 1–5 ; AIFA, Chiarimenti sulla determinazione 821/2018",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/0/Determina_821-2018_Criteri_per_lo_smaltimento_delle_scorte_di_medicinali.pdf#page=5"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/-/chiarimenti-sulla-determinazione-aifa-n-821-2018"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Publication",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Current FI and RCP are published in the AIFA Banca Dati Farmaci; type I/II variations and stock-depletion provisions published in the Gazzetta Ufficiale (Part II).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA news on Det. 821/2018 (above); AIFA Nota esplicativa 10.02.2026 (above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "National translations after MRP/DCP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Italian translations of SmPC, PL and labels (Word), plus mock-ups where needed, must reach AIFA within 7 days after the end of the MRP/DCP procedure, at Stampati.AIC_MR-DC@aifa.gov.it, with a signed declaration of conformity (AIFA template). The national Blue Box text follows CMDh/258/2012. The MA is then issued within 30 days.",
+      "details": "A delay must be justified; the company then lists variations approved since and sends a tracked version. No commercial website links in the texts. For CP products the translation step is run by the EMA; no separate AIFA deadline was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA, \"Presentazione traduzioni RCP, FI, etichette\"",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/it/presentazione-traduzioni-rcp-fi-etichette"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet: national points",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet is compulsory unless all information is on the pack (Art. 76). It must be based on tests with target patient groups (Art. 77(4)); AIFA checks this at authorisation and at variations that change the leaflet significantly (Art. 77(5)). Doping and sport statements: see IT-symbols-01. Updated leaflet handed over by the pharmacist: see IT-text-changes-03.",
+      "details": "Paper stays compulsory: no Italian rule or pilot that replaces the paper leaflet was found. On 27 May 2026 AIFA announced the EU start of voluntary electronic product information (ePI) for centrally authorised vaccines, with cancer medicines planned for 2027, and states that ePI will stand beside the paper leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006 Art. 76–77 ; AIFA, \"EMA annuncia il go-live dell'ePI\"",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=38"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/-/ema-annuncia-il-go-live-dell-epi"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multilingual packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Complementary foreign languages only after prior notice to AIFA with sworn translation available (see IT-languages-01). Due to the national AIC/GTIN/AIC-NHRN in the Data Matrix and national items, shared packs with other countries are uncommon (unverified).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Nota esplicativa 10.02.2026 (above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-otc-01",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "SOP/OTC",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Non-prescription packs carry the pictogram and class wording (IT-symbols-02, IT-bluebox-legalstatus), the therapeutic indications and main instructions for use (Art. 73(1)(p)), no price, the bollino ottico and a tamper-evident element. AIFA Determina Pres. 166/2026 sets new guidelines for classifying medicines as SOP or OTC and replaces Circular n. 13 of 16 October 1997; it contains no labelling rules.",
+      "details": "",
+      "textvorgabe": "see IT-bluebox-legalstatus",
+      "symbol": "see IT-symbols-02",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "D.Lgs. 219/2006 Art. 73 ; AIFA Determina Pres. 166/2026 ; AIFA Blue Box 16.07.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/sites/default/files/d.lgs_.n._219_2006_e_s.m.i..pdf#page=36"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/documents/20142/1099847/Determina_Pres-166-2026_Linea_guida_SOP-OTC.pdf",
+        "https://www.aifa.gov.it/documents/20142/1099847/ITALIAN_BLUE_BOX_REQUIREMENTS_EN_16.07.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V entry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 use the Italian entry of EMA QRD Appendix V.",
+      "details": "",
+      "textvorgabe": "\"Agenzia Italiana del Farmaco / Sito web: https://www.aifa.gov.it/content/segnalazioni-reazioni-avverse\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V – adverse drug reaction reporting details",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-other-01",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import relabelling",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PI holders must keep FI/labelling aligned with latest changes and file variations promptly (30 days after GU publication for certain changes) – Det. 821/2018 Art. 1 c. 5. UI/ATD for PI per DTS/56/2025 (see above).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Det. 821/2018; DTS/56/2025 Annex 1 (above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "IT-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Deadlines in February 2027",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "(1) 8 February 2027: end of the stabilisation period. Batches released after that date need the Data Matrix, the carta-valori device and the tamper-evident element; batches released by then with a bollino may be sold until expiry. (2) 10 February 2027: no \"/E\" suffix on any AIC number of centrally authorised products.",
+      "details": "Do both artwork changes in one round. No extension of either date was found as of 19 December 2026.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AIFA Chiarimenti 30.09.2025, section 5 ; AIFA notice 22.06.2026",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf#page=2"
+      },
+      "weitere_links": [
+        "https://www.aifa.gov.it/-/eliminazione-suffisso-e-codice-aic-procedura-centralizzata"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}
