@@ -7,26 +7,22 @@
     "region": "EU/EWR",
     "gruppen": [
       "Nordics"
-    ],
-    "behoerde": "Lægemiddelstyrelsen (DKMA)",
-    "sprachen": [
-      "da"
     ]
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/DK.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "DK-preis",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "DK-authority",
+      "thema": "Authority and legal basis",
       "bereich": [
-        "aeussere_umhuellung"
+        "prozess"
       ],
-      "angabe": "Preis",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Competent authority and key national texts",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -35,28 +31,33 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Preis auf der Packung nicht gefordert.",
-      "details": "",
+      "kurz": "National labelling rules are in BEK 869 (legal basis: Medicines Act, lægemiddelloven, §§ 57 and 104(3)), explained in VEJ 9203. Leaflet insertion and upload: BEK 2429. Article numbers: BEK 767/2016 (amended by BEK 2455/2021). Variations: VEJ 10125.",
+      "details": "Since 28 January 2022 BEK 869 covers human medicines only (BEK 2453/2021). VEJ 9203 states: \"Lægemidler godkendt efter den centrale procedure er ikke omfattet af denne bekendtgørelse\" (EN: centrally authorised products are not covered by this order); for them the DK blue-box entry applies. DKMA requires the QRD templates for new MAs, updates and renewals in every procedure.",
       "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Price, S. 14",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+        "dokument": "BEK 869 ; BEK 2453/2021 ; VEJ 9203, Ad § 1 –  ; DKMA \"Guideline on the use of QRD templates…\", updated 17 October 2022 (local file quellen/laegemiddelstyrelsen.dk/guideline-on-the-use-of-qrd-templates-for-summaries-of-product-characteristics,-package-le.html)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2021/2453/pdf"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-erstattung",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "DK-languages-01",
+      "thema": "Languages",
       "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Erstattungsbedingungen",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Danish required on pack and in leaflet",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -65,28 +66,33 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Erstattungsbedingungen auf der Packung nicht gefordert.",
-      "details": "",
-      "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "kurz": "Labelling text must be in Danish (§ 4(1)); the leaflet must be in Danish, easily legible, clear and understandable (§ 5(1)). Several languages are allowed if the information is identical in all of them (§ 4(2), § 5(2)).",
+      "details": "Exceptions: inner packaging exceptionally in another language if consumer protection allows and there is an outer pack (§ 4(3)) – Norwegian, Swedish or English recommended, e.g. hospital products; radiopharmaceuticals (§ 4(4)); certain medicines for rare diseases in one official EU language on reasoned request (§ 4(5)).",
+      "textvorgabe": "\"Mærkning i form af tekst skal være affattet på dansk.\" (EN: Labelling in the form of text shall be in Danish.)",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Reimbursement, S. 14",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+        "dokument": "BEK 869 §§ 4–5 ; VEJ 9203, Ad § 4–5 –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-abgabestatus",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "DK-languages-02",
+      "thema": "Languages",
       "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Abgabestatus",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Rules for multilingual texts",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -95,87 +101,219 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Keine besondere Vorgabe zum Abgabestatus.",
+      "kurz": "Group the information by language. On the pack, active substances and excipients may be given in English or Latin, also abbreviated; the active substance in English only if close to the Danish spelling (not with \"sodium\", \"potassium\" or \"acid\"). In the leaflet, substances must be in Danish (Danske Lægemiddelstandarder, DLS) and each language must form one block.",
+      "details": "A multilingual pack may contain a Danish-only leaflet and the reverse. A multilingual leaflet is accepted only if the strengths it covers are authorised in Denmark. Words that are nearly identical on Nordic packs may be given once.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "VEJ 9203, Ad § 4(2), § 5(2) –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/retsinfo/2022/9203/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-languages-03",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "No Danish texts needed for non-marketed MRP/DCP products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH may choose not to supply Danish SmPC/PL/labelling if the product is not marketed in Denmark. If no translation arrives within 7 days after the end of procedure, DKMA assumes there is no intention to market and issues the MA without Danish product information; the English SmPC is published on produktresume.dk.",
+      "details": "Before later marketing, a Danish draft (Word, QRD template) plus the EN texts with the procedure number must be sent in one submission; assessment up to 3 months; no variation, no fee. The product cannot be notified to Medicinpriser before that. For variations to non-marketed products the cover letter must say that the option is used.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DKMA \"Marketing authorisations without Danish product information\", updated 12 June 2023 (local file quellen/laegemiddelstyrelsen.dk/marketing-authorisations-without-danish-product-information.html; URL in download/log.csv)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-languages-04",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Exemption for foreign or non-compliant packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Temporary exemption (§ 38 BEK 869) for packs with labelling/leaflet errors, foreign-language packs or outdated texts. Digital form; DKMA aims to review within 10 business days. Foreign packs must be over-labelled on the outer pack with the Danish Vnr and Danish MA number.",
+      "details": "Exceptional cases and limited time only, e.g. the product would go out of stock and no alternative exists; as a rule not granted if the product was never marketed in Denmark. The same route is used to extend an implementation deadline; apply before the deadline expires.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "DKMA \"Exemption from the requirements for labelling, implementation deadlines, package leaflets etc. for medicinal products\", updated 31 August 2026 (local file quellen/laegemiddelstyrelsen.dk/exemption-from-the-requirements-for-labelling,-implementation-deadlines,-package-leaflets-.html; URL in download/log.csv) ; BEK 869 § 38",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"There is no requirement for the price to appear on the label.\"",
       "details": "",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Legal Status, S. 14",
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; DKMA Blue box page",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-vnr",
-      "thema": "Blue Box – Identifikation",
+      "id": "DK-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Nordische Artikelnummer (Vnr)",
-      "anforderung": "pflicht",
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
-      "details": "Ausnahmen: Radiopharmaka, bestimmte Vitamin- und Mineralstoffprodukte, homöopathische, pflanzliche und traditionelle pflanzliche Arzneimittel.",
-      "textvorgabe": "Vnr XX XX XX",
-      "herkunft": "authority_guidance",
-      "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Identification and Authenticity, S. 14",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
-      },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
-      "status": "belegt"
-    },
-    {
-      "id": "DK-ean",
-      "thema": "Blue Box – Identifikation",
-      "bereich": [
-        "aeussere_umhuellung"
-      ],
-      "angabe": "Barcode",
-      "anforderung": "nicht_gefordert",
-      "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
-      "abgabestatus": null,
-      "kurz": "Barcode zulässig, aber nicht gefordert.",
+      "multipack": "je_land",
+      "kurz": "\"There is no requirement for the reimbursement conditions to appear on the labelling.\"",
       "details": "",
       "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Identification and Authenticity, S. 14",
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; DKMA Blue box page",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-warndreieck",
-      "thema": "Blue Box – Symbole",
+      "id": "DK-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
-      "anforderung": "pflicht",
+      "angabe": "Legal status / dispensing category",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "None on the pack: \"There is no specific requirement in respect of the legal status.\"",
+      "details": "The dispensing group and the D.Sp.No. (Danish speciality number) are added by DKMA to the national SmPC, not to the pack.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; DKMA Blue box page ; DKMA QRD-template guideline (see DK-authority)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic article number (Vnr)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The pack must carry the article number (§ 17 BEK 869; originally stk. 2, stk. 6 since BEK 474/2018). Each form, strength and pack size needs its own Vnr. As a rule only on the outer pack; voluntary on the inner pack.",
+      "details": "Must be applied so that it cannot be removed (BEK 767/2016 § 6). A new Vnr is needed when a marketed product changes its name (§ 1(2)–(3)) or is relaunched after leaving Medicinpriser permanently (§ 8). Multipacks need a separate Vnr (§ 3). Report the Vnr electronically through DKMAnet at least 14 days before use (§ 7(2)). A linear bar code is accepted, not required. Danish Vnrs are invoiced by Signum Life Science (opening fee plus annual fee).",
+      "textvorgabe": "\"It may be written as 'Vnr XX XX XX'.\" (DKMA Blue box page)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; BEK 869 § 17 ; BEK 767/2016 ; VEJ 9203, Ad § 17(6) –  ; DKMA Blue box page ; VnrWiki \"Country specific information – Denmark\" – (fees)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2016/767/pdf"
+      },
+      "weitere_links": [
+        "https://wiki.vnr.fi/?page_id=101"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -183,29 +321,33 @@
         "DCP"
       ],
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
-      "details": "Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge mindestens 10 mm, Rahmenbreite in der Regel 2 mm.",
+      "multipack": "je_land",
+      "kurz": "Optional. A representative may be shown (§ 33(2)) but only if approved by DKMA, resident in the EU/EEA and able to answer enquiries in Danish. Distributors and contact persons must NOT appear on pack or leaflet.",
+      "details": "In the leaflet the representative's full name is required if shown; address/e-mail optional.",
       "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "symbol": "Logo of the MAH and of the approved representative allowed (§ 6(3)); names or logos of other companies, including group companies, are not.",
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Symbols and Pictograms, S. 14",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+        "dokument": "BEK 869 § 6(3), § 33(2) ; VEJ 9203, Ad § 6 – , Ad § 33 – , Ad § 35(1)(13) –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-weitere-warnhinweise",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "DK-bluebox-other-01",
+      "thema": "Blue box / national particulars",
       "bereich": [
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Weitere Warnhinweise nach dänischer Kennzeichnungsverordnung",
-      "anforderung": "pflicht",
+      "angabe": "Standard warnings on the pack",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -213,58 +355,598 @@
         "DCP"
       ],
       "abgabestatus": null,
-      "kurz": "Weitere Warnhinweise gemäß § 29 Abs. 3–5 und § 31 Abs. 2–6 der Bekendtgørelse nr. 869 af 21. juli 2011 (mit Änderungen).",
-      "details": "Die einzelnen Warnhinweise stehen in der dänischen Verordnung selbst, nicht im CMDh-Dokument.",
-      "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "multipack": "je_land",
+      "kurz": "Child warning on all products except those administered only by healthcare professionals. OTC age warnings: 2 years if a child dose is approved, 15 years if none is. \"Cytostatikum\" on parenteral cytostatics. Concentrates: statement that the product must be diluted.",
+      "details": "The age in the 2-year warning is replaced by the lower limit of the approved child dose; \"15 år\" may be changed to \"18 år\" if the SmPC shows no experience under 18. The DKMA Blue box page refers to § 29(3)–(5) and § 31(2)–(6) for \"other requirements\" in MRP/DCP.",
+      "textvorgabe": "- \"Opbevares utilgængeligt for børn\" (EN: Keep out of the reach of children) – § 31(1) - \"Bør ikke anvendes til børn under 2 år uden lægens anvisning\" (EN: Should not be used in children under 2 years without a doctor's instructions) – § 31(2), OTC with approved child dose, all herbal/traditional herbal and vitamin/mineral products - \"Bør ikke anvendes til børn under 15 år uden lægens anvisning\" (EN: same, under 15 years) – § 31(2), OTC without approved OTC child dose - \"Cytostatikum\" (EN: cytostatic) – § 31(4) - \"Homøopatisk lægemiddel\" (EN: homeopathic medicinal product) – § 29(7), particularly visible, homeopathics",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Other requirements, S. 14",
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; BEK 869 §§ 29, 31 ; VEJ 9203, Ad § 31 –  ; DKMA Blue box page",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-pl-abschnitt2-verordnung",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "DK-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Analgesic warnings (Annex 2 of BEK 869)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Nationally required warnings on the pack AND in the leaflet (under warnings and precautions) for paracetamol, acetylsalicylic acid (ASA), other salicylates (ATC N02BA), NSAIDs and dextropropoxyphene – Rx and OTC unless stated.",
+      "details": "Warnings are only needed where the SmPC supports them, but warnings 1 and 2 are always required for analgesics with paracetamol and ASA. The child warning of § 31(1) stays in addition to the box. The text of warning 2 is taken from the DKMA page; the order's PDF shows only the size rule. That older page describes \"large packages\" as 30 units and more, while the order uses the 15 g limit.",
+      "textvorgabe": null,
+      "symbol": "Warning 2 is a fixed graphic: box at least 15 × 27 mm, black text, red frame; should be on the main/front panel and, on multilingual packs, with the Danish text. Official file: quellen/symbole/DK-warning-box-paracetamol-asa.eps (preview: DK-warning-box-paracetamol-asa-preview.jpg).",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 Annex 2 (Bilag 2) ; VEJ 9203, Ad § 31(6) –  and Ad Bilag 2 –  ; DKMA \"Special warning on the labelling of pain relievers\", updated 11 April 2012 (local file quellen/laegemiddelstyrelsen.dk/special-warning-on-the-labelling-of-pain-relievers.html)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-bluebox-other-03",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Batch, expiry and MA number terms",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Accepted terms: batch \"Batchnummer\", \"Batch nr.\", \"Batchnr.\", \"Batch\", \"Lot no.\", \"Lot\", \"Lot.\"; expiry \"Udløbsdato\", \"Exp\", \"EXP\", \"Anvendes senest\" (preferred) or \"Anvendes inden/før\"; MA number \"Markedsføringstilladelsesnummer\", \"MT\", \"MTnr\", \"MT-nr.\", \"MT nr.\".",
+      "details": "Month as 2 digits or at least 3 letters, year always 4 digits (e.g. \"02-2020\", \"feb. 2020\"). Expiry = last day of the month, but for \"Anvendes inden/før\" the last day of the previous month. On small inner packs and blisters the words for batch and expiry can be omitted.",
+      "textvorgabe": "one of the terms above",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "VEJ 9203, Ad § 17(1)(10) and (12) –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/retsinfo/2022/9203/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Red warning triangle (driving and machines)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products that according to the SmPC may reduce the ability to drive or operate dangerous machines must carry a warning triangle in a prominent place. DKMA decides which medicine is marked; only medicines that affect traffic safety significantly (\"væsentligt\") are.",
+      "details": "Verbatim: \"Trekanten skal bestå af en rød ramme af ca. 2 mm bredde på hvid bund. Den skal være orienteret med spidsen opad.\" DKMA uses three classes: none–light, minor–moderate, significant effect. DKMA says the triangle is used in Denmark, Norway, Finland and Iceland. The published list of marked products follows the price periods (period starting 7 December 2026 seen).",
+      "textvorgabe": "No text on the pack; fixed leaflet text in section 2, see DK-leaflet-02.",
+      "symbol": "Equilateral triangle, tip up, red frame approx. 2 mm wide on white background, size adapted to text and label but side length at least 10 mm. Official image: quellen/symbole/DK-red-warning-triangle.gif (64 × 61 px). No Pantone/CMYK value found.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 14 ; BEK 869 § 31(3) ; DKMA Blue box page ; DKMA \"Rød advarselstrekant\", updated 2 March 2026 ; list",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/special/trafikfarlig-medicin/roed-advarselstrekant/"
+      },
+      "weitere_links": [
+        "https://laegemiddelstyrelsen.dk/da/special/trafikfarlig-medicin/liste-over-trafikfarlige-laegemidler/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other symbols, logos and codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols and pictograms must be stylised, sober, unambiguous and not promotional; they can never replace required text. A pictogram of the dosage form must be true to the product (e.g. score line).",
+      "details": "Photos only to explain leaflet/SmPC information.",
+      "textvorgabe": null,
+      "symbol": "FSC or similar logos are not allowed on the outer pack or in the leaflet (seen as promotional). QR/2D codes are allowed on inner and outer packs; DKMA does not approve their content, but it must meet the order and not be promotional.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 § 6 ; VEJ 9203, Ad § 2 –  and Ad § 6 –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-symbols-03",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Black inverted triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Black symbol plus standard statement in the leaflet of products under additional monitoring; wording and position as in the QRD template.",
+      "details": "§ 35(2) BEK 869 as worded by BEK 849/2013. No requirement for the outer pack found.",
+      "textvorgabe": "as in the Danish QRD template",
+      "symbol": "black triangle, tip down",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 849/2013 § 1 no. 6 ; VEJ 9203, Ad § 35(2) –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2013/849/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. (EU) 2016/161 applies and is repeated in BEK 869 §§ 14 and 17(2)–(5). The scope of the unique identifier is not extended nationally. The anti-tampering device may be applied voluntarily to any medicine if the manufacturer's risk assessment shows better protection; no approval or notification needed.",
+      "details": "The code must be printed; a sticker only if there is no legal/technical alternative and never on top of another label. The Vnr may be included but is not required. GTIN and NTIN are accepted; changing from NTIN to GTIN is not a regulatory activity. NMVO: Danish Medicines Verification Organisation, www.dmvo.dk. A transparent seal must not damage pack text when opened, except over the identifier itself.",
+      "textvorgabe": "\"PC\", \"SN\", \"NN\" as in QRD section 18; \"Not applicable\" under NN for purely national MAs",
+      "symbol": "2D Data Matrix; human-readable product code and serial number next to it, unless the sum of the two longest dimensions is ≤ 10 cm",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 474/2018 ; VEJ 9203 –  and  ; DKMA \"Safety features on medicinal products\" (local file quellen/laegemiddelstyrelsen.dk/safety-features-on-medicinal-products.html)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2018/474/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-safety-features-02",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Position of 2D code and linear bar code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "The 2D Data Matrix should not be on the same side as the linear bar code; if it is, keep at least 2 cm between them.",
+      "details": "Industry document for all Nordic countries; bar codes on the primary pack may be required by the hospital buyer Amgros in tenders (VnrWiki).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "\"Action plan: serialisation of Nordic packages\", LIF Sweden, version 15, 13.10.2026",
+        "abschnitt": null,
+        "link": "https://wiki.vnr.fi/wp-content/uploads/2026/10/Country-requirements-wrt-change-from-NTIN-and-GTIN_version-15.pdf#page=2"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "DK-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and strength in Braille on the outer pack. Strength may be omitted if only one strength is authorised (§ 23(3)); Braille may be omitted completely if the product is administered only by healthcare personnel (§ 23(4)).",
+      "details": "For names formed from INN + MAH/brand the full name is needed. The pharmaceutical form is recommended if the same strength exists in different forms. Braille may run over several sides; no quotation marks, word splitting not advisable; \"mcg\" is accepted for microgram.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 § 23 ; VEJ 9203, Ad § 23 –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups and texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Draft labelling (outer and inner), draft leaflet and user-test results are submitted with the MA application (§ 9). DKMA does not review final artwork or updated texts afterwards; the MAH is responsible. In national variations mock-ups or samples should be made available if necessary.",
+      "details": "Q&A: \"The Danish Medicines Agency will not make any further review of the updated documents, and consequently the updated documents should not be submitted\". § 9 says \"udkast til mærkning\" (draft labelling); no separate DKMA instruction on colour mock-ups was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 § 9 ; DKMA Q&A ; VEJ 10125 § 5 –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-mockups-02",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Design rules",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name, strength, form and pack size should be placed horizontally in one field of vision. INN (up to three active substances) in the same field of vision but never between name and strength; for a single active substance at least half the type size of the invented name and not larger than the name. Name and strength usually in the same font and size. Leave a free area of at least 14 × 34 mm for the pharmacy dosage label, if possible on the inner pack.",
+      "details": "Labelling must be indelible throughout use (§ 3); DKMA tests samples for rub-off. Small inner packs = capacity of 10 ml or less; inhalation devices are accepted as small packs. Blister minimum (§ 19): name, strength, form, MAH name, batch, expiry; strength/form can be omitted if only one exists; a legible MAH logo can replace the name. Unit-dose (perforated) blisters: every unit needs the § 19 data; batch/expiry once per blister is enough, but on each unit is recommended. Calendar packs: accepted Danish weekday abbreviations are listed in the guideline. Capitals for parts of similar INNs are allowed.",
+      "textvorgabe": null,
+      "symbol": "Colour coding or different designs recommended to separate strengths and forms",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 §§ 3, 18, 19, 22(4) ; VEJ 9203 – , , , ,  ; DKMA \"Labelling of unit-dose blisters\", updated 1 November 2024 (local file quellen/laegemiddelstyrelsen.dk/labelling-of-unit-dose-blister-packs.html)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- Change affecting the SmPC: variation IA/IAIN, IB or II under Reg. 1234/2008, also for purely national MAs; consequential SmPC/PL/label changes are part of that variation. - Label/PL change without SmPC impact, MRP/DCP: Art. 61(3) notification to all member states concerned (also language corrections and layout changes of the labelling). - Label/PL change without SmPC impact, purely national MA: no notification needed in DKMA practice, although § 10 of the order formally provides for submission of the draft with a 90-day objection period. - MAH name/address: type IAIN (E.4); for MRP/DCP in all member states even if only one is affected. - Representative name/address: handled as national type IAIN (E.4). New or deleted representative and new MAH: national type IB (E.z). New product name: type IB (E.1.b). - Change of dispensing group: national type II (C.4). Adding/removing patented indications: national type IB (C.z).",
+      "details": "For the changes handled nationally tick only \"National Authorisation\" in the form, even for MRP/DCP products. Temporary repackaging at a new site: national type IAIN Q.II.b.1.a.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "VEJ 9203, Ad § 10 –  ; VEJ 10125 § 3 – , § 6.4.1 – , § 6.4.2 – , § 6.4.4 – , §§ 6.4.8 and 6.4.11 –  ; DKMA \"Variations – questions and answers\", updated 16 January 2026, Q21",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/licensing-of-medicines/variations/questions-and-answers-on-variations-after-1-january-2010/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Submission format and portal",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Variations via CESP: cover letter, electronic application form, documentation, and SmPC, PL and labelling drafts in Word, both tracked (\"annoteret\") and clean. VEJ 10125 makes the Word drafts mandatory (\"skal\"); the previous version only \"preferred\" them.",
+      "details": "For purely national MAs only Danish texts are needed. Base drafts on the authorised SmPC published on www.produktresume.dk. If several variations run in parallel, submit a consolidated SmPC/PL/label as soon as one is approved. Type IA: collect in an annual update, submitted 9–12 months after the first implementation; IAIN at once; exceptions are listed. One decision per grouping, partial approval possible. Contact points: applications licensing@dkma.dk; responses response@dkma.dk.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "VEJ 10125 § 3 – , § 5 –  ; DKMA QRD-template guideline ; CMDh/245/2011 Rev. 164, Contact points (local file quellen/www.hma.eu/CMDh_245_2011_Rev164_2026_11_-_CMDh_Contact_points.xlsx)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/retsinfo/2025/10125/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National translations",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP: Danish translations by e-mail (licensing@dkma.dk) no later than 7 days after the end of the MA procedure. DKMA's comments are stated in the Danish authorisation letter; updated texts are not sent back.",
+      "details": "Blue-box items are added in the national phase; other approved text cannot be changed nationally. CP: DKMA does the linguistic check under the EMA procedure; if quality is poor it may ask for a new translation, normally within a week. The 7-day rule is written for new MAs; no separate deadline for variations was found on the pages read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DKMA \"Marketing authorisations without Danish product information\", section 1 (see DK-languages-03) ; DKMA Q&A ; VEJ 9203 –  ; CMDh/245/2011 Rev. 164 ; DKMA \"Linguistic proofreading of product information for centrally authorised medicinal products\", updated 3 April 2017 (local file in quellen/laegemiddelstyrelsen.dk/)",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/licensing-of-medicines/spcs,-package-leaflets-and-labelling/labelling-questions-and-answers/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Implementation deadline and use-up of old packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Changes to labelling and PL must be implemented within 1 year after approval if (1) the leaflet already in the packs refers to www.indlaegsseddel.dk for the newest version and (2) the updated leaflet is uploaded there within 3 months of approval. Otherwise within 6 months. DKMA can set a shorter or longer period in the approval letter; for safety changes the letter says whether the leaflet must change at once and whether a recall is needed.",
+      "details": "Implementation = release of the new packs by the Qualified Person. Label and leaflet must change at the same time, and for all pack sizes including non-marketed ones. Until the deadline both old and new packs may be released; afterwards only new ones. The guideline sets no sell-off date for old packs already released. Type IA changes, and type IB changes with DK as CMS after the RMS approval, may be implemented before DKMA sends the updated SmPC. Extension only via the exemption form (DK-languages-04).",
+      "textvorgabe": "standard leaflet sentence \"Se den nyeste indlægsseddel på www.indlaegsseddel.dk\" (EN: See the newest package leaflet at www.indlaegsseddel.dk); recommended place between \"Læs denne indlægsseddel grundigt\" and \"Oversigt over indlægssedlen\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "VEJ 10125 §§ 6 and 6.2 –  ; DKMA Q&A",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/retsinfo/2025/10125/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Medicinpriser and databases",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Changes of MAH name/address, representative, MAH or product name must also be notified to Medicinpriser through DKMAnet before the implementation deadline (marketed products). The current leaflet must be uploaded to DKMAnet Indlægssedler at launch and within 3 months after approval of a change, even if not yet in the packs.",
+      "details": "Leaflet file: PDF, max. 1 MB, text-based and readable by screen readers, legible on screen and printed on A4 at 300 dpi; multilingual leaflets may be reduced to the Danish text if not legible. Changes for Medicinpriser at least 14 days before effect (variations Q&A no. 3). SmPCs are published on produktresume.dk, leaflets on indlaegsseddel.dk.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 2429 §§ 2–3 ; VEJ 10125 § 6.3 –  ; DKMA \"Upload package leaflets to DKMAnet\", updated 19 July 2024 (local file quellen/laegemiddelstyrelsen.dk/upload-package-leaflets-to-dkmanet.html)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2021/2429/pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-text-changes-06",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees follow the executive order on fees (gebyrbekendtgørelse); the order for January–December 2026 is linked from the DKMA page.",
+      "details": "Amounts not extracted. No fee for assessing late Danish translations (DK-languages-03).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DKMA \"Fees payable for medicinal products and companies\", updated 28 May 2026 – (links not opened)",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/fees/"
+      },
+      "weitere_links": [
+        "https://www.retsinformation.dk/eli/lta/2026/444"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-leaflet-01",
+      "thema": "Package leaflet",
       "bereich": [
         "packungsbeilage"
       ],
-      "angabe": "Hinweis auf abweichende ärztliche Verordnung (Abschnitt 2)",
-      "anforderung": "pflicht",
+      "angabe": "Leaflet in the pack, exceptions, content",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext in Abschnitt 2 „Was Sie vor der <Einnahme> <Anwendung> beachten müssen“.",
-      "details": "",
-      "textvorgabe": "Lægen kan have foreskrevet anden anvendelse eller dosering end angivet i denne information. Følg altid lægens anvisning og oplysningerne på doseringsetiketten.",
-      "herkunft": "authority_guidance",
+      "kurz": "Every pack marketed in Denmark must contain a leaflet (BEK 2429 § 1; §§ 11 and 34 of BEK 869 were repealed). It can be omitted if (a) the product is administered only by healthcare professionals and has no long-acting effect, or (b) all leaflet information is on the pack.",
+      "details": "A leaflet is still needed for parenteral depot products, for products with reactions that may appear after the patient has left, and for vaccines (to hand out). Content and order: § 35 BEK 869 and the QRD template; the user-tested layout is expected in the final leaflet. Date of revision as MM/ÅÅÅÅ or month/ÅÅÅÅ, tied to the regulatory acceptance. The list of names in other EEA countries may be left out for lack of space. Accessible formats on request of patient organisations (§ 35). Style: avoid sentences over about 20 words, lines up to 70 characters.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 14",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=14"
+        "dokument": "BEK 2429 § 1 ; BEK 2453/2021 § 1 nos. 6 and 18 ; BEK 869 § 35 ; VEJ 9203 –  to",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/lta/2021/2429/pdf"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-pl-warndreieck",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "DK-leaflet-02",
+      "thema": "Package leaflet",
       "bereich": [
         "packungsbeilage"
       ],
-      "angabe": "Text zum Warndreieck (Abschnitt 2, Verkehrstüchtigkeit)",
-      "anforderung": "pflicht",
+      "angabe": "Danish texts required in the leaflet",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -273,28 +955,33 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Nur für Arzneimittel mit rotem Warndreieck: einer von drei vorgegebenen Texten.",
-      "details": "Variante 1: wirkt sedierend. Variante 2: Nebenwirkungen können beeinträchtigen. Variante 3: besonders zu Behandlungsbeginn und bei Dosiserhöhung sedierend.",
-      "textvorgabe": "Pakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\neller\nPakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” kan give bivirkninger, som kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\neller\nPakningen er forsynet med en rød advarselstrekant. Det betyder, at ”X” især i begyndelsen af behandlingen og ved stigning i dosis virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.",
+      "kurz": "National additions to the leaflet.",
+      "details": "Section 2 must also include the applicable Annex 2 warnings (DK-bluebox-other-02).",
+      "textvorgabe": "- Section 2: \"Lægen kan have foreskrevet anden anvendelse eller dosering end angivet i denne information. Følg altid lægens anvisning og oplysningerne på doseringsetiketten.\" (EN: Your doctor may have prescribed a different use or dosage than stated here. Always follow the doctor's prescription and the dosage label.) - Section 2, driving – one of: - \"Pakningen er forsynet med en rød advarselstrekant. Det betyder, at \"X\" virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\" (EN: red triangle; sedating; can reduce ability to drive and use machines) - \"Pakningen er forsynet med en rød advarselstrekant. Det betyder, at \"X\" kan give bivirkninger, som kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\" (EN: … can cause side effects that …) - \"Pakningen er forsynet med en rød advarselstrekant. Det betyder, at \"X\" især i begyndelsen af behandlingen og ved stigning i dosis virker sløvende, og at det kan påvirke arbejdssikkerheden og evnen til at færdes sikkert i trafikken.\" (EN: … sedating mainly at the start and on dose increase …) - Section 3: \"Kontakt lægen, skadestuen eller apoteket, hvis De/du har taget mere af \"X\", end der står i denne information, eller mere end lægen har foreskrevet (og De/du føler Dem/dig utilpas).\" (EN: Contact the doctor, hospital or pharmacy if you have taken more than stated here or prescribed (and you do not feel well).)",
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 15",
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 15 ; DKMA Blue box page",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-pl-ueberdosierung",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "DK-leaflet-03",
+      "thema": "Package leaflet",
       "bereich": [
-        "packungsbeilage"
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Text bei Überdosierung (Abschnitt 3)",
-      "anforderung": "pflicht",
+      "angabe": "Excipients guideline implementation",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -303,48 +990,184 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“.",
-      "details": "",
-      "textvorgabe": "Kontakt lægen, skadestuen eller apoteket, hvis De/du har taget mere af ”X”, end der står i denne information, eller mere end lægen har foreskrevet (og De/du føler Dem/dig utilpas).",
+      "kurz": "Updated EU excipient wording is to be included with the next type IB or type II category C variation that touches the product information; otherwise by a type IB variation within 3 years after publication of the revised annex.",
+      "details": "For Annex 1 of BEK 869 (excipients table, 2011) the guideline refers to the current EU annex instead.",
+      "textvorgabe": "pack reference e.g. \"Se information i indlægsseddel\" / \"Se indlægssedlen\" (EN: see package leaflet) next to the excipient",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "DKMA Q&A ; VEJ 9203, Ad § 26(2) – , Ad Bilag 1 –",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/licensing-of-medicines/spcs,-package-leaflets-and-labelling/labelling-questions-and-answers/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic packs and English-only pilot",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Common Nordic packs are accepted (see DK-languages-02 and _nordic-packages.md). English-only common Nordic packs: pilot since 1 January 2025 for listed hospital products administered by healthcare professionals; runs until 1 January 2035 (extended September 2026).",
+      "details": "Exemption under Art. 63(3) Dir. 2001/83/EC by joint Nordic request form plus English texts. The Danish leaflet stays available online. Since October 2025, for centrally authorised products only, English may be combined with other EU languages. 19 products approved as of 19 February 2026. DKMA order of preference: national-language Nordic pack, then English only, then English plus another EU language. DKMA generally does not accept nationally determined warnings of other countries on Danish labelling without prior assessment (DKMA Q&A).",
+      "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet, S. 15",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
+        "dokument": "DKMA \"Pilot project on English-only common Nordic packages for human medicinal products\", updated 15 September 2026 ; DKMA news 22 October 2025, 19 February 2026, 2 September 2026 (see Authority updates)",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/licensing-of-medicines/spcs,-package-leaflets-and-labelling/pilot-project-on-english-only-common-nordic-packages-for-human-medicinal-products/"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "DK-pl-warnhinweise-anlage2",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "DK-otc",
+      "thema": "OTC",
       "bereich": [
-        "packungsbeilage"
+        "primaerpackmittel",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Warnhinweise nach Anlage 2 der dänischen Kennzeichnungsverordnung (Abschnitt 2)",
-      "anforderung": "pflicht",
+      "angabe": "OTC-specific rules",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
         "MRP",
         "DCP"
       ],
-      "abgabestatus": null,
+      "abgabestatus": [
+        "otc"
+      ],
       "multipack": "je_land",
-      "kurz": "Abschnitt 2 „Warnhinweise und Vorsichtsmaßnahmen“ muss die Warnhinweise aus Anlage 2 (Schedule 2) der Bekendtgørelse nr. 869/2011 enthalten (gemäß § 35 Abs. 1 Nr. 4d).",
+      "kurz": "The indication must be on OTC packs (§ 29(1)), in the same wording as in the leaflet; dosage if space allows, or \"se vedlagte indlægsseddel\" (EN: see enclosed leaflet). Age warnings see DK-bluebox-other-01.",
       "details": "",
       "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BEK 869 § 29(1) ; VEJ 9203, Ad § 29 –",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/api/pdf/138137"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Danish reporting details for SmPC 4.8 and PL section 4.",
+      "details": "DKMA recommends to put methods and contact details directly into the leaflet section; another layout with the same information is accepted.",
+      "textvorgabe": "\"Lægemiddelstyrelsen / Axel Heides Gade 1 / DK-2300 København S / Websted: www.meldenbivirkning.dk\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EMA QRD Appendix V, EMA/67830/2013, Version 36, 27 October 2026 ; VEJ 9203, Ad § 35(3) –",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-other",
+      "thema": "Other",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Keeping texts up to date, stickers, ATC",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MAHs must keep SmPC, PL and labelling up to date with current knowledge. Generics/hybrids: as a rule of thumb submit the variation within 2 months after the reference product's updated texts were published. Changed ATC codes require an application to update the SmPC.",
+      "details": "Additional stickers must not be removable and must be applied by an authorised manufacturer. Special disposal precautions in the SmPC must also be on the pack.",
+      "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Denmark (DK) – Additional Requirements for the Package Leaflet – Other requirements, S. 15",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=15"
+        "dokument": "DKMA \"Updating of product information to marketing authorisation holders…\", 19 August 2014 (local file in quellen/laegemiddelstyrelsen.dk/) ; VEJ 9203 – ,  ; DKMA news 5 January 2026 (see Authority updates)",
+        "abschnitt": null,
+        "link": "https://www.retsinformation.dk/eli/retsinfo/2022/9203/pdf"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "DK-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "DKMA is identifying the changes needed in Danish law for the new EU pharmaceutical legislation; open house on 27 January 2027 (registration by 8 January 2027). No draft of a new labelling order was found.",
+      "details": "DKMA will follow any EU recommendation on unit-dose blisters, which may change practice.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "DKMA news 7 and 15 December 2026 (see Authority updates) ; DKMA unit-dose blister page",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     }
   ]

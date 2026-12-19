@@ -7,27 +7,22 @@
     "region": "EU/EWR",
     "gruppen": [
       "Nordics"
-    ],
-    "behoerde": "Fimea",
-    "sprachen": [
-      "fi",
-      "sv"
     ]
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/FI.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "FI-preis",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "FI-authority-01",
+      "thema": "Authority and legal basis",
       "bereich": [
-        "aeussere_umhuellung"
+        "prozess"
       ],
-      "angabe": "Preis",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Competent authority and legislation",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -36,28 +31,35 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Preis auf der Packung zulässig, aber nicht gefordert.",
-      "details": "",
+      "kurz": "The authority is the Finnish Medicines Agency Fimea (Lääkealan turvallisuus- ja kehittämiskeskus; Säkerhets- och utvecklingscentret för läkemedelsområdet). It reviews and approves labelling and mock-ups.",
+      "details": "Main texts, all in force since 09.02.2019: Regulation 3/2019 \"Labelling and package leaflets for medicinal products\", Guideline 1/2019 (same title), Regulation 4/2019 \"Applying for and maintaining a marketing authorisation and registration\". Legal basis: Medicines Act (395/1987), sections 25(3), 25b, 35(3). Fimea's labelling page still names 3/2019 and 1/2019.",
       "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Price, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea Regulation 3/2019, p. 1–2 ; Fimea, Package labelling",
+        "abschnitt": null,
+        "link": "https://fimea.fi/documents/147152901/159459767/Määräys_3_2019_Lääkevalmisteen_myyntipäällysmerkinnät_ja_pakkausseloste_FI_EN.pdf/c98916d2-7c8d-8f31-166b-3dd7ab21229c?t=1715159907954"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://fimea.fi/en/marketing_authorisations/product_information/package_labelling"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-erstattung",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "FI-languages-01",
+      "thema": "Languages",
       "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Erstattungsbedingungen",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Finnish and Swedish",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -66,180 +68,488 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Erstattungsbedingungen auf der Packung zulässig, aber nicht gefordert.",
-      "details": "",
+      "kurz": "Labelling must be at least in Finnish and Swedish. The leaflet must be in Finnish and Swedish.",
+      "details": "The composition may be in Latin only. Certain low-demand products may be labelled in one official EU language only. The SmPC is needed in Finnish and Swedish too.",
       "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Reimbursement, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea Regulation 3/2019, sections 5.1, 6.1 (URL: see FI-authority-01,  ; Fimea, Package leaflet ; Fimea, Product Information",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/package_leaflet"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://fimea.fi/en/marketing_authorisations/product_information"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-otc-hinweis",
-      "thema": "Blue Box – Kennzeichnung",
+      "id": "FI-languages-02",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Exemptions",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fimea may exempt a product from Finnish and Swedish texts under Medicines Act section 25b. The conditions named are: the medicine is not dispensed directly to the patient, there is a severe supply shortage, and health is not endangered.",
+      "details": "The English translation does not make clear whether all conditions must be met together. Check the Finnish text for a borderline case. English-only Nordic hospital packs: see FI-multi-country-packs-02.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, section 7.2 (URL: see FI-authority-01",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-bluebox-price",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Hinweis „nicht verschreibungspflichtig“",
-      "anforderung": "pflicht",
+      "angabe": "Price",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price is accepted but not required.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 17",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
       ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are accepted but not required.",
+      "details": "The unique identifier contains no national number in Finland (Guideline 1/2019, section 3.13).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 17 (URL: see FI-bluebox-price) ; Fimea Guideline 1/2019, p. 8",
+        "abschnitt": null,
+        "link": "https://fimea.fi/documents/147152901/159459767/Ohje_1_2019_Lääkevalmisteen_myyntipäällysmerkinnät_ja_pakkausseloste_FI_EN.pdf/95e053b1-04a3-2af9-054c-a41fe01c8b2b?t=1715159843235#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription statement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
       "abgabestatus": [
         "otc"
       ],
       "multipack": "je_land",
-      "kurz": "Äußere Umhüllung von OTC-Arzneimitteln muss den Hinweis tragen.",
-      "details": "Andere Angaben zum Abgabestatus sind zulässig, aber nicht gefordert.",
-      "textvorgabe": "Itsehoitolääke / Receptfritt läkemedel",
-      "herkunft": "authority_guidance",
+      "kurz": "The outer pack of every non-prescription medicine must carry the statement below. Other legal status statements are allowed but not required, so prescription medicines need none.",
+      "details": "If a product has prescription and non-prescription packs, they need different Vnr numbers and separate labelling and leaflet proposals.",
+      "textvorgabe": "\"Itsehoitolääke\" / \"Receptfritt läkemedel\" (self-care medicine / non-prescription medicine)",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Legal Status, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 17 (URL: see FI-bluebox-price) ; Fimea Regulation 3/2019, section 5.5.13  ; Fimea, Text templates ; Fimea FAQ ; Fimea Regulation 4/2019, p. 18 (URL: see FI-mockups-01)",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/text_templates"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://fimea.fi/en/marketing_authorisations/frequently-asked-questions-about-marketing-authorisations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-vnr",
-      "thema": "Blue Box – Identifikation",
+      "id": "FI-bluebox-id-number",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Nordische Artikelnummer (Vnr)",
-      "anforderung": "pflicht",
+      "angabe": "Nordic article number (Vnr)",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Vnr ist Pflicht auf der äußeren Umhüllung.",
-      "details": "Ausnahmen: Radiopharmaka, homöopathische Arzneimittel und Notfallpackungen (emergency packages).",
-      "textvorgabe": "Vnr XX XX XX",
-      "herkunft": "authority_guidance",
+      "multipack": "je_land",
+      "kurz": "The outer pack must carry the Nordic article number.",
+      "details": "Exempt: radiopharmaceuticals, homeopathic products, emergency packs, products on special permit. Place it clearly visible on the same side as name and pack size; the top corner of the front is suitable (Guideline, section 3.13). An EAN barcode is accepted but not required. Marketing authorisation number: mandatory particular; the format \"R xxx FI\" is prescribed for traditional herbal and authorised homeopathic products, \"H xxx FI\" for registered homeopathic ones.",
+      "textvorgabe": "\"Vnr XX XX XX\"",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Identification and Authenticity, S. 17",
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 17 (URL: see FI-bluebox-price) ; Fimea Regulation 3/2019, sections 5.2, 5.3, 5.5.11, 5.5.16–5.5.17  ; Fimea Guideline 1/2019, section 3.13",
+        "abschnitt": null,
         "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-ean",
-      "thema": "Blue Box – Identifikation",
+      "id": "FI-bluebox-localrep",
+      "thema": "Blue box / national particulars",
       "bereich": [
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "EAN-Code (Barcode)",
-      "anforderung": "nicht_gefordert",
+      "angabe": "Holder and representative",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "kurz": "EAN-Code (Barcode) zulässig, aber nicht gefordert.",
-      "details": "",
+      "multipack": "je_land",
+      "kurz": "Name and address of the marketing authorisation holder; name of the authorised representative \"if necessary\". Blisters need only the holder's name.",
+      "details": "Changing the local representative on the pack needs a 90-day notification.",
       "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Identification and Authenticity, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea Regulation 3/2019, section 5.2  ; Fimea, Changes to labelling",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/renewals_and_variation_applications/changes_to_labelling"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-brennbar",
-      "thema": "Blue Box – Symbole",
+      "id": "FI-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Fixed warnings",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "All packs carry the child warning. Non-prescription medicines also carry an age warning if children may use them only on prescription or not at all.",
+      "details": "Cytotoxics may carry \"Sytostaatti / Cytostatikum\".",
+      "textvorgabe": "- \"Ei lasten ulottuville eikä näkyville / Förvaras utom syn- och räckhåll för barn\" (keep out of the reach and sight of children) - \"Ei alle X-vuotiaille lapsille ilman lääkärin määräystä / Ej för barn under X år utan läkarordination\" (not for children under X years without a doctor's prescription) - \"Ei lapsille / Ej för barn\" (not for children)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, section 5.5.8",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-bluebox-other-02",
+      "thema": "Blue box / national particulars",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Warnsymbol „entzündlich“",
-      "anforderung": "pflicht",
+      "angabe": "Space for the pharmacy label, leaflet reference",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Arzneimittel mit entzündlichen Bestandteilen müssen das internationale Warnsymbol tragen.",
-      "details": "",
-      "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "multipack": "je_land",
+      "kurz": "Leave enough space for the pharmacy's prescription label and mark it with lines or text. The outer pack must refer to the leaflet.",
+      "details": "No size is fixed for the label area. Batch and expiry: \"Erä/Sats\" and \"Käyt. viim. / Utg.dat.\" are recommended; \"Lot\", \"Batch\" and \"EXP\" are accepted. Expiry in digits: 09-2014, 09/2014 or 2014-09.",
+      "textvorgabe": "\"Lue pakkausseloste ennen käyttöä / Läs bipacksedeln före användning\" (read the leaflet before use). Example for the label area: \"Apteekin ohjelipulle / För apoteksetiketten\" (for the pharmacy label)",
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Symbols and Pictograms, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea Guideline 1/2019, sections 3.10, 3.14, 3.15 (URL: see FI-bluebox-reimbursement,  ; Fimea Regulation 3/2019, section 5.5.9",
+        "abschnitt": null,
+        "link": null
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-warndreieck",
-      "thema": "Blue Box – Symbole",
+      "id": "FI-symbols-01",
+      "thema": "Symbols and pictograms",
       "bereich": [
         "aeussere_umhuellung"
       ],
-      "angabe": "Warndreieck (Verkehrstüchtigkeit)",
-      "anforderung": "pflicht",
+      "angabe": "Red warning triangle (driving)",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
-      "verfahren": [
-        "NP",
-        "MRP",
-        "DCP"
-      ],
+      "verfahren": null,
       "abgabestatus": null,
-      "multipack": "einmal_fuer_alle",
-      "kurz": "Rotes Warndreieck auf der Packung bei Arzneimitteln, die die Verkehrstüchtigkeit oder das Bedienen von Maschinen beeinträchtigen können.",
-      "details": "Gilt nicht für Arzneimittel ausschließlich zur Anwendung im Krankenhaus. Spitze nach oben, rotes Dreieck auf weißem Grund, Größe an die Packung angepasst; Seitenlänge mindestens 10 mm, Rahmenbreite in der Regel 2 mm.",
-      "textvorgabe": null,
-      "herkunft": "authority_guidance",
+      "multipack": "je_land",
+      "kurz": "The outer pack of medicines that can impair driving or the use of machines must carry a red warning triangle. Not needed on packs intended only for hospital use.",
+      "details": "Sources differ on size: CMDh \"as minimum 10 mm\", Fimea text templates \"usually 10 mm\", Guideline 1/2019 \"10 mm\". Plan with at least 10 mm. Sources also differ on the trigger: \"can have an adverse effect\" (Regulation 3/2019), \"may significantly impair\" (Fimea text templates). No list of substances and no colour code were found.",
+      "textvorgabe": "None. Optional text: \"Voi haitata suorituskykyä liikenteessä / Kan nedsätta reaktionsförmågan i trafik\" (may impair performance in traffic)",
+      "symbol": "Red triangle on white background, tip up, sides 10 mm, frame 2 mm wide (image: quellen/symbole/FI-red-warning-triangle.png).",
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Symbols and Pictograms, S. 17",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea Regulation 3/2019, section 5.5.8  ; Fimea Guideline 1/2019, section 3.12  ; Fimea, Text templates ; CMDh/258/2012 Rev. 28, October 2026, p. 17 (URL: see FI-bluebox-price)",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/text_templates"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-pl-fahrtuechtigkeit",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "FI-symbols-02",
+      "thema": "Symbols and pictograms",
       "bereich": [
-        "packungsbeilage"
+        "primaerpackmittel",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Text zur Verkehrstüchtigkeit (Abschnitt 2)",
-      "anforderung": "pflicht",
-      "kategorie": "besonderheit",
+      "angabe": "Flammable products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Flammable products must carry the international warning symbol and the text below.",
+      "details": "Regulation 3/2019 requires the text; the CMDh document and the text templates page mention only the symbol. No size found.",
+      "textvorgabe": "\"Tulenarkaa / Brandfarlig\" (flammable)",
+      "symbol": "Flame on white in a red diamond frame (image: quellen/symbole/FI-flammable-symbol.jpg).",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, section 5.5.8  ; Fimea, Text templates (URL as above) ; CMDh/258/2012 Rev. 28, October 2026, p. 17",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-symbols-03",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other pictograms, recycling marks, product pictures",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols may support but not replace mandatory text, must not advertise and need an explanation on the pack or in the leaflet. Recycling pictograms are not allowed on the outside of the outer pack, only on the inside.",
+      "details": "There is no EU symbol for paediatric products. Black triangle: EU rule, see EU-SYM-BLACKTRI.",
+      "textvorgabe": null,
+      "symbol": "A picture of the product is allowed if size, shape and score line are correct.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea Guideline 1/2019, section 3.2  ; Fimea FAQ ; Fimea, Symbol in the labels",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/frequently-asked-questions-about-marketing-authorisations"
+      },
+      "weitere_links": [
+        "https://fimea.fi/en/pharmaceutical_safety_and_information/regulation_on_medicinal_products_for_paediatric_use/symbol_in_the_labels_of_medicinal_products"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Scope and voluntary use",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Scope as in Delegated Regulation (EU) 2016/161. A unique identifier must not be added voluntarily to non-prescription or Annex I products. An anti-tampering device may be added to them; report this to Fimea by e-mail.",
+      "details": "Samples and emergency packs of in-scope products carry safety features too. No national number (NN) in Finland. A linear EAN code may stay if it holds the same product code. Verification organisation: FiMVO.",
+      "textvorgabe": null,
+      "symbol": "2D data matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Safety features ; Fimea, Q&A on safety features (undated PDF, section for holders) ; Fimea Guideline 1/2019, sections 3.1, 3.13",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/safety-features"
+      },
+      "weitere_links": [
+        "https://fimea.fi/documents/147152901/159465845/Q-A+turvaominaisuudet.pdf/8e727cf1-413e-44c2-78d3-63683be9959f?t=1707488054997"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-safety-features-02",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "When a mock-up notification is needed",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No notification if the code and readable data are not on the front, no text size changes and no text, image or layout is moved. Otherwise send the mock-up as a 90-day notification. Stickers with the identifier always need a 90-day notification.",
+      "details": "Text on the side panel may be removed if it is printed elsewhere or is part of the readable data (batch, expiry).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Safety features and Q&A (URLs as above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-safety-features-03",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "New product code (NTIN to GTIN)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Changing only the product code needs no Fimea submission. Report new codes in the Vnr service; the Vnr stays the same.",
+      "details": "A layout change needs an Art. 61(3) notification with three months lead time. Several GTINs may be linked to one Vnr.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "LIF Sweden, Action plan: serialisation of Nordic packages, version 15, 13.10.2026, section Finland (document of the Vnr service, wiki.vnr.fi; local file text/wiki.vnr.fi/Country-requirements-wrt-change-from-NTIN-and-GTIN_version-15.pdf.txt)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "FI-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Product name in Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and, if necessary, strength in Braille on the outer pack. Leaflets for visually impaired people must be provided at the request of the patient association.",
+      "details": "Exempt: products only for hospital use or given only by healthcare staff. Follow the Braille Advisory Board and the Finnish Federation of the Visually Impaired; no dot size is named. Fimea does not approve the special leaflet versions; content must match the approved leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, sections 4, 5.5.1, 6.2  ; Fimea, Braille and package leaflets for the visually impaired",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/braille_and_package_leaflets_for_the_visually_impaired"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups in Finnish and Swedish",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
         "MRP",
@@ -247,28 +557,67 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "In einer mit Schweden gemeinsamen Packungsbeilage, wenn Schweden den Text verlangt; sonst freiwillig.",
-      "details": "Unter der Zwischenüberschrift „Verkehrstüchtigkeit und Fähigkeit zum Bedienen von Maschinen“. Empfehlung: als eigener Absatz.",
-      "textvorgabe": "FI: On omalla vastuullasi arvioida, pystytkö kuljettamaan moottoriajoneuvoa tai suorittamaan erityistä tarkkaavaisuutta vaativia tehtäviä. Lääkkeiden vaikutukset ja haittavaikutukset voivat osaltaan vaikuttaa kykyysi suoriutua näistä tehtävistä. Lääkkeen vaikutuksia ja haittavaikutuksia on kuvattu muissa kappaleissa. Lue koko pakkausseloste opastukseksesi. Keskustele lääkärin tai apteekkihenkilökunnan kanssa, jos olet epävarma.\nSV: Du är själv ansvarig för att bedöma om du är i kondition att framföra motorfordon eller utföra arbeten som kräver skärpt uppmärksamhet. En av faktorerna som kan påverka din förmåga i dessa avseenden är användning av läkemedel på grund av deras effekter och/eller biverkningar. Beskrivning av dessa effekter och biverkningar finns i andra avsnitt. Läs därför all information i denna bipacksedel för vägledning. Diskutera med din läkare eller apotekspersonal om du är osäker.",
-      "herkunft": "authority_guidance",
+      "kurz": "Submit mock-ups in national, mutual recognition and decentralised procedures for every strength and pack type to be marketed. Centralised products: no national mock-up.",
+      "details": "Non-marketed packs: send a declaration; submit the mock-up later as Type IB before launch. If approval was based on an explanation of how strengths differ, submit the missing mock-up as a 90-day notification. Separate mock-ups for prescription and non-prescription packs. Samples are not sent with applications.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Additional Requirements for the Package Leaflet – Section 2, S. 17–18",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+        "dokument": "Fimea FAQ, \"When and how are mock-ups submitted\" ; Fimea, Package labelling ; Fimea Regulation 4/2019, sections 5.3.6, 5.3.8",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/frequently-asked-questions-about-marketing-authorisations"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [
+        "https://fimea.fi/en/marketing_authorisations/product_information/package_labelling",
+        "https://fimea.fi/documents/147152901/159459767/Määräys_4_2019_Lääkevalmisteen_myyntiluvan_ja_rekisteröinnin_hakeminen_ja_ylläpitäminen_EN.pdf/c3058171-367f-94e3-5133-53a9f3f80b0b?t=1715159885475#page=18"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     },
     {
-      "id": "FI-pl-ueberdosierung",
-      "thema": "Blue Box – Packungsbeilage",
+      "id": "FI-mockups-02",
+      "thema": "Mock-ups and artwork",
       "bereich": [
-        "packungsbeilage"
+        "primaerpackmittel",
+        "aeussere_umhuellung"
       ],
-      "angabe": "Text bei Überdosierung mit Giftnotruf (Abschnitt 3)",
-      "anforderung": "pflicht",
+      "angabe": "Legibility",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "At least 7 points (lower-case x 1.4 mm), plain sans serif font. Name and strength on at least three sides where possible, including one opening end.",
+      "details": "Recommended: dark text on a light background, no italics or underlining, strengths separated by colour (strong colour for higher strength). Less information is allowed on immediate packs up to 10 ml. Partial correction of a label by print or sticker is not accepted. Perforated blisters count as unit-dose blisters: all blister particulars on each unit, pack size as \"20 x 1 tablets\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea Guideline 1/2019, sections 3.1–3.3, 3.17  ; Fimea FAQ (URL as above)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes not linked to the SmPC: 90-day notification",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": [
         "NP",
@@ -277,18 +626,534 @@
       ],
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Pflichttext unter „Wenn Sie eine größere Menge eingenommen haben, als Sie sollten“ (Giftinformationszentrum 0800 147 111).",
-      "details": "Text in „< >“ nur bei gemeinsamer Packungsbeilage mit Schweden (im finnischen Teil nicht nötig). Empfehlung: als eigener Absatz.",
-      "textvorgabe": "FI: Jos olet ottanut liian suuren lääkeannoksen tai vaikkapa lapsi on ottanut lääkettä vahingossa, ota aina yhteyttä lääkäriin, sairaalaan tai Myrkytystietokeskukseen (puh. 0800 147 111) riskien arvioimiseksi ja lisäohjeiden saamiseksi.\nSV: Om du fått i dig för stor mängd läkemedel eller om t.ex. ett barn fått i sig läkemedlet av misstag kontakta läkare, sjukhus eller Giftinformationscentralen (tel. <112 i Sverige,> 0800 147 111 <i Finland>) för bedömning av risken samt rådgivning.",
+      "kurz": "Notify Fimea of any change to labelling or leaflet 90 days before it is made. It may be made if Fimea has not objected within 90 days. If the texts were harmonised in a mutual recognition or decentralised procedure, use the Art. 61(3) procedure (CMDh guidance).",
+      "details": "Pure artwork changes need the notification: new layout, font size or appearance, images, colours, text position, local representative. No notification: barcode changes, small changes of pack or label size without effect on text, a new logo of the same size and position.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea, Changes to labelling ; Fimea Regulation 4/2019, section 8.3.1 (URL: see FI-mockups-01",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/renewals_and_variation_applications/changes_to_labelling"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Documents, portal, format",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Send a cover letter, the new texts and/or mock-ups and the previously approved documents with marked changes. National notifications need no application form. CESP is the recommended platform; applications that arrive only by e-mail are not handled.",
+      "details": "National labelling notifications may be sent outside eCTD. All other applications: eCTD, with the national texts as Word files outside the sequence. The page recommends a validation report in one section and requires it in another; include it.",
+      "textvorgabe": null,
+      "symbol": null,
       "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "CMDh Blue-box requirements (CMDh/258/2012), Rev. 28, Oktober 2026",
-        "abschnitt": "Finland (FI) – Additional Requirements for the Package Leaflet – Section 3, S. 18",
-        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=18"
+        "dokument": "Fimea, Changes to labelling (URL as above) ; Fimea, Instructions for electronic submissions",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/electronic_marketing_authorisation_submissions/instructions_for_electronic_marketing_authorisation_submissions"
       },
-      "stand": "2026-10",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Variations IA, IB, II and QRD updates",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If a variation changes the SmPC, leaflet or labelling, attach the new texts and the approved texts with marked changes. Update the mock-ups if the labels change.",
+      "details": "QRD template updates: with a clinical Type IB or II; if the leaflet structure changes much, a separate Type IB (C.I.z) or a clinical Type II; small single QRD changes by 90-day notification. Processing times: 30 days for IA and IB; 30 to 90 days for II, plus 30 days national phase.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea FAQ (URL: see FI-mockups-01) ; Fimea, Variation applications ; Fimea Regulation 4/2019, section 8.2",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/renewals_and_variation_applications/variation_applications"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National translations after MRP/DCP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submit Finnish and Swedish texts and labelling as soon as the European procedure is completed. Translations with many faults are returned.",
+      "details": "Fimea gives no number of days; see EU-CMDH-TRANSL. The authorisation may be granted on the English texts alone; then no marketing until Fimea has approved the Finnish and Swedish texts and mock-ups through a Type II variation. Centralised products: see EU-CP-LING.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 4/2019, section 5.3.8  ; Fimea, Product Information",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Implementation and old stock",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Implement approved changes as soon as possible, from the next possible production run. In exceptional cases another date can be agreed during the variation.",
+      "details": "No general sell-off period for old packs was found. After a transfer to a new holder, the old holder's packs must be withdrawn from wholesalers and pharmacies when the new packs are launched; section 8.4 of Regulation 4/2019 deals with exceptions.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea FAQ, \"When must the changes be implemented\" (URL: see FI-mockups-01) ; Fimea Regulation 4/2019, sections 8.3.2, 8.4",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-text-changes-06",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No fee for the 90-day notification of national products and none for Type IA (except with Finland as reference member state).",
+      "details": "National: Type IB €485, Type II €1,280 (€4,500 for a new indication). Finland as concerned member state: Type IB €350, Type II €900 (€3,350 for a new indication). The table was read from a text version with shifted lines; check the amount in the PDF before paying.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea, Changes to labelling and Variation applications (URLs as above) ; Decree 1344/2025, appendix, sections 1.2.1–1.2.2, unofficial translation, linked from",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/about_us/fees"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Poison information sentence (section 3)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The leaflet must contain the sentence below under \"If you take/use more X than you should\".",
+      "details": "Use 112 only in the Swedish text of leaflets shared with Sweden. Set the text as a separate paragraph (recommended).",
+      "textvorgabe": "- Finnish: \"Jos olet ottanut liian suuren lääkeannoksen tai vaikkapa lapsi on ottanut lääkettä vahingossa, ota aina yhteyttä lääkäriin, sairaalaan tai Myrkytystietokeskukseen (puh. 0800 147 111) riskien arvioimiseksi ja lisäohjeiden saamiseksi.\" - Swedish, Finland only: \"Om du fått i dig för stor mängd läkemedel eller om t.ex. ett barn fått i sig läkemedlet av misstag kontakta läkare, sjukhus eller Giftinformationscentralen (tel. 0800 147 111) för bedömning av risken samt rådgivning.\" - Swedish, leaflet shared with Sweden: same text with \"(tel. 112 i Sverige, 0800 147 111 i Finland)\" - (If you have taken too much, or a child has taken the medicine by accident, always contact a doctor, hospital or the Poison Information Centre.)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Blue box requirements for the Package Leaflet, p. 2–3 ; CMDh/258/2012 Rev. 28, October 2026, p. 18",
+        "abschnitt": null,
+        "link": "https://fimea.fi/documents/147152901/159459688/PL%20Blue%20box%20EN.pdf/7fcbde34-a45e-2e83-2059-4cc5c19da630?t=1797337396139#page=2"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=18"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Driving text in leaflets shared with Sweden (section 2)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflets shared with Sweden need this text under \"Driving and using machines\" if the Swedish agency requires its own version. Otherwise it is optional.",
+      "details": "",
+      "textvorgabe": "- Finnish: \"On omalla vastuullasi arvioida, pystytkö kuljettamaan moottoriajoneuvoa tai suorittamaan erityistä tarkkaavaisuutta vaativia tehtäviä. Lääkkeiden vaikutukset ja haittavaikutukset voivat osaltaan vaikuttaa kykyysi suoriutua näistä tehtävistä. Lääkkeen vaikutuksia ja haittavaikutuksia on kuvattu muissa kappaleissa. Lue koko pakkausseloste opastukseksesi. Keskustele lääkärin tai apteekkihenkilökunnan kanssa, jos olet epävarma.\" - Swedish: \"Du är själv ansvarig för att bedöma om du är i kondition att framföra motorfordon eller utföra arbeten som kräver skärpt uppmärksamhet. En av faktorerna som kan påverka din förmåga i dessa avseenden är användning av läkemedel på grund av deras effekter och/eller biverkningar. Beskrivning av dessa effekter och biverkningar finns i andra avsnitt. Läs därför all information i denna bipacksedel för vägledning. Diskutera med din läkare eller apotekspersonal om du är osäker.\" - (You alone decide if you are fit to drive or do tasks that need increased concentration …)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Blue box requirements for the Package Leaflet, p. 1 (URL as above) ; CMDh/258/2012 Rev. 28, October 2026, p. 17–18",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=17"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-leaflet-03",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Form, user test, additional monitoring",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Base the leaflet on the QRD template and test it with users. No leaflet is needed if all information is on the pack.",
+      "details": "Send the leaflet as a Word file; Fimea publishes it. Starter packs and dose-dispensing packs need no leaflet.",
+      "textvorgabe": "Additional monitoring: \"Tähän lääkkeeseen kohdistuu lisäseuranta\" / \"Detta läkemedel är föremål för utökad övervakning\" (this medicine is subject to additional monitoring)",
+      "symbol": "black triangle, see EU-SYM-BLACKTRI",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, sections 6.1, 6.2  ; Fimea Guideline 1/2019, section 4.1  ; Fimea, Package leaflet",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/package_leaflet"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Nordic packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Nordic packs are allowed; the national requirements of every country, including languages, must be met.",
+      "details": "The Nordic Package Group publishes the \"Guideline on Nordic packages\", the FAQ and two forms (question; request for joint mock-up assessment) on the Swedish agency's site. The triangle can be added to Nordic packs in exceptional cases if requirements differ (Guideline 1/2019, section 3.12). See _nordic-packages.md.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Package labelling",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/product_information/package_labelling"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-multi-country-packs-02",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "English-only Nordic hospital packs (pilot)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Low-volume hospital products given by healthcare staff may be approved with an English-only pack and paper leaflet. Holders must apply. Centrally authorised products may carry another EU language next to English.",
+      "details": "Exemptions run until 2035, also those already granted (news of 02.09.2026). Fimea publishes the list of granted exemptions (version read: 16.12.2026). Electronic leaflets in the national languages stay available.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea news 02.09.2026 ; Fimea news 22.10.2025 ; Fimea, Granted Exemptions",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/yhteispohjoismaisten-englanninkielisten-pakkausten-pilottia-jatketaan"
+      },
+      "weitere_links": [
+        "https://fimea.fi/en/-/language-requirements-to-be-simplified-for-common-nordic-packages-for-hospital-products",
+        "https://fimea.fi/en/pharmacies/granted-exemptions-nordic-flex-en/en-packages-"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-otc-01",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Particulars on non-prescription packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Show the statement \"Itsehoitolääke / Receptfritt läkemedel\", the indication, the dosage and the necessary instructions. State the children's dose if the product is for children.",
+      "details": "",
+      "textvorgabe": "see FI-bluebox-legalstatus and FI-bluebox-other-01",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, section 5.5.13",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-otc-02",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Sale outside pharmacies from 2027",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "From the beginning of 2027, certain non-prescription medicines may be sold in licensed retail stores. The labelling requirements are the same for all places of sale. Fimea asks holders to check indication, target group and instructions on the pack with special care.",
+      "details": "Existing products: clinical Type II variation (C.z), possible since 01.10.2026, with a justification in module 1.2. Groups: heartburn, constipation, dry eye, minor skin injuries, vitamin and trace element replacement.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea, Application for expansion of the sales channel ; Fimea news 18.08.2026 ; Fimea FAQ retail sale",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/marketing_authorisations/renewals_and_variation_applications/application-for-expansion-of-the-sales-channel"
+      },
+      "weitere_links": [
+        "https://fimea.fi/-/fimea-on-julkaissut-ohjeita-itsehoitolaakkeiden-myyntikanavan-laajennuksen-hakemiseen-2",
+        "https://fimea.fi/en/current-events/retail-sale-of-non-prescription-medicines/retail-sale-of-non-prescription-medicines-faq"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V entry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC and leaflet carry the Finnish reporting details in both languages.",
+      "details": "\"/\" marks a line break.",
+      "textvorgabe": "- Finnish: \"www-sivusto: www.fimea.fi / Lääkealan turvallisuus- ja kehittämiskeskus Fimea / Lääkkeiden haittavaikutusrekisteri / PL 55 / 00034 FIMEA\" - Swedish: \"webbplats: www.fimea.fi / Säkerhets- och utvecklingscentret för läkemedelsområdet Fimea / Biverkningsregistret / PB 55 / 00034 FIMEA\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA, QRD Appendix V, entry Suomi/Finland",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-other-01",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Texts for special product groups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fixed texts in Finnish and Swedish for the groups below.",
+      "details": "Radiopharmaceuticals: own list in section 5.4.",
+      "textvorgabe": "- Sample: \"Ilmainen lääkenäyte - ei myytäväksi / Gratis läkemedelsprov - inte till salu\" (free sample, not for sale) or similar - Emergency pack: \"Ilmainen päivystyspakkaus / Gratis jourförpackning\" (free emergency pack) - Dose dispensing: \"Vain annosjakeluun / Endast för dosdispensering\" (only for dose dispensing) - Vaccine: \"… rokote / Vaccin mot …\" (… vaccine) - Traditional herbal (pack and leaflet): \"PERINTEINEN KASVIROHDOSVALMISTE – TRADITIONELLT VÄXTBASERAT LÄKEMEDEL\" and \"Ota yhteys lääkäriin, jos oireet jatkuvat tai jos hoidon aikana esiintyy haittavaikutuksia. / Kontakta läkare om symtomen fortsätter eller om det förekommer biverkningar under behandlingen\" (contact a doctor if symptoms persist or side effects occur) - Homeopathic: \"HOMEOPAATTINEN VALMISTE – HOMEOPATISKT MEDEL\" (homeopathic product)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Fimea Regulation 3/2019, sections 5.3, 5.5.14–5.5.18",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-other-02",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling the original pack is accepted as well as repackaging (policy of 27.04.2023). The leaflet must be in Finnish and Swedish and the unique identifier must be replaced.",
+      "details": "Fimea recommends covering foreign text. A different trade name from the country of origin must be covered completely.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea news 27.04.2023 ; Fimea FAQ (URL: see FI-mockups-01)",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/-/labelling-of-parallel-imported-medicinal-products-a-potential-alternative-to-repackaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "FI-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Electronic product information and other plans",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Electronic product information (ePI) can now be submitted for centrally authorised vaccines; cancer medicines follow in 2027. The paper leaflet stays in the pack.",
+      "details": "A new regulation on automated dose dispensing is planned for 01.01.2028. See EU-REF-EPI and EU-REF-STATUS.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Fimea news 14.12.2026 ; Fimea news 16.12.2026",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/sahkoisen-valmisteinformaation-kaytto-alkaa-rokotteista"
+      },
+      "weitere_links": [
+        "https://fimea.fi/-/fimea-valmistelee-uutta-koneellista-annosjakelua-koskevaa-maaraysta"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     }
   ]

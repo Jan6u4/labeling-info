@@ -5,39 +5,1056 @@
     "code": "CH",
     "name": "Schweiz",
     "region": "Nicht EU/EWR",
-    "gruppen": [],
-    "behoerde": "Swissmedic"
+    "gruppen": []
   },
   "datenstand": {
-    "kennung": "2026-12-15a",
-    "zuletzt_aktualisiert": "2026-12-15",
-    "basis": "Swissmedic Journal 11/2026"
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/CH.md (research 2026-12-19)"
   },
   "angaben": [
     {
-      "id": "CH-braille-name",
-      "thema": "Braille",
+      "id": "CH-authority",
+      "thema": "Authority and legal basis",
       "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Swissmedic; legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Swissmedic authorises medicinal products and approves Fachinformation (FI = SmPC equivalent), Patienteninformation (PI = package leaflet) and packaging texts. Legal basis: HMG (SR 812.21), VAM (SR 812.212.21; Art. 26 languages, Art. 21–24 variations), AMZV (SR 812.212.22; Annex 1/1a/1b packaging, Annex 7 list of variations), BetmKV for narcotics.",
+      "details": "Homeopathics/anthroposophics without indication follow AMZV Annex 1a, Asian products without indication Annex 1b. Working documents for labelling: guidance on packaging (ZL000_00_021), on product information (ZL000_00_027), on variations (ZL300_00_001), on formal requirements (ZL000_00_020), on mobile technologies (ZL000_00_050).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Packmittel für Humanarzneimittel, ZL000_00_021, v8.0, 01.06.2026, p. 7 ; list of all guidance",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=7"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/de/news-reference/rechtliche-grundlagen/wegleitungen.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-languages-packaging",
+      "thema": "Languages",
+      "bereich": [
+        "primaerpackmittel",
         "aeussere_umhuellung"
       ],
-      "angabe": "Name in Braille",
-      "anforderung": "pflicht",
+      "angabe": "Packaging: at least two official languages",
+      "anforderung": "siehe_text",
       "kategorie": "nationale_vorgabe",
       "verfahren": null,
       "abgabestatus": null,
       "multipack": "je_land",
-      "kurz": "Name in Braille auf der äußeren Packung (AMZV-Revision, in Kraft ab 21.12.2026).",
-      "details": "Übergangsfristen 1 bis 7 Jahre.",
+      "kurz": "Packaging texts in at least two official languages (DE/FR/IT) (Art. 26 para. 1 VAM). Other languages are allowed in addition if the mandatory particulars stay legible. Minimum font size 7 pt (AMZV Annex 1 no. 1 para. 1). INN or Latin allowed for the composition (Art. 26 para. 3 VAM).",
+      "details": "Swissmedic approves only the text in the language of correspondence; the MAH is responsible for the other languages. Parenteral labels: capital height at least 1.4 mm (6 pt).",
       "textvorgabe": null,
-      "herkunft": "authority_notice",
+      "symbol": null,
+      "herkunft": "authority_guidance",
       "quelle": {
-        "dokument": "Swissmedic Journal 11/2026",
-        "abschnitt": "AMZV-Revision",
-        "link": null
+        "dokument": "WL Packmittel v8.0, p. 8 and pp. 24–25",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=8"
       },
-      "stand": "2026-12-02",
-      "zuletzt_geprueft": "2026-12-15",
-      "geaendert_am": "2026-12-15",
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-languages-hospital",
+      "thema": "Languages",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hospital-only packs: one official language or English",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Products used exclusively in hospitals may be labelled in one official language or in English (Art. 26 para. 4 VAM) and must carry the hospital statement. Other products may not be called \"Spitalpackung\" or \"Klinikpackung\".",
+      "details": "",
+      "textvorgabe": "\"Zur ausschliesslichen Verwendung im Spital gemäss Art. 26 Abs. 4 VAM\" or \"To be used in hospitals only\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 8, 27",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=27"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-languages-pi",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Fachinformation and Patienteninformation: three official languages",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "FI and PI must be written in German, French and Italian (Art. 26 VAM). The manuscript goes to Swissmedic in one official language; the MAH translates the approved text.",
+      "details": "For products used only by healthcare professionals the FI replaces the PI in the pack: on paper in at least two official languages, or by a barcode on the pack in all three.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Arzneimittelinformation, ZL000_00_027, v7.0, 01.03.2026 (DE), pp. 10–11, 40",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=10"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-languages-foreign",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign packs during a shortage (out-of-stock)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH can apply to Swissmedic for temporary marketing of the identical product in foreign packs (Art. 9b para. 2 HMG). A conspicuous sticker goes on the foreign pack; the Swiss FI/PI (DE/FR/IT) is enclosed, or a QR code on the sticker leads to it; a customer letter accompanies the goods.",
+      "details": "Swissmedic approves sticker, letter and a sample pack (or PDF scan) before marketing. Processing normally at most 15 calendar days to the preliminary decision; fee CHF 270 per hour. The permit and the letter are published. Relief is possible for hospital-only products.",
+      "textvorgabe": "– (templates for sticker and letter in Annex 1 of the Merkblatt)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, MB Out-of-Stock Situation, MU102_20_001, v4.0, 01.07.2026, pp. 4–7",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:88306336-aa1b-4b21-986a-266d85c965ea/mu102_20_001d_mbout-of-stocksituation.8c9a54cee5b9ad0f8db6317e3233e25d.pdf#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The guidance's list of mandatory particulars for the secondary pack contains no price.",
+      "details": "Branding stickers of dispensing points are not allowed on the pack (AMZV Annex 1 no. 1 para. 8).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, p. 10",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=10"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No reimbursement particular appears in the guidance's list of mandatory particulars.",
+      "details": "One link to reimbursement: for generics without innovation that are to be listed on the Spezialitätenliste, the active substance may stand before the name.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, p. 10",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=10"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Dispensing category (Abgabekategorie) by Swissmedic pictogram",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The dispensing category must be shown on the folding box by the Swissmedic pictogram (Zulassungsvermerk). In the PI it is stated in words.",
+      "details": "Meaning: A = single supply on prescription; B = on prescription; D = pharmacies and drugstores without prescription; E = free sale. Moving the pictogram on the pack is a free change (ch. 5.7.2 p).",
+      "textvorgabe": "PI – A: \"In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.\" ; B: \"In Apotheken nur gegen ärztliche Verschreibung.\" ; D: \"In Apotheken und Drogerien, ohne ärztliche Verschreibung.\" ; E: \"Dies ist ein freiverkäufliches Arzneimittel.\" ; B variant for products moved from C to B from 2019 (and certain products in Annex 2 VAM): \"In Apotheken ohne ärztliche Verschreibung nach persönlicher Fachberatung durch die Apothekerin/den Apotheker erhältlich.\"",
+      "symbol": "Swissmedic pictogram with the category; no font size prescribed, must be legible. Shape and colour are not described in the guidance and no image file was found (Open points).",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 19, 30 ; WL Arzneimittelinformation v7.0, p. 49",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=19"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=49"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Authorisation number, pack code, GTIN, batch, expiry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Swissmedic authorisation number plus pack code is mandatory on the secondary pack, either inside the GTIN (bracketed, with the word \"Swissmedic\", digits bold or larger) or as text.",
+      "details": "GTIN can be built with prefix 7680 + 5-digit authorisation number + 3-digit pack code + check digit; prefix 7680 is licensed to Refdata and may be used only with that number. Alternatively the MAH uses its own GS1 company prefix. Batch needs a prefix (\"Ch-B:\", \"Lot:\" …). Expiry is month and year with \"EXP:\", \"Verfall:\" or \"verwendbar bis:\"; preferred pair \"EXP: / LOT:\". Data Matrix, micro-QR and RFID are allowed; their content is the MAH's responsibility and may not contain advertising, a homepage or a phone number.",
+      "textvorgabe": "\"Swissmedic\" (GTIN variant) or \"Zulassungsnummer: 41557 001\" / \"Numéro d'autorisation\" / \"Numero di omologazione\" (short: \"Zul-Nr.\", \"No AMM\", \"No. di omol.\")",
+      "symbol": "GTIN barcode",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 17–20 ; Refdata, GTIN information page",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=19"
+      },
+      "weitere_links": [
+        "https://www.refdata.ch/de/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Marketing authorisation holder",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MAH with title, in two official languages. Phone number, internet address and e-mail are not allowed. The manufacturer is optional.",
+      "details": "The title may be left out only if MAH and manufacturer are identical. \"Vertrieb\" and \"under license of\" are not allowed. \"Auslieferung: Name, Ort\" needs an application.",
+      "textvorgabe": "\"Zulassungsinhaberin:\" / \"Titulaire de l'autorisation:\" / \"Titolare dell'omologazione:\" (short: \"Zul-Inh.\" / \"Tit. de l'AMM\" / \"Tit. omol.\")",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 16–17",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=16"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other mandatory particulars on the outer pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name; active substances directly below the name (up to three, parenterals up to two); composition; strength; dosage form; route (parenterals); quantity; in-use shelf life; storage statement; child warning; boxed warning if ordered; MAH; leaflet reference; dispensing category; authorisation number; batch; expiry.",
+      "details": "Active substance at least half the font size of the name (12 pt is enough if the name is larger than 24 pt). Quantity \"30 Tabletten\", not \"20 x\". Excipients of special interest (AMZV Annex 3a) qualitatively with E number; all excipients for parenterals. Alcohol above 100 mg per dose in vol-%. Negative declarations (\"glutenfrei\", \"laktosefrei\") are not allowed. \"Swiss made\", the Swiss cross and advertising are not allowed. Small primary packs: name, batch and expiry are always needed; Swissmedic can waive other particulars for technical reasons if there is a complete secondary pack.",
+      "textvorgabe": "Child warning \"Ausser Reichweite von Kindern lagern\" (or \"aufbewahren\") or \"Arzneimittel (sind) für Kinder unzugänglich auf(zu)bewahren\" – the \"sollen\" form is not allowed. Leaflet: \"(Bitte) Packungsbeilage beachten.\" GMO: \"enthält gentechnisch verändertes X\" / \"aus gentechnisch verändertem X hergestellt\" (Art. 27 VAM).",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 9–22",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=10"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Pictograms: what is allowed",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Only clear, generally known, self-explanatory pictograms. Accepted: disinfection pictograms, dosage-form pictograms, Swiss recycling pictograms, thermometer (only in addition to the storage text). Zahnmännchen only with proof (pH not below 5.7; less than 40 µmol H+ x min). The CE mark is not allowed.",
+      "details": "The guidance lists no driving pictogram and no driving text for the pack; the driving warning is a fixed PI text only. First use of a picture or pictogram of the dosage form is a Type IB change.",
+      "textvorgabe": "PI, driving: \"Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!\"",
+      "symbol": "as listed; no design, colour or size rules are given for them",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 19, 23, 31 ; WL Arzneimittelinformation v7.0, p. 44",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=23"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=44"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-symbols-narcotics",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Narcotics vignette and sentence",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Outer packs with narcotics of lists a or d carry the \"Betäubungsmittelvignette\" supplied by Swissmedic, or an identical imprint (Art. 55 para. 4 BetmKV). FI and PI carry the narcotics sentence directly after the section with the product name (Art. 56 para. 2 and Art. 55 para. 3 BetmKV).",
+      "details": "No samples of narcotics of lists a, b and d (Art. 56 para. 3 BetmKV).",
+      "textvorgabe": "\"Untersteht dem Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe\"",
+      "symbol": "vignette; size and form are not fixed in the guidance; no image download found",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 19, 29 ; WL Arzneimittelinformation v7.0, pp. 11–12, 40",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=19"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=11"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-symbols-blacktriangle",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Black triangle in FI and PI",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products under additional monitoring carry an inverted, equilateral black triangle before the first section of FI and PI, up to renewal (Art. 14a AMZV).",
+      "details": "A boxed warning stands before the triangle. The packaging guidance does not ask for the triangle on the pack.",
+      "textvorgabe": "FI: \"▼Dieses Arzneimittel unterliegt einer zusätzlichen Überwachung. Dies ermöglicht eine schnelle Identifizierung neuer Erkenntnisse über die Sicherheit. Angehörige von Gesundheitsberufen sind aufgefordert, den Verdacht einer neuen oder schwerwiegenden Nebenwirkung zu melden. Hinweise zur Meldung von Nebenwirkungen, siehe Rubrik „Unerwünschte Wirkungen“.\" PI: \"▼Dieses Arzneimittel unterliegt einer zusätzlichen Überwachung. Dies ermöglicht eine schnelle Identifizierung neuer Erkenntnisse über die Sicherheit. Sie können dabei helfen, indem Sie Nebenwirkungen melden. Hinweise zur Meldung von Nebenwirkungen, siehe Ende Kapitel „Welche Nebenwirkungen kann … haben?“.\"",
+      "symbol": "▼, black, side length at least 5 mm, on its point",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Arzneimittelinformation v7.0, pp. 11, 40",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=11"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-symbols-rmm",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "\"Blaue Sicherheitsinformation\" on ordered safety material",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Information material ordered by the authority (additional risk minimisation measures) must carry the symbol \"Blaue Sicherheitsinformation\" and a disclaimer. Other material may not carry it.",
+      "details": "Credit-card formats are exempt; the symbol and disclaimer then go on the cover letter.",
+      "textvorgabe": "disclaimer texts per audience and language in the guidance, ch. 9.2.3.2 ff. (from p. 16)",
+      "symbol": "once, clearly visible, on the first page. At first mailing also on the cover letter (header of first page) and the front of the envelope; minimum size shown in figures 8 and 9. Company logo at most 2/3 of the symbol's size. Files saved: quellen/symbole/CH-blaue-sicherheitsinformation-de-fr-it.svg and .png",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL RMP, MU103_10_001, v7.0, 01.08.2026, pp. 14–17 ; symbol page",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:92b6ec5f-591d-4793-845f-7a9bb10779d0/MU103_10_001d_WL_RMP_ICH_E2E_Informationen_Einreichung_HMV4.af590f48c2114ec9654f8433d94b358b.pdf#page=14"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/de/product-safety/risk-management-signalmanagement-psurs-rmps-rmp-summaries/kennzeichnung-blaue-sicherheitsinformation.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Voluntary; Federal Council rejected an obligation on 2 September 2026",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Unique identifier (2D Data Matrix) and anti-tampering device are voluntary. On 02.09.2026 the Federal Council decided to keep them voluntary and to ask Parliament to drop the part of motion Ettlin (22.3859) that demands an obligation.",
+      "details": "According to the Swiss Medicines Verification Organisation (SMVO), Art. 17a HMG and the ordinance are not yet in force, the decision is an interim one, and the Swiss database (SMVS) stays connected to the EU system. Serialised Swiss packs need no action. Swissmedic does not check the codes; adding them is a free change. Deleting text because it moves into the Data Matrix is Type IB.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BAG, press release 02.09.2026 ; SMVO statement ; WL Packmittel v8.0, pp. 25–26, 30–31",
+        "abschnitt": null,
+        "link": "https://www.bag.admin.ch/de/newnsb/ygt4zJSV6b9H"
+      },
+      "weitere_links": [
+        "https://www.smvo.ch/aktuelles/bundesratsbeschluss-vom-02092026-betreffend-sicherheitsmerkmale-fr-arzneimittelpackungen",
+        "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=25"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Allowed, not required",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The name may be given in Braille; the guidance contains no obligation. Swissmedic does not check it.",
+      "details": "Adding or removing Braille is a free change without application.",
+      "textvorgabe": null,
+      "symbol": "Braille",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 11, 30",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=11"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Packaging is submitted and checked",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Folding box, label, sachet etc. are submitted with the application. Colour laser prints in original size (mock-ups) are accepted instead of original prints, plus one electronic file with searchable text.",
+      "details": "eCTD: no paper copies needed. eGov portal: no extra data carrier. Texts: FI/PI as Word file on the Swissmedic template, changes marked only with Word track changes against the last approved version. Packaging may be a PDF. No packaging submission for homeopathics and anthroposophics without indication. Export-only products: packaging is not approved.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Formale Anforderungen, ZL000_00_020, v23.0, 01.11.2026, pp. 10–11, 16–18 ; WL Packmittel v8.0, p. 28",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:9a76c2e6-6170-419c-b553-7f89ba1f9740/zl000_00_020d_wlformaleanforderungen.0e29f069ab96dd4809766029f74aa6b3.pdf#page=17"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=28"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-mockups-blister",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small labels",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Blister: name, \"Lot\", \"EXP\", strength if several exist; readable until the last dose is removed.",
+      "details": "MAH optional. Calendar days in two or all official languages. Perforated blisters only if every pocket carries all data. Parenteral labels must be readable without turning the container. Strengths must be visually distinct.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 21, 24–25",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=24"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Routes for text and artwork changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Four levels. (1) Free: list a–w in ch. 5.7.2 of the packaging guidance, no application. (2) E.100 a), Type IAIN: new corporate design on further packs after the first pack was approved. (3) E.100 b), Type IB: all other changes of FI/PI or packaging texts without scientific data. (4) Type II: major changes, approval needed before implementation.",
+      "details": "Free changes include small font changes (about ±10 %), rotating or swapping sides, tablets per blister, Braille, ®/™, position of EXP/Lot, GTIN and pictogram, Data Matrix and safety devices, authority-ordered information. Type IB examples: EXP wording, delivery company, new logo or new look, first picture, short indication, change of language, manufacturer, deletion of optional text, moving or deleting a QR code. Type IA: report within 12 months after implementation; IAIN: immediately (Art. 21 VAM). Type IB: submit before implementation, accepted if there is no objection within 60 calendar days; the applicant has 30 days to answer (Art. 22). Type II needs approval (Art. 23). A packaging change that belongs to another application needs no separate application or fee.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AMZV Annex 7, status 01.02.2026, E.100, pp. 3–4 ; WL Packmittel v8.0, pp. 29–31 ; WL Änderungen und Zulassungserweiterungen, ZL300_00_001, v10.0, 01.02.2026, p. 3",
+        "abschnitt": null,
+        "link": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oce/2025/148/de/pdf-a/fedlex-data-admin-ch-eli-oce-2025-148-de-pdf-a.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=29",
+        "https://www.swissmedic.ch/dam/jcr:6fd72553-4afb-4e11-90ef-6292c7492435/zl300-00-001d-wl-wegleitung-aenderungen-und-zulassungserweiterungen_de.90becee9c08834bb421e83a0d1cb0c39.pdf#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation and sell-off",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Changes go into the next batch or reprint, at the latest one year after approval. Goods already delivered to the trade may be sold off. Safety-relevant changes are normally implemented immediately.",
+      "details": "The one-year limit does not cover goods already released for the market. Justified exceptions exist for worldwide \"replacement changes\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Änderungen v10.0, ch. 6.7, p. 14",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:6fd72553-4afb-4e11-90ef-6292c7492435/zl300-00-001d-wl-wegleitung-aenderungen-und-zulassungserweiterungen_de.90becee9c08834bb421e83a0d1cb0c39.pdf#page=14"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-text-changes-submission",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Documents, portal, translations, fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submit by eGov portal, eCTD or paper with electronic copy: cover letter (naming the text version used), form, marked texts, packaging. Type IA/IB texts are noted but not returned as approved; the MAH must always publish the current text.",
+      "details": "A safety-relevant application may contain no other changes and needs a DHPC or a reason why none is submitted. If the PI is affected, submit it together with the FI. A company core data sheet or an SmPC alone is not an accepted reference. The time for extra text-review rounds is charged to the applicant. No deadline for the FR/IT translations is stated; the implementation rule above applies. Fees: GebV-Swissmedic, SR 812.214.5.",
+      "textvorgabe": "safety changes, subject line: \"Änderung Arzneimittelinformation sicherheitsrelevant\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Formale Anforderungen v23.0, pp. 10–11, 16–17 ; WL Änderungen v10.0, pp. 12–15 ; WL Fristen, ZL000_00_014, v10.0, 01.09.2025, pp. 10–11",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:9a76c2e6-6170-419c-b553-7f89ba1f9740/zl000_00_020d_wlformaleanforderungen.0e29f069ab96dd4809766029f74aa6b3.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:6fd72553-4afb-4e11-90ef-6292c7492435/zl300-00-001d-wl-wegleitung-aenderungen-und-zulassungserweiterungen_de.90becee9c08834bb421e83a0d1cb0c39.pdf#page=12",
+        "https://www.swissmedic.ch/dam/jcr:c8383b92-ccef-4b3e-9d48-6e00c45f0833/zl000-00-014d-wlfristenzulassungsgesuch_de.4a1c4d12268340a9a5bae6ca61850f4c.pdf#page=10"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-text-changes-mah",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "New name or address of the MAH",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Type IAIN, E.110, started by the application to change the establishment licence. After approval, only packs with the new name or address may be marketed; for at most one year a sticker on the outer pack may show it instead.",
+      "details": "FI/PI need not be adapted during the transition. The legal entity must stay the same. A logo or corporate design that Swissmedic has not approved needs its own application.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Änderung Name/Domizil, BW303_00_003, v2.2, 01.02.2026, pp. 3–4 ; AMZV Annex 7, E.110, p. 6",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:5c27525c-ad13-495a-add1-2ed5ced63927/bw303-00-003d-wlaenderungvonnameoderdomizilderzulassungsinhaberi_de.788fe65fb414000cda7ba6e56218ff86.pdf#page=3"
+      },
+      "weitere_links": [
+        "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oce/2025/148/de/pdf-a/fedlex-data-admin-ch-eli-oce-2025-148-de-pdf-a.pdf#page=6"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-text-changes-publication",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Publication of FI and PI",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH publishes the current FI and PI electronically on the Swissmedic platform.",
+      "details": "MAHs upload through the publication platform; the texts are public at www.swissmedicinfo.ch, with a separate site swissmedicinfo-pro.ch. The upload deadline was not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, page \"Fach- und Patienteninformationen\", 01.10.2026 ; WL Änderungen v10.0, pp. 12–13",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/de/market-access/medicinal-product-authorisation/arzneimittelinformationen--publizierung-.html"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:6fd72553-4afb-4e11-90ef-6292c7492435/zl300-00-001d-wl-wegleitung-aenderungen-und-zulassungserweiterungen_de.90becee9c08834bb421e83a0d1cb0c39.pdf#page=12"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Patienteninformation: form and fixed texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "FI and PI are required for categories A, B and D. No PI is needed for products used only by healthcare professionals (Art. 14 para. 2 AMZV; FI enclosed instead) or for category E. Use the Swissmedic template and fixed texts.",
+      "details": "One leaflet per language or a booklet is possible. Storage texts in FI, PI and on the pack must agree in content. Recommended, not mandatory: \"Entsorgen Sie keine Arzneimittel in das Abwasser oder den Hausmüll. Geben Sie abgelaufene oder nicht mehr benötigte Arzneimittel aus Haushalten an einer Abgabestelle (z.B. Apotheke, Drogerie, Arztpraxis) oder an einer Sammelstelle zurück. Diese Massnahmen tragen zum Schutz der Umwelt bei.\" Some D products and complementary medicines need no FI (list on the pages cited).",
+      "textvorgabe": "\"Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.\" Expiry: \"Das Arzneimittel darf nur bis zu dem auf dem Behälter mit \"EXP\" bezeichneten Datum verwendet werden.\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Arzneimittelinformation v7.0, pp. 38, 40, 47–48 ; WL Formale Anforderungen v23.0, pp. 14–15",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=40"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:9a76c2e6-6170-419c-b553-7f89ba1f9740/zl000_00_020d_wlformaleanforderungen.0e29f069ab96dd4809766029f74aa6b3.pdf#page=14"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-leaflet-digital",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "QR codes and other mobile technologies",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "QR codes may be added to pack or leaflet. With only legally required information: Type IB, E.z. With additional information: Type II, C.z. Within a new authorisation no separate application is needed.",
+      "details": "Content needs the official languages, encryption, accessibility, the latest approved texts and no advertising. The MAH updates the linked text when it publishes the new version. No rule was found that lets a code replace the paper PI; only the FI in professional-use packs may be replaced by a code.",
+      "textvorgabe": null,
+      "symbol": "QR code; a label such as \"Arzneimittelinformation\" plus short URL is recommended",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Mobile Technologien, ZL000_00_050, v1.5, 01.08.2026, pp. 5–7 ; WL Arzneimittelinformation v7.0, p. 11",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:4db64a98-bb09-4974-8a43-f32fe3a439b5/ZL000_00_050d_WL_Mobile_Technologien.c0e01e5f1e152d4d8d725784ae247b8a.pdf#page=5"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=11"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Swissmedic rule on packs shared with other countries was found. Additional languages are allowed on Swiss packs, so a shared pack must meet all Swiss rules: two official languages, pictogram, Swissmedic number, MAH title, no CE mark, no contact data of the MAH.",
+      "details": "Conflict points with EU packs follow from these rules: phone or web address of the MAH and the word \"Vertrieb\" are not allowed in Switzerland. Export-only packaging is not approved by Swissmedic.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 8, 16–19, 28",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=8"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-otc",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Categories D and E",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "OTC packs may carry a short characteristic (Kurzcharakteristikum) in lay language; listing indications is optional but must then be complete. Category E products may go without a leaflet.",
+      "details": "A list D product shows only list D indications. Public samples contain at most one daily dose.",
+      "textvorgabe": null,
+      "symbol": "Swissmedic pictogram for D or E",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 20, 27, 29",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=20"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Fixed texts with ElViS",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The FI section \"Unerwünschte Wirkungen\" ends with the fixed reporting text; the PI has its own fixed text without an authority address.",
+      "details": "* depending on dispensing category. ElViS 2.0 replaces the old platform on 21.12.2026; the announcement does not mention a change of the fixed text.",
+      "textvorgabe": "FI: \"Die Meldung des Verdachts auf Nebenwirkungen nach der Zulassung ist von grosser Wichtigkeit. Sie ermöglicht eine kontinuierliche Überwachung des Nutzen-Risiko-Verhältnisses des Arzneimittels. Angehörige von Gesundheitsberufen sind aufgefordert, jeden Verdacht einer neuen oder schwerwiegenden Nebenwirkung über das Online-Portal ElViS (Electronic Vigilance System) anzuzeigen. Informationen dazu finden Sie unter www.swissmedic.ch.\" PI: \"Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind.\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Arzneimittelinformation v7.0, pp. 28, 46 ; ElViS 2.0 announcement, 17.12.2026",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf#page=28"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/de/news-reference/all-announcements/elvis-2-0-electronic-vigilance-system-introduction.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-other-samples",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Samples are no larger than the smallest authorised pack and carry a non-removable sample statement in at least two official languages.",
+      "details": "",
+      "textvorgabe": "\"Gratismuster\" (plus a second official language)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 28–29",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=28"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-other-samples-parallel",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Either a Swiss folding box, or the foreign pack with a non-removable label showing all Swiss particulars in two official languages. Extra stickers on the primary pack (e.g. translations) are not accepted. The Swiss leaflet is attached to the pack.",
+      "details": "Show both the original MAH with its number and the importer with its own number and pack code, clearly distinguishable. The GTIN may be foreign or new. The batch number must match the primary pack; an added \"Repack-LOT\" is possible. Foreign QR codes are covered over.",
+      "textvorgabe": "\"Zusammensetzung der Hilfsstoffe gemäss ausländischer Packung.\" ; \"Lagerungsbedingungen gemäss ausländischer Packung\" ; \"Hinweise zur Handhabung gemäss ausländischer Packung\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Swissmedic, WL Parallelimport, ZL106_00_888, v8.0, 01.10.2026, pp. 6–8",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:a9052e3c-afb4-4483-90e8-3efb22d735bf/ZL106_00_888d_WL_Parallelimport.361eb1fb0f8916ce8a39fc1968e86e22.pdf#page=6"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-other-bundles",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Bundle and combination packs, tracking labels",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Parts of a bundle pack carry \"Teil einer Bündelpackung\".",
+      "details": "Pull-out dosage tabs on the folding box are not allowed. Rules for combination packs and tracking stickers are on the pages cited.",
+      "textvorgabe": "\"Teil einer Bündelpackung\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "WL Packmittel v8.0, pp. 25–28",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf#page=26"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "CH-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "smpc",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "What to watch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Parliament has still to decide on the Federal Council's request to keep safety features voluntary. ElViS 2.0 starts on 21.12.2026.",
+      "details": "The English product-information guidance is already v7.2 (01.05.2026) while the German file linked on the site is v7.0; watch for the German update.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "BAG, 02.09.2026 ; ElViS 2.0 ; EN guidance",
+        "abschnitt": null,
+        "link": "https://www.bag.admin.ch/de/newnsb/ygt4zJSV6b9H"
+      },
+      "weitere_links": [
+        "https://www.swissmedic.ch/de/news-reference/all-announcements/elvis-2-0-electronic-vigilance-system-introduction.html",
+        "https://www.swissmedic.ch/dam/jcr:3990c97c-1dee-4a4a-8d93-8b7270c514ad/zl000_00_027e_wlarzneimittelinformation.21e7a82df8cd1c2f00935813e1c7e8b8.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
       "status": "belegt"
     }
   ]

@@ -1,0 +1,991 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "HU",
+    "name": "Ungarn",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/HU.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "HU-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and key national texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "OGYI has been the pharmaceutical authority since 1 November 2026. It was split off from NNGYK (Nemzeti Népegészségügyi és Gyógyszerészeti Központ) and is its legal successor for these tasks. Labelling rules are in the Label Decree; mock-ups, final samples, classification and pack graphics in the MA Decree; language waiver and Art. 61(3) notification in Gyftv. § 10.",
+      "details": "The decrees read today still name NNGYK; under § 11(3)–(4) of the OGYI Decree the tasks and powers pass to OGYI. Seat: 1135 Budapest, Szabolcs utca 33. OGYI's website is being rebuilt. History: OGYÉI ceased on 1 August 2023 → NNGYK → OGYI.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "OGYI Decree §§ 3, 10, 11 ; OGYI home page notice \"Tájékoztatás szervezeti átalakulásról\"",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/nyitooldal"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hungarian required on pack and in leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Pack particulars must be given in Hungarian (Label Decree § 2(2)); the leaflet must be easily legible and in Hungarian. Further languages are allowed if the content is the same in every language (Gyftv. § 10(3), written for the leaflet).",
+      "details": "No explicit sentence on multilingual text on the pack itself was found in the Label Decree.",
+      "textvorgabe": "\"A gyógyszer csomagolásán magyar nyelven fel kell tüntetni:\" (EN: The following must be shown in Hungarian on the packaging of the medicine:)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 2(2) ; Gyftv. § 10(3)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-languages-02",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Waiver of Hungarian or of single particulars",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The authority may waive particulars on pack and leaflet, and the use of Hungarian, if the product is not intended to be given directly to the patient, or there are severe availability problems, or the MA is issued under Gyftv. § 6(1) – and patients' health is not endangered.",
+      "details": "For foreign-language packs the authority has accepted: Hungarian leaflet fixed to the outside (e.g. vaccines), Hungarian sticker on the original box plus leaflet in a bag or shrink film, or a Hungarian \"window\" over-carton. The original unique identifier can stay if its data do not change (not for parallel trade). Opening and re-closing a tamper-evident pack to swap the leaflet is NOT accepted.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Gyftv. § 10(4) ; OGYÉI \"Tájékoztatás forgalomba hozatali engedély jogosultaknak: átcsomagolás/átcímkézés…\", 12.02.2019, modified 10.02.2020 (local file in quellen/ogyi.gov.hu/ ; URL in download/agent-HU.txt and log.csv)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-languages-03",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Age limits in Hungarian texts (\"17\" becomes \"18\")",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Where the English text gives 17 years as the upper limit of adolescence, the Hungarian text must say 18; where it gives 11 years for children, the Hungarian text must say 12.",
+      "details": "Existing texts are corrected with the next variation of any kind; no separate request needed.",
+      "textvorgabe": "\"betöltött 18. életév\" (EN: reached 18th year of age) ; \"betöltött 12. életév\" (EN: reached 12th year of age)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "OGYÉI \"Guidance on the correct indication of the upper limit of adolescence in Product Information\", 30.06.2020, modified 11.04.2022",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/guidance_on_the_correct_indication_of_the_upper_limit_of_childhood_and_adolescence_in_product_information"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"The price is not required and not wanted on the labeling.\" Do not print a price.",
+      "details": "Fits the national law: the list of pack particulars in Label Decree § 2(2) contains no price.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 30 ; Label Decree § 2(2)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=30"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "\"The reimbursement conditions are not required and not wanted on the labelling.\" Do not print them.",
+      "details": "Label Decree § 2(2) contains no reimbursement data either.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 30 ; Label Decree § 2(2)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=30"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-legalstatus-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Classification codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "OGYI classifies every medicine: group I non-prescription (VN), group II prescription only with sub-categories. For centrally authorised products the authority assigns the sub-category on application and the letters go into the blue box.",
+      "details": "KP, H and Ú are given in addition to a category of § 18(2) a) or c). K1/K2 narcotics and P2 psychotropics fall under KP. Systemic products of ATC group G03 are always prescription only (§ 18/B).",
+      "textvorgabe": null,
+      "symbol": "letters only; no frame, colour or size rule found",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree §§ 18, 18/B ; \"Information on the classification into sub-categories of the medicinal products authorised under centralised procedure\", 19.08.2008",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/information_on_the_classification_into_sub_categories_of_the_medicinal_products_authorised_under_centralised_procedure_"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-legalstatus-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Phrases to print on the pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The legal status is printed as a Hungarian phrase with the code letters in brackets.",
+      "details": "\"V/J/Sz\" reads as a choice: print the letter of the category that applies. The codes match the national classes in MA Decree § 18; no conflict found.",
+      "textvorgabe": "- \"Orvosi rendelvény nélkül is kiadható gyógyszer (VN).\" (EN: not subject to medical prescription) - \"Orvosi rendelvényhez kötött gyógyszer (V).\" (EN: subject to medical prescription) - \"Orvosi rendelvényhez kötött gyógyszer (J).\" (EN: restricted prescription, outpatients after diagnosis by a specialist or hospital) - \"Orvosi rendelvényhez kötött gyógyszer (Sz).\" (EN: restricted prescription, special supervision by a specialist during treatment) - \"Orvosi rendelvényhez kötött gyógyszer (I).\" (EN: restricted prescription, hospital environment only) - \"Orvosi rendelvényhez kötött gyógyszer (V/J/Sz,KP)\" (EN: narcotic or psychotropic, special prescription in two copies) - \"Orvosi rendelvényhez kötött gyógyszer (V/J/Sz, H).\" (EN: special prescription in two copies, risk of abuse or addiction) - \"Orvosi rendelvényhez kötött gyógyszer (V/J/Sz, Ú).\" (EN: special prescription in two copies, new substance that needs further investigation)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 30 ; MA Decree § 18",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=30"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MA number, bar code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MA number must be on the pack (Label Decree § 2(2) l). In the leaflet it is given in the form OGYI-T-XXXXX/XX. An EAN bar code is accepted but not required.",
+      "details": "Rev. 28 gives the format in its leaflet section; it does not repeat it for the pack. MA numbers differ by pack size and by type of packaging; combining them under one number (\"globálszámozás\") is a separate national-scope request. No national product code was found in the Label Decree.",
+      "textvorgabe": "\"OGYI-T-XXXXX/XX\" (format of the MA number)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, pp. 30–31 ; Label Decree § 2(2) l) ; \"Declaration on pack sizes\", modified 07.03.2012 ; \"National Scope Variations\", modified 19.11.2018",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/declaration_on_pack_sizes"
+      },
+      "weitere_links": [
+        "https://ogyi.gov.hu/national_scope_variations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MAH and representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and address of the MAH are mandatory. The local representative is \"accepted but not required\", on the pack and in the leaflet.",
+      "details": "Different wording in the national law: Label Decree § 2(2) k) lists, without \"if applicable\", \"a forgalomba hozatali engedély jogosultjának nevét és címét, illetve a képviselője nevét, címét\" (EN: name and address of the MAH and name and address of its representative). Rev. 28 is the newer and more explicit text; if a representative has been appointed, show name and address to satisfy both.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, pp. 30–31 ; Label Decree § 2(2) k)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=30"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Child warning, expiry, space for dose, homeopathics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Child warning; expiry as year/month; instructions for use with free space for the prescribed dose; number of doses; disposal precautions and collection system.",
+      "details": "The decree gives expiry as \"év/hónap\" (year/month).",
+      "textvorgabe": "- \"A gyógyszer gyermekektől elzárva tartandó\" (EN: The medicine must be kept locked away from children) - Homeopathics: \"Homeopátiás gyógyszer\" (EN: homeopathic medicine) ; \"Homeopátiás gyógyszer jóváhagyott terápiás javallat nélkül\" (EN: … without approved therapeutic indication) ; \"Keresse fel orvosát, ha a tünetei továbbra is fennállnak\" (EN: see your doctor if symptoms persist)",
+      "symbol": "radiopharmaceutical vials: international radioactivity symbol (§ 2(10))",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 2(2) c), e), f), h), j), § 2(9), § 2(10)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Pictograms and graphics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols and pictograms that clarify information are allowed on outer pack and leaflet; nothing promotional (Label Decree § 4). The outer pack may carry no pictures, drawings or advertising graphics except the manufacturer's logo and a pictogram on use, and may not look so similar to a marketed medicine that they can be confused (MA Decree § 44).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "no mandatory national symbol (no driving triangle, no narcotic mark) exists in the Label Decree or the MA Decree",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 4 ; MA Decree § 44",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Black inverted triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products under additional monitoring carry the symbol and statement in SmPC and leaflet.",
+      "details": "No outer-pack rule found.",
+      "textvorgabe": "\"Ez a gyógyszer kiegészítő monitorozás tárgyát képezi.\" (EN: This medicinal product is subject to additional monitoring.)",
+      "symbol": "black inverted triangle, placed before the sentence",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 3(8)–(9) ; MA Decree § 17(5)–(6)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. (EU) 2016/161 applies to prescription medicines (except Annex I) and Annex II OTC. The anti-tampering device may be applied to any other medicine if the MAH considers it justified for patient safety (MA Decree § 44/A).",
+      "details": "The code should be printed directly on the box; a sticker is possible only if there is no other way, fixed so that removal leaves visible traces; covering an old code with one sticker is accepted, several layers should be avoided. Serialisation errors cannot be cured by a \"formal defect\" authorisation. NMVO: HUMVO (Hungarian Medicines Verification Organization). No statement on a national number in the code was found.",
+      "textvorgabe": null,
+      "symbol": "2D code",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree § 44/A ; \"Biztonsági elemek\", modified 15.07.2026 ; repackaging Q&A (see HU-languages-02) ; \"Issues on the introduction of required safety features for medicines\", 12.03.2018",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/biztonsagi_elemek"
+      },
+      "weitere_links": [
+        "https://ogyei.gov.hu/issues_on_the_introduction_of_required_safety_features_for_medicines"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name in Braille on the outer pack (on the immediate pack if there is no outer pack); also the strength if several strengths are marketed.",
+      "details": "No exemption for hospital-only products in the decree. Leaflet in formats for blind and partially sighted people on request of patients/organisations (§ 3(4)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 2(7), § 3(4)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups in the application and at the end of MRP/DCP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The application must include the proposed label texts and leaflet and a sample or colour print design of immediate and outer packaging and leaflet (MA Decree Annex 1, 1.3.2–1.3.3; Gyftv. § 10(1)). At the end of an MRP/DCP: Hungarian coloured mock-ups together with the Hungarian texts.",
+      "details": "Without the declaration on pack sizes to be marketed, the mock-ups and the declaration on patent-protected indications the national phase does not start. No national guidance on font size or layout was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree Annex 1 ; Gyftv. § 10(1) ; \"Email-addresses for submitting the final national translations\", modified 15.06.2026",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/email_addresses_for_submitting_the_final_national_translations"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-mockups-02",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Final sample after launch and after every change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "By the 8th day after the first marketing in Hungary, and after marketing a pack with changed packaging or leaflet, the MAH sends OGYI the final sample or a photograph of it, plus the QP release certificate.",
+      "details": "A form for this notification exists (\"Űrlap végleges minta bejelentéséhez\").",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree § 33(7) ; forms list, modified 14.12.2026",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/formanyomtatvanyok_root/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-mockups-03",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small immediate packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Blisters in an outer pack: name (incl. strength, form, INN as in § 2(2) a), MAH name, expiry, batch. Small immediate packs (ampoule, vial): name, method of use, expiry, batch, content by weight, volume or unit.",
+      "details": "All other immediate packs need the full list of § 2(2).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 2(3)–(5)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Changes with SmPC impact: type IA/IAIN, IB, II under Reg. 1234/2008. Changes only to label or leaflet without SmPC impact: Art. 61(3) notification; consent is deemed given if there is no decision within 90 days (Gyftv. § 10(2)). Pack-size changes within MRP/DCP approval, combined numbering and change of legal status: national-scope application form.",
+      "details": "OGYI time table (implementation date in brackets): IA 30 days (date given by applicant) ; IAIN 30 days (date of submission) ; IB validation 7 + 30 days (day 31) ; II 14 + 30/60/90 days (with the decision) ; Art. 61(3) 90 days (day 91) ; pack size, combined numbering, reclassification 8 days (with the decision). If the IA form has no exact date, day 31 is printed on the texts. No rule was found that exempts pure artwork changes; the changed pack must in any case be sent as final sample (HU-mockups-02). MAH transfer is handled as a notification, not a variation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Gyftv. § 10(2) ; \"Módosítási kérelmek hatósági ügyintézésének rendje\", modified 11.06.2026 ; \"MAH transfer\", 27.11.2018",
+        "abschnitt": null,
+        "link": "https://ogyei.gov.hu/modositasi_eljaras_menete"
+      },
+      "weitere_links": [
+        "https://ogyi.gov.hu/transfer_of_the_marketing_authorisation_to_a_new_holder_mah_transfer"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Hungarian translations: when and where",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "IA/IB variations: English and Hungarian texts are part of the application, as Word with tracked changes. Type II, renewals, new MRP/DCP: Hungarian texts are sent at the end of the procedure to the mailbox for that procedure. Purely national procedures: texts are in the application and are not sent again.",
+      "details": "Comments on Hungarian texts for IA/IB come during the international phase; updated texts are published after a positive close; amended MA within 6 months where needed. Invented name and procedure number in the subject line. Mailboxes: the OGYI page lists both @nngyk.gov.hu and @ogyi.gov.hu; CMDh contact list Rev. 164 (November 2026) gives mrp-dcp-…@nngyk.gov.hu – check the address before sending, because the authority changed on 1 November 2026. No deadline in days stated.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "e-mail page (see HU-mockups-01) ; \"Notice to applicants – type IA & IB variations\", modified 13.01.2014 ; \"I.B. típusú kisebb módosítások\", modified 11.06.2026 ; CMDh/245/2011 Rev. 164 (local file quellen/www.hma.eu/)",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/notice_to_applicants___type_ia__ib_variations"
+      },
+      "weitere_links": [
+        "https://ogyei.gov.hu/ib_tipusu_kisebb_modositasok"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Implementation date and use-up of old packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH proposes the implementation date in the application form: an exact date or a period, preferably e.g. \"within 6 months after approval\". \"Next production run\" is accepted only if true; \"Next printing\" is not accepted. Batches released by the QP, or manufactured, within the implementation period may be marketed. After the date, old packs need a batch-specific \"deviation from the MA\" authorisation.",
+      "details": "There is no fixed statutory transition period on the pages read; no recall of released packs is mentioned.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "\"Felhívás a Kérelmezők részére a módosítások implementációs idejére vonatkozóan\", modified 11.06.2026 ; EN version",
+        "abschnitt": null,
+        "link": "https://ogyei.gov.hu/felhivas_a_kerelmezok_reszere_a_modositasok_implementacios_idejere_vonatkozoan/felhivas_a_kerelmezok_reszere_a_modositasok_implementacios_idejere_vonatkozoan"
+      },
+      "weitere_links": [
+        "https://ogyi.gov.hu/information_concerning_the_implementation_date_of_variations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "\"Formal defect\" (alaki hiba) for single batches",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Batches that deviate from the MA in form (e.g. old texts after the deadline) can be authorised batch by batch if safe use is not endangered.",
+      "details": "One request per pack size with the batch numbers; attach release certificate and a sample or photos of all relevant sides; submit via CESP with electronic signature (otherwise through the authority's official gateway); processing time 8 days; fee per product.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree § 35(2)–(2a) ; \"Engedélyezhető eltérés a forgalomba hozatali engedélytől (alaki hiba)\", modified 10.06.2026",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/alaki_hiba"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees are in Annex 1 of Gyftv. Examples: label/leaflet-only change 35,100 HUF; submissions under Label Decree § 3(4) (user testing) 175,500 HUF; national type IA/IB 315,900 HUF, type II 473,850 HUF; MRP as CMS type IA/IB 315,900 HUF, type II 473,850 HUF; MRP as RMS 438,750 and 614,250 HUF; MA transfer 315,900 HUF; adding/deleting pack sizes 175,500 HUF; change of classification 473,850 HUF.",
+      "details": "Group I.A of the fee table, consolidated state 2026.12.09. Small and medium-sized companies with certain Hungarian manufacturing licences pay 50 %.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Gyftv. Annex 1, I.A.2",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet duty and content",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet is needed unless all particulars are on the outer or immediate pack (Label Decree § 3(1), Gyftv. § 9). Order and content: § 3(2). User consultation is required (§ 3(4)).",
+      "details": "§ 3(7) requires a statement for traditional herbal products. No rule on electronic leaflets or QR codes was found in the decrees or on the pages read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 3 ; Gyftv. § 9",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Patent-protected indications (generics)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The SmPC of a generic may not contain indications or dosage forms of the reference product that are protected by a usage patent; a declaration is compulsory in the MA procedure. The authority's template is recommended, not mandatory.",
+      "details": "If the patent expiry date is stated, the authority updates the published texts automatically after expiry; otherwise a further declaration is needed.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree § 17(3) ; \"Latest information regarding the Declaration on indication(s) protected by usage patent (October 2025)\", 08.10.2025",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/latest_information_regarding_the_declaration_on_indications_protected_by_usage_patent_october_2025"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Hungarian guidance on shared packs found. A multilingual leaflet is allowed if the content is identical (Gyftv. § 10(3)); Hungarian text is needed unless waived (HU-languages-02).",
+      "details": "The list \"not similar to other packs / no graphics\" of MA Decree § 44 also applies to shared packs.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Gyftv. § 10(3)–(4)",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-otc",
+      "thema": "OTC",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "OTC",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "OTC packs need instructions for use (§ 2(2) n). OGYI can place a VN product in the sub-group that may be sold outside pharmacies (MA Decree § 39).",
+      "details": "No extra label text for products sold outside pharmacies found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Label Decree § 2(2) n) ; MA Decree § 39",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-30-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National reporting details for SmPC 4.8 and PL section 4. The EMA Appendix V of 27 October 2026 still names NNGYK.",
+      "details": "The authority changed on 1 November 2026, after this version. A notice on the OGYI site (titled October 2025, page dated 16 December 2026) names a different portal (https://mellekhatas.ogyei.gov.hu/) and e-mail (adr.box@ogyi.gov.hu). It says printed texts change at the next packaging production and that no variation is needed. Watch for a new Appendix V version with OGYI before new print runs.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EMA/67830/2013, Version 36 ; \"Notice to Stakeholders pertaining to Appendix V…\"",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://ogyei.gov.hu/notice_to_stakeholders_pertaining_to_appendix_v_of_the_product_information_october_2025"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-other",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shelf-life extension of batches",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "OGYI can extend the shelf life of single batches once, by up to one year; the extension must also be shown on the pack.",
+      "details": "Wider rules for state reserves (§ 35(4a)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "MA Decree § 35(4)–(5)",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2005-52-20-0B"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "HU-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "New OGYI website and replacement of NNGYK names and addresses are to be expected. No draft amendment of the Label Decree was found.",
+      "details": "Electronic signature certificates issued for NNGYK stay valid for OGYI until 31 January 2027 (OGYI Decree § 12).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "OGYI Decree § 12 ; OGYI home page notice",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/nyitooldal"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

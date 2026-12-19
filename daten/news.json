@@ -3,18 +3,5188 @@
   "format_version": 1,
   "eintraege": [
     {
-      "id": "2026-12-02-CH-amzv",
-      "datum": "2026-12-02",
-      "land": "CH",
-      "behoerde": "Swissmedic",
-      "thema": "Kennzeichnung",
-      "titel": "AMZV-Revision: 2D-Code, Braille, Hinweis Kategorie B",
-      "kurz": "In Kraft ab 21.12.2026: 2D-Code zur elektronischen Patienteninformation, Name in Braille auf der äußeren Packung, Hinweis für Kategorie B ohne Rezept.",
+      "id": "2027-01-01-SK-10",
+      "datum": "2027-01-01",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New price list in force",
+      "kurz": "ZP fee EUR 100",
       "herkunft": "authority_notice",
-      "inkrafttreten": "2026-12-21",
-      "uebergangsfrist": "1 bis 7 Jahre",
-      "quelle": { "dokument": "Swissmedic Journal 11/2026", "abschnitt": null, "link": null },
-      "lexikon_ids": ["CH-braille-name"]
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/sadzobnik-a-poplatky"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-18-ES-01",
+      "datum": "2026-12-18",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ePI phase 1 (note MUH 14/2026)",
+      "kurz": "voluntary ePI for CP vaccines now, for non-CP products in Spain from H2 2027; paper leaflet stays",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-implementacion-de-la-primera-fase-de-la-informacion-electronica-de-producto-epi-en-la-ue/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-17-CH-01",
+      "datum": "2026-12-17",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ElViS 2.0 go-live on 21.12.2026",
+      "kurz": "new reporting platform; existing users keep their access",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/de/news-reference/all-announcements/elvis-2-0-electronic-vigilance-system-introduction.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-16-FI-02",
+      "datum": "2026-12-16",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New regulation on automated dose dispensing in preparation",
+      "kurz": "planned for 01.01.2028",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/fimea-valmistelee-uutta-koneellista-annosjakelua-koskevaa-maaraysta"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-16-HU-09",
+      "datum": "2026-12-16",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Notice on Appendix V (page date)",
+      "kurz": "changed ADR contacts at next print, no variation",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyei.gov.hu/notice_to_stakeholders_pertaining_to_appendix_v_of_the_product_information_october_2025"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-15-DK-17",
+      "datum": "2026-12-15",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Open house on the EU pharma package, 27 January 2027",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2026/laegemiddelstyrelsen-inviterer-til-aabent-hus-om-den-nye-laegemiddelpakke-i-eu/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-15-LV-01",
+      "datum": "2026-12-15",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New step in digital medicine information in the EU (Latvian)",
+      "kurz": "EMA, HMA and the Commission announce voluntary ePI submission – (teaser read)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/lv/jaunumi-un-publikacijas/jaunumi/jauns-posms-zalu-informacijas-digitalizacija-eiropas-savieniba"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-15-PT-01",
+      "datum": "2026-12-15",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 119/CD/100.20.200, ePI timetable",
+      "kurz": "voluntary ePI in Portugal from the second half of 2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/web/infarmed/noticias/-/journal_content/56/15786/13944152"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-14-FI-03",
+      "datum": "2026-12-14",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ePI starts with vaccines",
+      "kurz": "only centrally authorised products, paper leaflet stays",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/sahkoisen-valmisteinformaation-kaytto-alkaa-rokotteista"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-14-HR-01",
+      "datum": "2026-12-14",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Voluntary ePI submission for CP vaccines starts",
+      "kurz": "no change to paper packs; plan for ePI",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2026/Pocetak-dobrovoljnog-podnosenja-elektronickih-informacija-o-lijeku-ePI-za-cjepiva-odobrena-centraliziranim-postupkom-/3785"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-11-DE-01",
+      "datum": "2026-12-11",
+      "land": "DE",
+      "behoerde": "PEI",
+      "thema": "Authority update",
+      "titel": "influenza vaccine Efluelda with French labelling",
+      "kurz": "Example of a § 10 (1a) permission until 30.04.2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "PEI",
+        "abschnitt": null,
+        "link": "https://www.pei.de/DE/newsroom/hp-meldungen/2026/261211-import-influenza-impfstoff-efluelda-franzoesisch.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-10-LI-03",
+      "datum": "2026-12-10",
+      "land": "LI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "NCE-Negativliste updated",
+      "kurz": "check before supplying Swiss packs with new active substances",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-gesundheit/negativliste-20261210.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-09-BG-01",
+      "datum": "2026-12-09",
+      "land": "BG",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "No invoices for state fees from 01.01.2027",
+      "kurz": "use the payment document for accounting",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/business-info-bg"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-09-UK-01",
+      "datum": "2026-12-09",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Parallel import guidance updated (26 August 2026: new detail on submission and cover sheets): one PDF for label artwork plus label summary sheet",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/guidance/medicines-apply-for-a-parallel-import-licence"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-08-IE-01",
+      "datum": "2026-12-08",
+      "land": "IE",
+      "behoerde": "Guide to batch-specific requests updated",
+      "thema": "Authority update",
+      "titel": "route for stock that is temporarily out of line with the authorisation",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Guide to batch-specific requests updated",
+        "abschnitt": null,
+        "link": "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/guidance-documents"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-07-DK-16",
+      "datum": "2026-12-07",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Programme for the new EU pharma legislation",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/news/2026/interdisciplinary-programme-to-ensure-effective-implementation-of-the-new-pharma-legislation-in-denmark/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-04-BE-01",
+      "datum": "2026-12-04",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU pharmaceutical regulation and directive",
+      "kurz": "main application from December 2028",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/new_eu_pharmaceutical_regulation_and_directive_published_on_3_december_2026_0"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-04-MT-07",
+      "datum": "2026-12-04",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU pharmaceutical legislation published",
+      "kurz": "most rules from December 2028",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/news-details?id=F691F4"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-03-IS-07",
+      "datum": "2026-12-03",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU pharmaceutical legislation published",
+      "kurz": "EEA incorporation needed first",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/news/new-european-pharmaceutical-legislation-published-in-the-official-journal-of-the-european-union-eu"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-03-SE-06",
+      "datum": "2026-12-03",
+      "land": "SE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU pharmaceutical legislation published",
+      "kurz": "stepwise application",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.lakemedelsverket.se/sv/nyheter/eus-nya-lakemedelslagstiftning-ar-beslutad"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-01-BE-02",
+      "datum": "2026-12-01",
+      "land": "BE",
+      "behoerde": "Reminder",
+      "thema": "Authority update",
+      "titel": "new application form",
+      "kurz": "version 1.28.0.0 mandatory from 01.01.2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Reminder",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/reminder_new_marketing_authorisation_application_form_for_national_mutual_recognition_and"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-12-IS-08",
+      "datum": "2026-12",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Iceland in the first ePI phase",
+      "kurz": "voluntary ePI for centrally authorised vaccines from early 2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/news/the-icelandic-medicines-agency-is-part-of-the-first-phase-of-the-implementation-of-electronic-product-information"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-26-DE-02",
+      "datum": "2026-11-26",
+      "land": "DE",
+      "behoerde": "BfArM",
+      "thema": "Authority update",
+      "titel": "parenteral magnesium products",
+      "kurz": "Harmonised strength statements; check label and texts. Detail page not found; list:",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/DE/Aktuelles/Aus-den-Fachbereichen/Pharmakovigilanz-Aktuelles/_node.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-26-NO-01",
+      "datum": "2026-11-26",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "61(3) page",
+      "kurz": "mock-ups after the MA go as a 61(3) notification, 90 days – URL at top",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-24-BE-03",
+      "datum": "2026-11-24",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "PharmaInfo app",
+      "kurz": "patients scan the pack code to open the approved leaflet",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/the_famhp_launches_the_pharmainfo_app_scan_your_medicine_and_instantly_access_reliable"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-24-NO-02",
+      "datum": "2026-11-24",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Submission of product information",
+      "kurz": "one page now covers texts, dates and deadlines per variation type – URL at top",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-19-SK-09",
+      "datum": "2026-11-19",
+      "land": "SK",
+      "behoerde": "Appendix V",
+      "thema": "Authority update",
+      "titel": "new Slovak reporting details",
+      "kurz": "implement at next production run, no procedure",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Appendix V",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy/informacia-o-aktualizacii-qrd-prilohy-v"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-19-UK-02",
+      "datum": "2026-11-19",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "International Recognition Procedure guidance updated; new process mandatory after 31 August 2026",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/publications/international-recognition-procedure/international-recognition-procedure"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-10-PL-04",
+      "datum": "2026-11-10",
+      "land": "PL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variation deadlines around the year end",
+      "kurz": "IA/IAIN/annual updates by 20.11.2026, IB by 30.11.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/web/urpl/informacja-prezesa-urzedu-z-10-listopada-2026-r-w-sprawie-terminow-skladania-i-procedowania-zmian-porejestracyjnych-w-odniesieniu-do-okresu-swiateczno-noworocznego"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-09-BE-04",
+      "datum": "2026-11-09",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "End-of-year deadlines",
+      "kurz": "validation of files sent after 10.12.2026 starts on 04.01.2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/deadlines_for_the_submission_of_dossiers_during_the_end_of_year_period_2"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-09-DE-03",
+      "datum": "2026-11-09",
+      "land": "DE",
+      "behoerde": "BfArM",
+      "thema": "Authority update",
+      "titel": "FAQ Variations updated",
+      "kurz": "New question on horizontal groupings and annual updates",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/DE/Arzneimittel/_FAQ/Zulassung/Aenderungsanzeigen-Variations/Variations/_artikel.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-06-AT-01",
+      "datum": "2026-11-06",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "eService portal, change of login",
+      "kurz": "Check user access before sending texts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/market-surveillance/official-announcements/messages-in-brief"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-06-NL-01",
+      "datum": "2026-11-06",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Q&A Variations, new version",
+      "kurz": "implementation date mandatory for IB/II; overview of approval letters when NL is CMS",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/qa-variations"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-06-RO-01",
+      "datum": "2026-11-06",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MedDRA in Romanian",
+      "kurz": "official Romanian terms available from version 29.1; useful for section 4.8 translations",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-06-11-2026/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-05-BG-02",
+      "datum": "2026-11-05",
+      "land": "BG",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Ph. Eur. 13.1, date of application in Bulgaria",
+      "kurz": "check substance and term names",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.bda.bg/bg/business-info-bg/58-messages-biz"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-01-IS-06",
+      "datum": "2026-11-01",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ima.is no longer updated",
+      "kurz": "use island.is and change links in SOPs",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/news/we-say-goodbye-to-ima-is"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-11-01-CH-02",
+      "datum": "2026-11-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Formale Anforderungen v23.0",
+      "kurz": "current rules for text and packaging files",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:9a76c2e6-6170-419c-b553-7f89ba1f9740/zl000_00_020d_wlformaleanforderungen.0e29f069ab96dd4809766029f74aa6b3.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-31-AT-02",
+      "datum": "2026-10-31",
+      "land": "AT",
+      "behoerde": "BASG (RMS news)",
+      "thema": "Authority update",
+      "titel": "lists of national requirements now marked as validation or non-validation issue",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG (RMS news)",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/austria-as-rms/rms-news"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-30-DE-04",
+      "datum": "2026-10-30",
+      "land": "DE",
+      "behoerde": "BfArM",
+      "thema": "Authority update",
+      "titel": "new Bescheidmaske for national MR/DC texts",
+      "kurz": "Old masks are refused",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/DE/Arzneimittel/Zulassung/Zulassungsverfahren/Bescheidmaske.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-29-HU-08",
+      "datum": "2026-10-29",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Government Decree 324/2026",
+      "kurz": "OGYI replaces NNGYK as medicines authority from 1 November 2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://njt.jog.gov.hu/jogszabaly/2026-324-20-22"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-28-RO-02",
+      "datum": "2026-10-28",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Upload platform for educational and advertising materials",
+      "kurz": "available until 01.01.2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-28-10-2026/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-27-AT-03",
+      "datum": "2026-10-27",
+      "land": "AT",
+      "behoerde": "EMA",
+      "thema": "Authority update",
+      "titel": "Appendix V Version 36",
+      "kurz": "Austrian details as in AT-adr-reporting",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "EMA",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-27-DE-05",
+      "datum": "2026-10-27",
+      "land": "DE",
+      "behoerde": "EMA",
+      "thema": "Authority update",
+      "titel": "Appendix V Version 36",
+      "kurz": "Use the current German addresses",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "EMA",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-27-LT-05",
+      "datum": "2026-10-27",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Appendix V, version 36",
+      "kurz": "check the Lithuanian entry in SmPC/PL – EMA page, see LT-adr-reporting",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-27-LU-01",
+      "datum": "2026-10-27",
+      "land": "LU",
+      "behoerde": "EMA",
+      "thema": "Authority update",
+      "titel": "Appendix V Version 36",
+      "kurz": "Check the LU details",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "EMA",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-26-SK-08",
+      "datum": "2026-10-26",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Updated forms for MA transfer",
+      "kurz": "use new forms TL SRL 004",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-14-UK-03",
+      "datum": "2026-10-14",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variations guidance updated (Type IA annual updates and grouping explained)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/guidance/medicines-apply-for-a-variation-to-your-marketing-authorisation"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-13-NO-03",
+      "datum": "2026-10-13",
+      "land": "NO",
+      "behoerde": "VnrWiki",
+      "thema": "Authority update",
+      "titel": "Norwegian rules and product-code document V15 updated",
+      "kurz": "check rules before changing number or code",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "VnrWiki",
+        "abschnitt": null,
+        "link": "https://wiki.vnr.fi/?lang=no"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-03-LT-04",
+      "datum": "2026-10-03",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "State fee list amended (Resolution No. 731 of 30.09.2026)",
+      "kurz": "check fees before filing",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.116101/CyVwxLgPbt/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-01-CH-03",
+      "datum": "2026-10-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Parallelimport v8.0",
+      "kurz": "clarifies the rule on labels on the primary pack",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:a9052e3c-afb4-4483-90e8-3efb22d735bf/ZL106_00_888d_WL_Parallelimport.361eb1fb0f8916ce8a39fc1968e86e22.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-AT-04",
+      "datum": "2026-10",
+      "land": "AT",
+      "behoerde": "CMDh",
+      "thema": "Authority update",
+      "titel": "Blue-box document Rev",
+      "kurz": "28. Check the Austrian entry, pp. 2–4",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "CMDh",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-DE-06",
+      "datum": "2026-10",
+      "land": "DE",
+      "behoerde": "CMDh",
+      "thema": "Authority update",
+      "titel": "Blue-box document Rev",
+      "kurz": "28. Check the German entry (pp. 26–27); see DE-bluebox-cmdh",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "CMDh",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-FI-01",
+      "datum": "2026-10",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "CMDh Blue-box Rev. 28",
+      "kurz": "Finnish entry changed: vitamin, mineral, herbal and traditional herbal products no longer exempt from the Vnr; leaflet text in section 1 deleted; new Finnish driving text; Finnish poison-centre text without the Swedish number",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-GR-01",
+      "datum": "2026-10",
+      "land": "GR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "CMDh Blue-box Rev. 28",
+      "kurz": "Greek entry changed: EOF authenticity sticker deleted; non-prescription packs carry the EOF code as a barcode",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-LT-06",
+      "datum": "2026-10",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "CMDh blue box document Rev. 28",
+      "kurz": "LT: only the legal status is listed – see Blue box link above",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-LU-02",
+      "datum": "2026-10",
+      "land": "LU",
+      "behoerde": "CMDh",
+      "thema": "Authority update",
+      "titel": "Blue-box document Rev",
+      "kurz": "28. LU: \"No specific requirements.\"",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "CMDh",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-10-PT-02",
+      "datum": "2026-10",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "CMDh blue box document Rev. 28",
+      "kurz": "Portuguese entry still contains the price sentence",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-28-DE-07",
+      "datum": "2026-09-28",
+      "land": "DE",
+      "behoerde": "BfArM",
+      "thema": "Authority update",
+      "titel": "Besonderheitenliste aligned with the EU excipients guideline for sensitising substances",
+      "kurz": "Check affected texts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Besonderheitenliste/_artikel.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-28-SE-05",
+      "datum": "2026-09-28",
+      "land": "SE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Blue-box text in leaflet section 1 abolished",
+      "kurz": "delete with the next leaflet change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.lakemedelsverket.se/sv/tillstand-godkannande-och-kontroll/forsaljningstillstand/produktinformation/att-utforma-produktinformation"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-24-EE-01",
+      "datum": "2026-09-24",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "\"Müügiloa muudatused\" updated",
+      "kurz": "new variation codes (E.z, C.1.z) and rules for submitting Estonian texts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/ravimid-ja-ohutus/muugiload/muugiloa-muudatused"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-24-ES-02",
+      "datum": "2026-09-24",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Update of the page on split texts for centralised products",
+      "kurz": "upload stays optional; current tool and support links",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/fraccionamiento-de-ficha-tecnica-y-prospecto-de-medicamentos-centralizados/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-24-SE-04",
+      "datum": "2026-09-24",
+      "land": "SE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Page on the EU packaging regulation",
+      "kurz": "send questions with subject \"PPWR\"",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.lakemedelsverket.se/en/permission-approval-and-control/marketing-authorisation/product-information/packaging-and-waste-regulation-eu-202540"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-21-NO-04",
+      "datum": "2026-09-21",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New online form for foreign packs",
+      "kurz": "old form replaced – URL in NO-languages-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-10-IT-01",
+      "datum": "2026-09-10",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Decree of 1 July 2026, new doping list (GU n. 210, S.O. 34): check whether active substances were added and the doping pictogram is now needed",
+      "kurz": "(copy of the Gazzetta text; the official issue could not be downloaded)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://certifico.com/news/decreto-1-luglio-2026"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-09-HR-02",
+      "datum": "2026-09-09",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Obligation to submit variations after PSUSA procedures (recurring notice)",
+      "kurz": "check the substance table, submit within the deadline",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/en/Novosti-i-edukacije/Novosti/2026/Obligation-to-mit-a-variation-application-following-PSUSA-procedure/3737"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-09-NO-05",
+      "datum": "2026-09-09",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Templates and guidelines page rearranged",
+      "kurz": "standard reporting texts – URL in NO-adr-reporting-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-03-NL-02",
+      "datum": "2026-09-03",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Q&A on changes outside the Variation Regulation, new version",
+      "kurz": "61(3): 90 days, no tacit approval",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/qa-changes-not-covered-by-the-variation-regulation"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-02-DK-15",
+      "datum": "2026-09-02",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "English-pack approvals extended to 1 January 2035",
+      "kurz": "new and existing exemptions",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2026/godkendelser-til-medicinpakninger-paa-engelsk-forlaenges/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-02-FI-04",
+      "datum": "2026-09-02",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "English Nordic pack pilot extended",
+      "kurz": "exemptions valid until 2035",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/yhteispohjoismaisten-englanninkielisten-pakkausten-pilottia-jatketaan"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-02-NO-06",
+      "datum": "2026-09-02",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "English-language Nordic packs extended to 2035",
+      "kurz": "long-term planning possible – URL in NO-multi-country-packs-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-02-CH-04",
+      "datum": "2026-09-02",
+      "land": "CH",
+      "behoerde": "Federal Council",
+      "thema": "Authority update",
+      "titel": "safety features stay voluntary",
+      "kurz": "no serialisation duty; Parliament decides next",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Federal Council",
+        "abschnitt": null,
+        "link": "https://www.bag.admin.ch/de/newnsb/ygt4zJSV6b9H"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-01-SK-07",
+      "datum": "2026-09-01",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MP 144/2026 v3, educational materials in force",
+      "kurz": "check QR codes and links in educational materials",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/buxus/docs/Bezpecnost_liekov/Pokyny/MP_144-2026__na_predkladanie_edukacnych_materialov.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-09-AT-05",
+      "datum": "2026-09",
+      "land": "AT",
+      "behoerde": "AMVO",
+      "thema": "Authority update",
+      "titel": "Coding Rules Version 5",
+      "kurz": "Link shared-pack product codes to the PZN; remove EAN-13",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "AMVO",
+        "abschnitt": null,
+        "link": "https://www.amvs-medicines.at/infothek/presse-news/neue-version-der-amvo-codierregeln/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-31-DK-14",
+      "datum": "2026-08-31",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Exemption page updated (page date)",
+      "kurz": "foreign packs need Vnr and Danish MA number – see DK-languages-04",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-19-NL-03",
+      "datum": "2026-08-19",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 45, additional risk minimisation measures, new version",
+      "kurz": "check for products with educational material (content not read)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/meb-45-national-implementation-armm"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-18-FI-05",
+      "datum": "2026-08-18",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Guidance on the wider sales channel for non-prescription medicines",
+      "kurz": "applications since 01.10.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://fimea.fi/-/fimea-on-julkaissut-ohjeita-itsehoitolaakkeiden-myyntikanavan-laajennuksen-hakemiseen-2"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-12-UK-04",
+      "datum": "2026-08-12",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "First steering committee on better patient information: digital-first, not digital-only",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://assets.publishing.service.gov.uk/media/6afb14a2740e16c0699ca910/First_IPI_steering_committee_meeting__12_August_2026_.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-06-IE-02",
+      "datum": "2026-08-06",
+      "land": "IE",
+      "behoerde": "Guide to Fees for Human Products, v38",
+      "thema": "Authority update",
+      "titel": "check current fees for Article 61(3) and Type IB",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Guide to Fees for Human Products, v38",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/fin-g0002-guide-to-fees-for-human-products-v38.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-01-CH-05",
+      "datum": "2026-08-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Mobile Technologien v1.5",
+      "kurz": "QR code routes E.z (IB) and C.z (II)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:4db64a98-bb09-4974-8a43-f32fe3a439b5/ZL000_00_050d_WL_Mobile_Technologien.c0e01e5f1e152d4d8d725784ae247b8a.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-01-CH-06",
+      "datum": "2026-08-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL RMP v7.0",
+      "kurz": "symbol \"Blaue Sicherheitsinformation\" and disclaimer mandatory on ordered material",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:92b6ec5f-591d-4793-845f-7a9bb10779d0/MU103_10_001d_WL_RMP_ICH_E2E_Informationen_Einreichung_HMV4.af590f48c2114ec9654f8433d94b358b.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-AT-06",
+      "datum": "2026-08",
+      "land": "AT",
+      "behoerde": "European Commission",
+      "thema": "Authority update",
+      "titel": "packaging guideline, Austrian annex updated",
+      "kurz": "Check CP blue boxes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "European Commission",
+        "abschnitt": null,
+        "link": "https://health.ec.europa.eu/document/download/1a633be0-01a7-41e4-850f-fdd3f191495b_en?filename=2018_packaging_guidelines_en_0.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-08-MT-06",
+      "datum": "2026-08",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GL-LI06-12 fees",
+      "kurz": "new fee version",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8270"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-30-ES-03",
+      "datum": "2026-07-30",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Hospital packs without paper leaflet (note MUH 09/2026)",
+      "kurz": "last extension to 656 presentations; list closed",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/espana-pais-pionero-en-la-union-europea-en-la-supresion-del-prospecto-en-papel-en-medicamentos-de-ambito-hospitalario/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-28-PT-03",
+      "datum": "2026-07-28",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 077/CD/100.20.200, Spanish-labelled Flutiform batches",
+      "kurz": "example of the shortage route with Portuguese leaflet and unchanged registration number",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/12277909/Flutiform+-+Circular+Informativa/241f98ac-4f9b-5380-0732-1764e2b8ffde"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-17-BE-05",
+      "datum": "2026-07-17",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Approval dates document updated",
+      "kurz": "separate revision and approval dates since 01.06.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/update_of_document_on_approval_dates_for_variations_renewals_and_notifications_for_medicinal"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-16-IT-02",
+      "datum": "2026-07-16",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "AIFA Blue Box requirements, new version (IT and EN): replaces the version of 12 January 2026, whose links are dead",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/procedura-di-autorizzazione-centralizzata"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-15-HU-07",
+      "datum": "2026-07-15",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Safety features page updated (page date)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/biztonsagi_elemek"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-14-ES-04",
+      "datum": "2026-07-14",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "No more AEMPS decision letter for IA/IAIN as CMS (note MUH 08/2026)",
+      "kurz": "effective 10.06.2026; rely on the RMS outcome",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/la-aemps-deja-de-emitir-la-comunicacion-de-la-decision-para-las-variaciones-ia-iain-en-procedimientos-europeos-en-los-que-actua-como-estado-miembro-concernido/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-09-FR-01",
+      "datum": "2026-07-09",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Flu vaccines become prescription-only (from 10 July 2026)",
+      "kurz": "label texts change gradually, produced packs may be used up",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/actualites/les-vaccins-contre-la-grippe-desormais-soumis-a-prescription-obligatoire-par-les-medecins-sage-femmes-pharmaciens-et-infirmiers"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-08-FR-02",
+      "datum": "2026-07-08",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ANSM campaign for the e-notice",
+      "kurz": "pilot continues, 590 products, interim results early 2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/actualites/lansm-lance-une-campagne-dinformation-pour-faire-connaitre-la-e-notice-des-medicaments"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-03-UK-05",
+      "datum": "2026-07-03",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New guidance on self-certification with 53 example changes: check each artwork change against this list",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/publications/submit-changes-to-labels-and-patient-information-leaflets-as-a-self-certification"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-03-UK-06",
+      "datum": "2026-07-03",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Best practice guidance on labelling and packaging replaced: six months for new packs, QR code rules, font 7 pt",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/publications/best-practice-in-the-labelling-and-packaging-of-medicines"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-AT-07",
+      "datum": "2026-07-01",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "accessible PL, avoid font licence infringements",
+      "kurz": "Check fonts in PDF/UA files",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/market-surveillance/official-announcements/messages-in-brief"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-CZ-08",
+      "datum": "2026-07-01",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "cover letter dropped for IA/IAIN, supergrouping, annual updates",
+      "kurz": "same seminar slides as 25.09.2025",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-DE-08",
+      "datum": "2026-07-01",
+      "land": "DE",
+      "behoerde": "BfArM",
+      "thema": "Authority update",
+      "titel": "parallel import and distribution, new submission practice and ePostfach",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/DE/Arzneimittel/Zulassung/Zulassungsverfahren/Parallelimport-von-Arzneimitteln/_artikel.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-LV-02",
+      "datum": "2026-07-01",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Cover letter for type IA variations deleted",
+      "kurz": "one document less per IA – URL in LV-text-changes-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-CH-07",
+      "datum": "2026-07-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MB Out-of-Stock v4.0",
+      "kurz": "sticker, QR code and letter rules for foreign packs",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:88306336-aa1b-4b21-986a-266d85c965ea/mu102_20_001d_mbout-of-stocksituation.8c9a54cee5b9ad0f8db6317e3233e25d.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-07-01-UK-07",
+      "datum": "2026-07-01",
+      "land": "UK",
+      "behoerde": "Label warnings guidance replaced",
+      "thema": "Authority update",
+      "titel": "check substance warnings on current packs",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Label warnings guidance replaced",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/publications/warning-statements-for-labels-and-leaflets-of-certain-medicines"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-30-AT-08",
+      "datum": "2026-06-30",
+      "land": "AT",
+      "behoerde": "BASG (RMS news)",
+      "thema": "Authority update",
+      "titel": "no cover letter for Type IA variations from 01.07.2026",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG (RMS news)",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/austria-as-rms/rms-news"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-22-IT-03",
+      "datum": "2026-06-22",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "AIC suffix \"/E\" abolished for centrally authorised products: remove it from all artwork by 9 February 2027",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/eliminazione-suffisso-e-codice-aic-procedura-centralizzata"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-19-LV-03",
+      "datum": "2026-06-19",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "EMA information on ePI",
+      "kurz": "prepare for ePI under the new EU law – URL in LV-upcoming-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-18-NL-04",
+      "datum": "2026-06-18",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "European Commission supports extension of the Dutch e-PIL hospital pilot",
+      "kurz": "paper leaflet can stay out for selected hospital products",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.tweedekamer.nl/downloads/document?id=2026D63163"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-18-SI-01",
+      "datum": "2026-06-18",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Naming guideline V3.0",
+      "kurz": "check new names and umbrella brands – URL in SI-mockups-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-18-SK-06",
+      "datum": "2026-06-18",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Pages on dossier format and submission updated",
+      "kurz": "CESP for all, CD/DVD only national",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/podavanie-ziadosti-a-dokumentacie-na-srl/podavanie-dokumentacie"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-17-PT-04",
+      "datum": "2026-06-17",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "DL 117/2026 amends DL 176/2006 (Art. 120-A, prescribing by INN)",
+      "kurz": "no labelling change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://files.diariodarepublica.pt/1s/2026/06/11500/0000600007.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-15-HU-06",
+      "datum": "2026-06-15",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Mailboxes for final national translations updated",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/email_addresses_for_submitting_the_final_national_translations"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-11-ES-05",
+      "datum": "2026-06-11",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "RD 468/2026 (safety features, cupón precinto)",
+      "kurz": "coupon stays for now, the unique identifier will replace it later",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12611"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-11-HU-04",
+      "datum": "2026-06-11",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variation pages updated",
+      "kurz": "time table and implementation dates per type",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyei.gov.hu/modositasi_eljaras_menete"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-11-HU-05",
+      "datum": "2026-06-11",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Implementation date notice updated",
+      "kurz": "\"next printing\" not accepted – URL in HU-text-changes-03",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-10-FR-03",
+      "datum": "2026-06-10",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Common texts for paracetamol 500 mg / 1000 mg updated",
+      "kurz": "check annexes of paracetamol products",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/documents/reference/recommandations-relatives-a-la-redaction-des-projets-dannexes-de-lamm"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-10-HU-03",
+      "datum": "2026-06-10",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "\"Formal defect\" page updated",
+      "kurz": "CESP submission, 8 days",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/alaki_hiba"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-09-NO-07",
+      "datum": "2026-06-09",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Vnr orders only in Vnr Hub",
+      "kurz": "use the new system",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://wiki.vnr.fi/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-04-DK-13",
+      "datum": "2026-06-04",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New guideline on parallel import of human medicines",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2026/ny-og-mere-brugervenlig-vejledning-om-parallelimport-af-laegemidler/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-01-ES-06",
+      "datum": "2026-06-01",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Name change of Valium solution for injection to avoid medication errors (note MUH 06/2026)",
+      "kurz": "example of a safety-driven name change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/la-aemps-informa-del-cambio-en-la-denominacion-de-valium-solucion-inyectable-para-evitar-errores-de-medicacion/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-06-01-CH-08",
+      "datum": "2026-06-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Packmittel v8.0",
+      "kurz": "free-change items e (tablets per blister) and v (ordered information) amended",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3b9becb3-d202-4ebc-be5b-23af05bb7e52/ZL000_00_021d_WL%20Angaben%20auf%20Packmittel.9862d0a9d74bf70c1886842198b2b2bf.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-29-FR-04",
+      "datum": "2026-05-29",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Marketing declaration / pregnancy pictogram form and Q&A updated",
+      "kurz": "proof per CIP code via \"Démarche numérique\"",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/vos-demarches/industriel/declarer-la-commercialisation-dune-presentation-dune-specialite-et-ou-lapposition-du-pictogramme-femmes-enceintes"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-28-FR-05",
+      "datum": "2026-05-28",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New full style sheet AMM T10 (FOR072 v09)",
+      "kurz": "use for submissions with annexes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2026/05/28/20260528-document-reference-amm-for072-v09-feuille-de-style-amm-t10-complet.docx"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-27-IT-04",
+      "datum": "2026-05-27",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ePI goes live at EU level (vaccines first, cancer medicines 2027): voluntary, paper leaflet stays",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/ema-annuncia-il-go-live-dell-epi"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-26-NO-08",
+      "datum": "2026-05-26",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Clemastine added to the warning-triangle list",
+      "kurz": "packs need the triangle – URL in NO-symbols-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-22-AT-09",
+      "datum": "2026-05-22",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "style guide L_Z44 version 09",
+      "kurz": "Use for all new texts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z44_Stilistische_Belange.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-21-HR-03",
+      "datum": "2026-05-21",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Updated instructions for MA transfer",
+      "kurz": "check before packs change MAH",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/en/Novosti-i-edukacije/Novosti/2026/Updated-instructions-for-the-Transfer-of-Marketing-Authorisation/3683"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-19-CZ-07",
+      "datum": "2026-05-19",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "page on implementing variations updated",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/en/en-informace-pro-drzitele-rozhodnuti-o-registraci-mrp-dcp-zmeny/implementation-of-variations-to-renewals-and-transfers-of-marketing-authorisations/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-15-SI-02",
+      "datum": "2026-05-15",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variations Q&A V1.2",
+      "kurz": "question 1.10 on late IA notifications deleted – URL at top",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-13-ES-07",
+      "datum": "2026-05-13",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "QR code instructions (note MUH 05/2026)",
+      "kurz": "new routes and variation codes for QR codes; replaces the 2015 note",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/la-aemps-publica-las-instrucciones-para-la-utilizacion-de-codigos-qr-en-el-prospecto-y-o-etiquetado-de-los-medicamentos/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-04-HU-02",
+      "datum": "2026-05-04",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Medicine shortage page updated (page date)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/gyogyszerhiany"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-05-01-CH-09",
+      "datum": "2026-05-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Product information guidance v7.2 (EN)",
+      "kurz": "check new texts against this version",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:3990c97c-1dee-4a4a-8d93-8b7270c514ad/zl000_00_027e_wlarzneimittelinformation.21e7a82df8cd1c2f00935813e1c7e8b8.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-30-DK-12",
+      "datum": "2026-04-30",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Labelling Q&A updated (page date; changes not marked)",
+      "kurz": "URL in header",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-29-NL-05",
+      "datum": "2026-04-29",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 14 Parallel import revised",
+      "kurz": "leaflet updates when the reference product is gone; legal status follows the reference",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/latest/news/2026/05/01/adjustment-parallel-import-policy-document-meb-14"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-27-SK-05",
+      "datum": "2026-04-27",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MP 150/2026 v2, translations",
+      "kurz": "new reference for text quality and deadlines",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/dokumenty/pre-odbornikov-a-firmy/dokumenty-registracia-humannych-liekov/metodicke-pokyny"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-08-IS-05",
+      "datum": "2026-04-08",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Tariff No. 350",
+      "kurz": "new fees, including Art. 61(3) changes and labelling exemptions",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/en/o/ima/fees"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-01-IT-06",
+      "datum": "2026-04-01",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "AIFA fees raised with the inflation index: use the new list for variations",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/3462301/Tariffe_AIFA_con_incremento_Istat_01.04.2026.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-01-LV-04",
+      "datum": "2026-04-01",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Type IA variations implemented before 15.1.2026 but not submitted",
+      "kurz": "submit at once as early annual update with the old form and the 2013 guideline",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/handling-type-ia-variations-not-submitted-15-january-2026"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-04-MT-05",
+      "datum": "2026-04",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GL-LI03/05 labelling guideline",
+      "kurz": "replaces the 2020/2023 versions; no submission for joint packs",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=8091"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-31-EE-02",
+      "datum": "2026-03-31",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MAH information day",
+      "kurz": "changes may be implemented directly after the RMS decision; typical filing errors",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/sites/default/files/documents/2026-04/2_RA%20Infop%C3%A4ev%20ML%20hoidjatele%20-%20ML%20muudatused_31.03.2026.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-31-SK-04",
+      "datum": "2026-03-31",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New header wording for SmPC/PL/labelling texts",
+      "kurz": "use from 01.06.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy/usmernenie-k-uvadzaniu-hlaviciek-na-textoch-spc-pil-obl"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-30-IE-03",
+      "datum": "2026-03-30",
+      "land": "IE",
+      "behoerde": "Guide to Labels and Leaflets, v26",
+      "thema": "Authority update",
+      "titel": "current rule book for Irish labels; a tracked-changes version is available",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Guide to Labels and Leaflets, v26",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0034-guide-to-labels-and-leaflets-of-human-medicines-v26.pdf?sfvrsn=181b0802_46"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-19-RO-03",
+      "datum": "2026-03-19",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "OMS 708/2026, new organisation regulation",
+      "kurz": "confirms who handles design changes, translations and CP blue-box approval – URL see RO-authority",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-17-CZ-06",
+      "datum": "2026-03-17",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "type P page updated",
+      "kurz": "current documents, fees and channels",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/en/en-informace-pro-drzitele-rozhodnuti-o-registraci/applications-for-changes-of-the-labelling-or-pil-not-associated-with-smpc-type-p-variations/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-09-HR-04",
+      "datum": "2026-03-09",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "National QRD guidance v3.2",
+      "kurz": "links, legal references and typos only; no content change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2026/Objavljena-azurirana-Uputa-o-sadrzaju-i-nacinu-prilaganja-informacija-o-lijeku-u-nacionalnom-postupku/3640"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-06-LI-02",
+      "datum": "2026-03-06",
+      "land": "LI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "EEA Joint Committee Decision No 371/2021 published (LGBl. 2026 Nr. 76)",
+      "kurz": "EEA-EFTA states take authorisation decisions within 30 days of the EU decision",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://gesetze.li/chrono/pdf/2026076000"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-05-SI-03",
+      "datum": "2026-03-05",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variations Q&A V1.1",
+      "kurz": "new questions 5.1 and 6.1 (deleting strengths/forms)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2026/03/05/posodobljeni-odgovori-na-vprasanja-glede-nove-zakonodaje-za-spremembe-dovoljenja-za-promet-za-zdravila-za-uporabo-v-humani-medicini/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-02-DK-11",
+      "datum": "2026-03-02",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Page \"Rød advarselstrekant\" updated (page date; changes not marked)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/special/trafikfarlig-medicin/roed-advarselstrekant/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-02-PT-05",
+      "datum": "2026-03-02",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 020/CD/100.20.200, Spanish-labelled pramipexole batches",
+      "kurz": "same route",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/12277909/Pramipexol%2C+0.18+mg%2C+comprimido+-+Autoriza%C3%A7%C3%A3o+de+utiliza%C3%A7%C3%A3o+de+lotes+rotulados+em+l%C3%ADngua+estrangeira/650cd866-acd7-803d-9fbb-17ccd27bf33e"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-01-CH-10",
+      "datum": "2026-03-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Arzneimittelinformation v7.0 (DE)",
+      "kurz": "less detail required in the interactions section",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:ce1a430d-c563-4cc9-aef8-43ac73928798/zl000-00-027d-wlarzneimittelinformation_de.bd8b9fa37255af5b9c17e91ffcb462a2.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-LU-03",
+      "datum": "2026-03",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "packaging guideline version 2",
+      "kurz": "Type IA category now C.z; other partner countries included",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-03-LU-04",
+      "datum": "2026-03",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "internal procedures version 5.3",
+      "kurz": "Guidance on national IA and 61 (3); mandatory worksharing for IB and II. (The change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-24-NO-09",
+      "datum": "2026-02-24",
+      "land": "NO",
+      "behoerde": "Packaging page",
+      "thema": "Authority update",
+      "titel": "list of changes for information revised",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Packaging page",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-19-DK-10",
+      "datum": "2026-02-19",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "English-only pilot grows to 19 products",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2026/pilotprojekt-om-faellesnordiske-medicinpakninger-paa-engelsk-i-stoet-vaekst/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-13-SK-03",
+      "datum": "2026-02-13",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MP 112/2026 v5, relabelling of expiry dates",
+      "kurz": "permit number no longer printed",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/buxus/docs/MP_112-2026_Poziadavky_na_preznacenie_datumu_exspiracien.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-11-FR-06",
+      "datum": "2026-02-11",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ANSM/industry meeting",
+      "kurz": "variations touching the annexes only one after the other",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2026/03/26/20260211-cr-ci-medicaments-amelioration-processus.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-11-NL-06",
+      "datum": "2026-02-11",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 37 Legal status of supply, new version (dated 19.01.2026)",
+      "kurz": "basis for UR/UA/UAD/AV",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/meb-37-legal-status-of-supply"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-10-AT-10",
+      "datum": "2026-02-10",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "\"Medikamente Info Austria\" replaces the medicinal product index",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/market-surveillance/official-announcements/messages-in-brief"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-10-IT-07",
+      "datum": "2026-02-10",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Explanatory note on silent approval and the product information database: text upload in Word within 30 days, no artwork",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Nota_esplicativa_procedura_silenzio-assenso_BDS_10.02.2026.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-10-SK-02",
+      "datum": "2026-02-10",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Shorter validity of the payment order for IA changes",
+      "kurz": "pay promptly (details not read)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/doplnujuce-informacie-a-oznamy"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-09-AT-11",
+      "datum": "2026-02-09",
+      "land": "AT",
+      "behoerde": "BASG/AMVS",
+      "thema": "Authority update",
+      "titel": "safety-feature system in full operation",
+      "kurz": "Open alarms block dispensing",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG/AMVS",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/safety-features-amvs"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-05-NO-10",
+      "datum": "2026-02-05",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Clobazam, lorazepam, remimazolam added to the warning-triangle list",
+      "kurz": "packs need the triangle – URL in NO-symbols-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-03-NO-11",
+      "datum": "2026-02-03",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "OTC harmonisation page",
+      "kurz": "free type IAIN route – URL in NO-otc-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-02-FI-06",
+      "datum": "2026-02-02",
+      "land": "FI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Preparation for sales outside pharmacies",
+      "kurz": "starts in 2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/-/fimea-prepares-for-the-expansion-of-non-prescription-medicine-sales-channels"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-01-CH-11",
+      "datum": "2026-02-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "AMZV Annex 7 and WL Änderungen v10.0",
+      "kurz": "current variation list: E.100 a) Type IAIN (corporate design), b) Type IB",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oce/2025/148/de/pdf-a/fedlex-data-admin-ch-eli-oce-2025-148-de-pdf-a.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-02-HR-05",
+      "datum": "2026-02",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "User testing instruction v5; Variations page v1.2 (10.2.2026)",
+      "kurz": "refer to the new classification guideline – URLs in HR-leaflet-01 and HR-text-changes-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-31-AT-12",
+      "datum": "2026-01-31",
+      "land": "AT",
+      "behoerde": "BASG (RMS news)",
+      "thema": "Authority update",
+      "titel": "new EU variation guidelines with CMDh guidance from 15.01.2026",
+      "kurz": "Use the new categories",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG (RMS news)",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/austria-as-rms/rms-news"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-29-HR-06",
+      "datum": "2026-01-29",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Mock-up Instruction v1.3",
+      "kurz": "clearer rules for non-prescription packs, otherwise no substantive change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/en/Lijekovi/Upute-za-podnositelje-zahtjeva/Nacrt-mock-up-pakiranja-lijeka/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-16-AT-13",
+      "datum": "2026-01-16",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "mock-up guide L_Z116_03 replaces version 1 of 11/2018",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z116_Leitfaden_zur_Aufmachung_Mock-up_von_Arzneispezialitaeten.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-16-DK-09",
+      "datum": "2026-01-16",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variations Q&A updated to the new classification guideline",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/licensing/licensing-of-medicines/variations/questions-and-answers-on-variations-after-1-january-2010/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-CZ-05",
+      "datum": "2026-01-15",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "new EU variation classification applied",
+      "kurz": "check category of pack changes – same seminar slides as 25.09.2025",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-DE-09",
+      "datum": "2026-01-15",
+      "land": "DE",
+      "behoerde": "BfArM/PEI",
+      "thema": "Authority update",
+      "titel": "new announcement on variations of purely national MAs",
+      "kurz": "New classification codes apply",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BfArM/PEI",
+        "abschnitt": null,
+        "link": "https://www.bfarm.de/SharedDocs/Bekanntmachungen/DE/Arzneimittel/Aenderungen-variations/bm-aender-20260115-variations-national.pdf?__blob=publicationFile"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-EE-03",
+      "datum": "2026-01-15",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "revised EU variation guideline applies",
+      "kurz": "transition only for IA changes implemented before that date – same slides",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-IE-04",
+      "datum": "2026-01-15",
+      "land": "IE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU variation guideline in use; Type IA changes only in an Annual Update (9–12 months)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/variations/type-ia-annual-updates"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-NO-12",
+      "datum": "2026-01-15",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variation classes adapted to the new EU guideline (61(3) and MAH transfer pages)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-SK-01",
+      "datum": "2026-01-15",
+      "land": "SK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU variation classification applies to all IA/IB/II applications",
+      "kurz": "use new codes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.sukl.sk/pre-odbornikov-a-firmy/registracia-humannych-liekov/postregistracne-procesy/zmeny-podmienok-povoleni-na-uvedenie-liekov-na-trh/novy-klasifikacny-guideline"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-15-UK-08",
+      "datum": "2026-01-15",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU variation classification applies in the UK",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/guidance/medicines-apply-for-a-variation-to-your-marketing-authorisation"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-13-FR-07",
+      "datum": "2026-01-13",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU variation guideline applies from 15 January 2026; new list of fee-bearing IA variations (Décret 2025-1445)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/actualites/entree-en-vigueur-des-nouvelles-lignes-directrices-europeennes-concernant-les-modifications-damm"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-12-ES-08",
+      "datum": "2026-01-12",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Comparison table of old and new variation categories with RAEFAR items",
+      "kurz": "use it to find the new category of a text change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/industria/regMedicamentos/docs/tabla-comparativa-directrices-12012026.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-08-UK-09",
+      "datum": "2026-01-08",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Stronger addiction warnings for gabapentinoids, benzodiazepines, Z-drugs: update SmPC, leaflet and carton",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/drug-safety-update/improving-information-supplied-with-gabapentinoids-pregabalin-slash-gabapentin-benzodiazepines-and-z-drugs"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-05-DK-08",
+      "datum": "2026-01-05",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Changed ATC codes 2026",
+      "kurz": "MAHs must apply for the SmPC update",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2026/opdatering-af-produktresumeer-paa-grund-af-aendrede-atc-koder-for-2026/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-01-01-NL-07",
+      "datum": "2026-01-01",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Fees +5.8 %",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/latest/news/2026/01/01/meb-fee-rate-change-as-of-january-2026"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-IT-05",
+      "datum": "2026",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Determina Pres",
+      "kurz": "166/2026, new SOP/OTC classification guideline: matters for switches, no labelling rules",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Determina_Pres-166-2026_Linea_guida_SOP-OTC.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2026-LT-03",
+      "datum": "2026",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "VVKT memo for MAHs on the ePIL pilot, new product list from 01.06.2026",
+      "kurz": "how to apply and what to notify",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1782103824/20176/2026%20Atmintin%C4%97%20registruotojams.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-31-UK-10",
+      "datum": "2025-12-31",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Deadline for the eCTD update after \"UK Only\" artwork changes filed without eCTD",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/publications/labelling-and-packaging-of-medicinal-products-for-human-use-following-agreement-of-the-windsor-framework/labelling-and-packaging-of-medicinal-products-for-human-use-following-agreement-of-the-windsor-framework"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-23-LT-02",
+      "datum": "2025-12-23",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "VVKT FAQ on changes outside the variation system, new question 26 on the month of expiry",
+      "kurz": "covers design changes, QR codes, letters, MA transfer",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://vvkt.lrv.lt/public/canonical/1766478510/18982/Nereglamentini%C5%B3%20keitim%C5%B3%20DUK_2025-12-23.docx"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-23-RO-04",
+      "datum": "2025-12-23",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Augmentin FP leaflet without reconstitution instructions",
+      "kurz": "ANMDMR required a communication to professionals and public; a leaflet text error became a quality defect case",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-23-12-2025/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-18-IT-08",
+      "datum": "2025-12-18",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New upload procedure for SmPC, PL and labels from 1 February 2026 (DTS/85/2025)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/nuove-modalita-trasmissione-rcp-fi-eti"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-18-RO-05",
+      "datum": "2025-12-18",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Revision date for IA/IAIN",
+      "kurz": "implementation date from the eAF; artwork may follow the same date",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-18-12-2025-2/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-18-RO-06",
+      "datum": "2025-12-18",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New variation guideline from 15.01.2026",
+      "kurz": "use the new eAF and new category codes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-18-12-2025/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-17-IT-09",
+      "datum": "2025-12-17",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Clarification on sell-off for centrally authorised products updated (Determina 821/2018)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/chiarimenti-sulla-determinazione-aifa-n-821-2018"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-16-AT-14",
+      "datum": "2025-12-16",
+      "land": "AT",
+      "behoerde": "BASG",
+      "thema": "Authority update",
+      "titel": "L_Z186 on ADR wording, version 2",
+      "kurz": "Editorial changes only",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/fileadmin/redakteure/01_Formulare_Listen/Z/L_Z186_Guidance_for_the_national_implementation_of_reporting_of_adverse_reactions.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-15-IS-04",
+      "datum": "2025-12-15",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Reminder on the triangle",
+      "kurz": "all affected packs must be marked from 1 January 2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/s/lyfjastofnun/frett/aminning-um-merkingu-lyfja-med-raudum-varudarthrihyrning"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-12-NO-13",
+      "datum": "2025-12-12",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Political agreement on new EU pharmaceutical law",
+      "kurz": "electronic leaflets possible later – URL in NO-upcoming-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-12-NO-14",
+      "datum": "2025-12-12",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Consultation on legemiddelforskriften chapter 10 (pharmacovigilance, Reg. (EU) 2025/1466)",
+      "kurz": "no direct labelling effect seen",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/nyheter/horing-om-forslag-til-endringer-i-legemiddelforskriften-kapittel-10-legemiddelovervaking"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-10-BE-06",
+      "datum": "2025-12-10",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New Royal Decree on parallel import and distribution",
+      "kurz": "in force since 11.12.2025",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/new_royal_decree_on_parallel_distribution_and_parallel_import_of_medicinal_products_for_human"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-08-HR-07",
+      "datum": "2025-12-08",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Table of recommended translations updated",
+      "kurz": "use for SmPC, PL, patient card, labelling",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2025/Azurirana-tablica-preporucenih-prijevoda-strucnih-pojmova/3600"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-02-PT-06",
+      "datum": "2025-12-02",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 136/CD/100.20.200, new variation guideline",
+      "kurz": "new categories only from 15.01.2026, single IA refused",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10773025/Implementa%C3%A7%C3%A3o+das+novas+orienta%C3%A7%C3%B5es+para+altera%C3%A7%C3%B5es+aos+termos+da+AIM/547ed2e9-46b0-5bbd-236d-82e46e5f8848"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-12-01-EE-04",
+      "datum": "2025-12-01",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "eCTD EU M1 v3.1.1 / validation 8.2 mandatory for human medicines",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/variations"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-28-PL-03",
+      "datum": "2025-11-28",
+      "land": "PL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Post-authorisation changes and Commission guideline of 22.09.2025",
+      "kurz": "new classification from 15.01.2026; eAF + eCTD also for national MAs",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/attachment/ea8861af-4497-4484-a4fa-f98650f949d6"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-25-PT-07",
+      "datum": "2025-11-25",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 134/CD/100.20.200, eFI pilot extended to October 2027",
+      "kurz": "hospital packs without paper leaflet remain possible",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10773025/Prolongamento+projeto+piloto+eFI/6af6a25e-9a0d-3852-56cb-a445c3cba6b5"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-24-DK-07",
+      "datum": "2025-11-24",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Revised variations guideline for human medicines from 15 January 2026 (VEJ 10125)",
+      "kurz": "new classification codes, Word drafts mandatory",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2025/aendret-variationsvejledning-for-humane-laegemidler-gaeldende-fra-den-15-januar-2026/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-24-SI-04",
+      "datum": "2025-11-24",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Slovenian MedDRA translation available since 23.10.2025",
+      "kurz": "official Slovenian side-effect terms exist; effect on existing texts not stated",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2025/11/24/objava-slovenskega-prevoda-klasifikacije-meddra/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-19-FR-08",
+      "datum": "2025-11-19",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "e-notice pilot in pharmacies",
+      "kurz": "QR code on about 170 products",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/actualites/phase-pilote-de-la-e-notice-davantage-doutils-dinformation-pour-les-patients-et-les-professionnels-de-sante"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-05-CY-02",
+      "datum": "2025-11-05",
+      "land": "CY",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "KOEF board sets the annual fee for 2026",
+      "kurz": "EUR 3,250 less 50 %, plus VAT where applicable",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://koef.org.cy/wp-content/uploads/2025/11/Fee-announcement-in-EN-for-2026.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-05-HR-09",
+      "datum": "2025-11-05",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ZOL amended (NN 136/25)",
+      "kurz": "labelling articles unchanged; marketing notification now per pack type and size",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_11_136_2014.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-03-CZ-04",
+      "datum": "2025-11-03",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ePIL pilot for foreign-language batches",
+      "kurz": "runs until 31.12.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/cizojazycne-sarze/projekt-elektronicke-pribalove-informace-epil/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-01-CY-01",
+      "datum": "2025-11-01",
+      "land": "CY",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New price application service mandatory",
+      "kurz": "price applications must use the new version of the portal service",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.phs.moh.gov.cy/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-HR-08",
+      "datum": "2025-11",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Braille instruction v5",
+      "kurz": "current certificate form – URL in HR-braille-01",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-11-MT-04",
+      "datum": "2025-11",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GL-LI04/09 submission guideline",
+      "kurz": "CESP/eCTD only; mock-ups before launch to two mailboxes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=7903"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-24-PT-08",
+      "datum": "2025-10-24",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 124/CD/100.20.200, SMUH-ALTER functions for name change (A.2.b) and shelf life/storage (B.II.f)",
+      "kurz": "the implementation date entered triggers the name update in the INFARMED databases, so plan it with the artwork change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10773025/Altera%C3%A7%C3%A3o+%C3%A0s+funcionalidades+das+altera%C3%A7%C3%B5es+da+categoria+A.2.b%29%2C+B.II.f%29+e+B.III.1.a%29%C2%A0/e7fdc4ce-fd83-c064-ec82-9f0df6f90959"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-22-DK-06",
+      "datum": "2025-10-22",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Pilot extended to English plus other EU languages",
+      "kurz": "centrally authorised products only",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2025/pilotprojekt-med-engelsksprogede-laegemiddelpakninger-forenkler-sprogkrav/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-22-FI-07",
+      "datum": "2025-10-22",
+      "land": "FI",
+      "behoerde": "Nordic hospital packs",
+      "thema": "Authority update",
+      "titel": "English plus another EU language",
+      "kurz": "only centrally authorised products",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Nordic hospital packs",
+        "abschnitt": null,
+        "link": "https://fimea.fi/en/-/language-requirements-to-be-simplified-for-common-nordic-packages-for-hospital-products"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-22-NO-15",
+      "datum": "2025-10-22",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Nordic English packs may add other EU languages (CP)",
+      "kurz": "URL in NO-multi-country-packs-02",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-22-SE-03",
+      "datum": "2025-10-22",
+      "land": "SE",
+      "behoerde": "Pilot extended",
+      "thema": "Authority update",
+      "titel": "English plus other EU languages for centrally authorised pilot products",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Pilot extended",
+        "abschnitt": null,
+        "link": "https://www.lakemedelsverket.se/sv/nyheter/pilotprojekt-forenklar-sprakkraven"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-20-DE-10",
+      "datum": "2025-10-20",
+      "land": "DE",
+      "behoerde": "securPharm",
+      "thema": "Authority update",
+      "titel": "coding rules, version 10.09.2025",
+      "kurz": "No technical change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "securPharm",
+        "abschnitt": null,
+        "link": "https://www.securpharm.de/wp-content/uploads/2025/10/securPharm-Codierregeln-en-GB.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-17-IT-10",
+      "datum": "2025-10-17",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Request form for exemption from Italian/German labelling revised",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Richiesta_esenzione_traduzione_etichettatura_FI_17.12.2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-16-ES-09",
+      "datum": "2025-10-16",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Hospital project without paper leaflet consolidated (note MUH 20/2025)",
+      "kurz": "paper leaflet can be left out only for listed hospital presentations",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/informa/la-aemps-consolida-el-proyecto-para-eliminar-el-prospecto-en-papel-de-los-medicamentos-de-ambito-hospitalario"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-16-FR-09",
+      "datum": "2025-10-16",
+      "land": "FR",
+      "behoerde": "Pregnancy pictogram",
+      "thema": "Authority update",
+      "titel": "status of the re-evaluation",
+      "kurz": "2017 models remain",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Pregnancy pictogram",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/actualites/pictogramme-grossesse-sur-les-boites-de-medicaments-point-detape-sur-la-reevaluation-du-dispositif"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-15-SI-05",
+      "datum": "2025-10-15",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Guidance on the new EU classification guideline",
+      "kurz": "applies from 15.1.2026; for IA the implementation date counts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2025/10/15/usmeritve-glede-uporabe-novih-smernic-evropske-komisije-o-razvrstitvi-sprememb/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-13-SI-06",
+      "datum": "2025-10-13",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Web eAF recommended for non-CP variations",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2025/10/13/priporocilo-glede-uporabe-spletnih-elektronskih-obrazcev-eaf-za-vloge-za-spremembe-dovoljenja-za-promet-z-zdravili-za-uporabo-v-humani-medicini-ki-dovoljenja-za-promet-niso-pridobila-po-centralizir/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-09-SI-07",
+      "datum": "2025-10-09",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "National phase instruction V4.2",
+      "kurz": "current rules for translations and mock-ups – URL at top",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-08-HU-01",
+      "datum": "2025-10-08",
+      "land": "HU",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Declaration on indications protected by usage patent",
+      "kurz": "declaration stays compulsory for generics, template voluntary",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ogyi.gov.hu/latest_information_regarding_the_declaration_on_indications_protected_by_usage_patent_october_2025"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-08-PL-02",
+      "datum": "2025-10-08",
+      "land": "PL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GIF guide on verification of authenticity, new edition",
+      "kurz": "no national extension of the FMD scope",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gov.pl/attachment/635014e1-cf70-4312-b206-91d4b3c3e6d5"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-03-SE-02",
+      "datum": "2025-10-03",
+      "land": "SE",
+      "behoerde": "Guideline to HSLF-FS 2021",
+      "thema": "Authority update",
+      "titel": "96, labelling page (date shown on the page)",
+      "kurz": "use this version – Guideline – labelling",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Guideline to HSLF-FS 2021",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-01-LV-05",
+      "datum": "2025-10-01",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Web eAF strongly recommended for non-CP products",
+      "kurz": "use the PLM portal",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/strongly-recommended-use-web-based-human-variations-electronic-application-forms-eafs-non-caps"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-LU-05",
+      "datum": "2025-10",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "fee document V6",
+      "kurz": "No fee for 61 (3); new account holder name",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/politique-sante/ministere-sante/direction-sante/div-pharmacie-medicaments/fees-in-relation-to-marketing-authorizations-in-luxembourg-v6-102025-human.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-10-MT-03",
+      "datum": "2025-10",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GL-LI05/04 switch guideline",
+      "kurz": "mock-ups are part of a switch application",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=7916"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-30-ES-10",
+      "datum": "2025-09-30",
+      "land": "ES",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Update of the AEMPS Q&A on SmPC, labelling and leaflet",
+      "kurz": "check internal templates against it",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aemps.gob.es/industria-farmaceutica/etiquetado-y-prospectos/industria_etiquetado_preguntasrespuestas/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-30-IT-11",
+      "datum": "2025-09-30",
+      "land": "IT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Clarification on safety features with a table of which pack needs what",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/Chiarimenti_caratteristiche_sicurezza_imballaggio_medicinali_30.09.2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-29-EE-05",
+      "datum": "2025-09-29",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "web-based eAF strongly recommended for all non-CP variations",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/variations"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-29-LU-06",
+      "datum": "2025-09-29",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "EMA web-based eAF strongly recommended for MRP/DCP/NP variations",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains/autorisation-mise-sur-le-marche.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-26-LV-06",
+      "datum": "2025-09-26",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Revised variations framework",
+      "kurz": "new classification from 15.1.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/guidance-application-revised-variations-framework"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-25-CZ-03",
+      "datum": "2025-09-25",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "web-based eAF strongly recommended",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/wp-content/uploads/2026/09/11_Zmeny-v-registracich_shrnuti-prvniho-roku-se-Zmenovym-Narizenim-a-aktualni-informace-ke-Klasifikacnimu-pokynu-1.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-24-HR-10",
+      "datum": "2025-09-24",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New EU classification guideline announced",
+      "kurz": "applies from 15.1.2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2025/Europska-komisija-objavila-smjernicu-o-klasifikaciji-izmjena/3566"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-18-IE-05",
+      "datum": "2025-09-18",
+      "land": "IE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Guide to additional monitoring and side-effect reporting statements, v2",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0031-guide-to-additional-monitoring-requirements-and-statements-encouraging-reporting-of-adverse-reactions-v2.pdf?sfvrsn=21a325e6_9"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-10-SI-08",
+      "datum": "2025-09-10",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Labelling guideline V3.0, strength guideline V3.0, instruction for PL for the blind V1.1",
+      "kurz": "use the new versions (the latter two: format update only)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-09-01-CH-12",
+      "datum": "2025-09-01",
+      "land": "CH",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "WL Fristen v10.0",
+      "kurz": "current time limits for text review",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.swissmedic.ch/dam/jcr:c8383b92-ccef-4b3e-9d48-6e00c45f0833/zl000-00-014d-wlfristenzulassungsgesuch_de.4a1c4d12268340a9a5bae6ca61850f4c.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-08-29-RO-07",
+      "datum": "2025-08-29",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Registry opening hours from 01.09.2025",
+      "kurz": "relevant for paper submissions only",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-29-08-2025-2/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-08-29-SI-09",
+      "datum": "2025-08-29",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Procedure-numbering instruction V4.0",
+      "kurz": "applies from 1.9.2025, adds super-grouped IA variations (NP)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2025/08/29/revidirano-navodilo-za-dolocanje-stevilk-postopkov-3/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-08-19-LV-07",
+      "datum": "2025-08-19",
+      "land": "LV",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MA certificates published online since 16.8.2025",
+      "kurz": "download the current certificate after a variation",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/16-august-marketing-authorization-certificates-are-published-sam-website"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-30-NO-16",
+      "datum": "2025-07-30",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Variations without effect on Norwegian texts: implement within 6 months",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.dmp.no/en/approval-of-medicines/approval-and-follow-up-of-marketing-authorisation-ma/variations-regarding-marketing-authorisation/implementation-date-for-variations-that-do-not-affect-norwegian-product-information"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-22-NL-08",
+      "datum": "2025-07-22",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 5 Package leaflet, new version (July 2025)",
+      "kurz": "pictograms in the leaflet, new QR sentences, home administration",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/meb-5-package-leaflet-of-pharmaceutical-products"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-18-BE-07",
+      "datum": "2025-07-18",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Web-based variation form recommended",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/variations_for_human_medicines_applications_new_recommended_form"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-17-IT-12",
+      "datum": "2025-07-17",
+      "land": "IT",
+      "behoerde": "Determina DTS/56/2025",
+      "thema": "Authority update",
+      "titel": "how to add the Data Matrix text (QRD sections 17/18) and the tamper-evident device to the dossier",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Determina DTS/56/2025",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/documents/20142/1099847/All-1_alla_Determina_DTS-56-2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-09-EE-06",
+      "datum": "2025-07-09",
+      "land": "EE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "guideline on names updated",
+      "kurz": "limits on symbols, strength and abbreviations in names",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/ravimiameti-juhend-ravimite-nimede-valimiseks"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-09-IT-13",
+      "datum": "2025-07-09",
+      "land": "IT",
+      "behoerde": "Decree of 20 May 2025",
+      "thema": "Authority update",
+      "titel": "size and features of the carta-valori device (40 × 25 mm)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Decree of 20 May 2025",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2025/07/09/157/sg/pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-08-IS-03",
+      "datum": "2025-07-08",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Triangle now shown in Sérlyfjaskrá",
+      "kurz": "check there whether your product needs it",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/s/lyfjastofnun/frett/raudan-varudarthrihyrning-er-nu-ad-finna-vid-oll-lyf-i-serlyfjaskra-sem-vid-a"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-07-HR-11",
+      "datum": "2025-07-07",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Appendix V changed",
+      "kurz": "mobile app removed from ADR text; implement at next print",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2025/Obavijest-o-objavi-nove-verzije-Dodatka-V-QRD-predloska-i-nacinu-implementacije-u-informacijama-o-lijeku/3528"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-01-CZ-01",
+      "datum": "2025-07-01",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "REG-96 version 2 (mock-ups)",
+      "kurz": "new basis for pack design and mock-ups",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/wp-content/uploads/2025/06/REG-96_verze2.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-01-CZ-02",
+      "datum": "2025-07-01",
+      "land": "CZ",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "REG-29 version 5 (names)",
+      "kurz": "check before any name change",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://sukl.gov.cz/wp-content/uploads/2025/09/REG-29_version5.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-01-DK-05",
+      "datum": "2025-07-01",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "More substances added to the pilot list",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2025/flere-laegemidler-er-tilfoejet-paa-listen-over-laegemidler,-der-kan-indgaa-i-pilotprojektet-med-engelsksprogede,-faelles-nordiske-pakninger/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-01-NL-09",
+      "datum": "2025-07-01",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Planning tool for time slots mandatory",
+      "kurz": "for new applications, not for text changes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/latest/news/2025/05/01/planning-tool-for-requesting-time-slots-mandatory-from-1-july-2025"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-07-01-UK-11",
+      "datum": "2025-07-01",
+      "land": "UK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "\"UK Only\" must be printed; stickers no longer accepted",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://content.govdelivery.com/accounts/UKMHRA/bulletins/3d92efc"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-06-25-IE-06",
+      "datum": "2025-06-25",
+      "land": "IE",
+      "behoerde": "Guide to Parallel Imports, v17",
+      "thema": "Authority update",
+      "titel": "label content and over-labelling rules for PPA and dual packs",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Guide to Parallel Imports, v17",
+        "abschnitt": null,
+        "link": "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/aut-g0006-guide-to-parallel-imports-of-human-medicines-v17.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-06-18-IS-02",
+      "datum": "2025-06-18",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Rauður varúðarþríhyrningur á umbúðum lyfja",
+      "kurz": "list published; triangle to be printed or stickered, compliance by 1 January 2026",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://island.is/s/lyfjastofnun/frett/raudur-varudarthrihyrningur-a-umbudum-lyfja"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-06-12-RO-08",
+      "datum": "2025-06-12",
+      "land": "RO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Pharmacovigilance pages and instructions for educational materials updated",
+      "kurz": "check before the next submission",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-12-06-2025-2/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-06-03-IT-14",
+      "datum": "2025-06-03",
+      "land": "IT",
+      "behoerde": "Decree of 27 March 2025",
+      "thema": "Authority update",
+      "titel": "new doping labelling decree replaces that of 19 May 2005; leaflet sentences reworded",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Decree of 27 March 2025",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2025/06/03/126/sg/pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-06-01-LI-01",
+      "datum": "2025-06-01",
+      "land": "LI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Supplementary agreement CH–LI on new active substances (LGBl. 2025 Nr. 283)",
+      "kurz": "12-month delay for Swiss authorisations of new active substances continues",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2025283000"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-05-28-NL-10",
+      "datum": "2025-05-28",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 6 Labelling, new version (May 2025)",
+      "kurz": "replaces the 2021 version; chapter numbers changed",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/meb-6-labelling-of-pharmaceutical-products"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-05-28-PL-01",
+      "datum": "2025-05-28",
+      "land": "PL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Graphic sign for educational materials and DHPCs",
+      "kurz": "approved materials carry the hand sign – link under PL-symbols-educational",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-05-27-BE-08",
+      "datum": "2025-05-27",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Contact form for variation questions mandatory from 01.06.2025",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/new_contact_form_for_questions_on_variations_and_renewals_from_1_june_2025"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-05-LU-07",
+      "datum": "2025-05",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "packaging guideline version 1, replaces \"Guideline on BE/LU packages\"",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/espace-professionnel/domaines/dpm/guideline-on-lu-multilingual-multicountry-packaging-2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-05-MT-02",
+      "datum": "2025-05",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "GL-PL03.10 pharmacovigilance guidance",
+      "kurz": "ADR details not mandatory on joint/English packs",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/file.aspx?f=7409"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-18-FR-10",
+      "datum": "2025-04-18",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Submission rules for MA, variations, renewals",
+      "kurz": "CESP fields, Word annexes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2025/04/18/20250418-amm-modalites-de-soumission.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-17-NL-11",
+      "datum": "2025-04-17",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "MEB 21 Abbreviated indications, new version",
+      "kurz": "updated list for OTC fronts",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://english.cbg-meb.nl/documents/2023/01/01/meb-21-statement-of-abbreviated-indications-on-otc-medicinal-product-packaging"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-16-PT-09",
+      "datum": "2025-04-16",
+      "land": "PT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Circular 047/CD/100.20.200, national IB/II",
+      "kurz": "strict answer times, no extension",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10384820/Melhorias+ao+processo+de+altera%C3%A7%C3%B5es+nacionais+IB+e+II/c8a097c2-265a-5376-8605-6a4feb81b375"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-10-IT-15",
+      "datum": "2025-04-10",
+      "land": "IT",
+      "behoerde": "Decree of 6 March 2025",
+      "thema": "Authority update",
+      "titel": "Data Matrix content with AIC under AI (716)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Decree of 6 March 2025",
+        "abschnitt": null,
+        "link": "https://www.gazzettaufficiale.it/eli/gu/2025/04/10/84/sg/pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-04-FR-11",
+      "datum": "2025-04-04",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "National variation timelines",
+      "kurz": "silent approval IA/IB, silent refusal type II",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2025/04/04/20250404-amm-delais-modifications-amm-version-anglaise.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-04-01-DE-11",
+      "datum": "2025-04-01",
+      "land": "DE",
+      "behoerde": "IFA",
+      "thema": "Authority update",
+      "titel": "Code 39 specification V2.3",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "IFA",
+        "abschnitt": null,
+        "link": "https://www.ifaffm.de/mandanten/1/documents/04_ifa_coding_system/IFA_Info_Code_39_DE.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-27-NO-17",
+      "datum": "2025-03-27",
+      "land": "NO",
+      "behoerde": "Deadline page",
+      "thema": "Authority update",
+      "titel": "late implementation now called \"batch-specific exemption\"",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Deadline page",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-24-HR-12",
+      "datum": "2025-03-24",
+      "land": "HR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New fees from 1.4.2025",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.halmed.hr/Novosti-i-edukacije/Novosti/2025/Od-1-travnja-2025-godine-stupaju-na-snagu-izmjene-i-dopune-Cjenika-usluga-HALMED-a/3474"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-20-DK-04",
+      "datum": "2025-03-20",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "First common Nordic packages in English approved (Iqtopam, Mozobil)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/news/2025/first-common-nordic-packages-in-english-approved/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-19-FR-12",
+      "datum": "2025-03-19",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Guidance for parallel distributors",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2025/03/19/20250319-demande-dp-avis-aux-demandeurs-dp.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-07-IS-01",
+      "datum": "2025-03-07",
+      "land": "IS",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Regulation No. 237/2025 (4th amendment of Reg. 545/2018)",
+      "kurz": "rewrites the safety-feature exemptions in Art. 22(4)",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://adverts.stjornartidindi.is/B_nr_237_2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-03-06-FR-13",
+      "datum": "2025-03-06",
+      "land": "FR",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Notice to MA applicants (legal bases, 61(3), variations)",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://ansm.sante.fr/uploads/2025/03/06/20250306-amm-avis-demandeurs-mars-2025.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-02-12-NL-12",
+      "datum": "2025-02-12",
+      "land": "NL",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "One common set of more than 50 medicine pictograms",
+      "kurz": "standard set for packs and leaflets, only with caption",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.cbg-meb.nl/actueel/nieuws/2025/02/12/een-pictogrammenset-voor-begrijpelijkere-medicijninformatie"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-02-11-MT-01",
+      "datum": "2025-02-11",
+      "land": "MT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Brexit page updated",
+      "kurz": "UK administrative information off the pack by 31 December 2027",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://medicinesauthority.gov.mt/brexit?l=1"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-02-08-IT-16",
+      "datum": "2025-02-08",
+      "land": "IT",
+      "behoerde": "D.Lgs. 10/2025 in force",
+      "thema": "Authority update",
+      "titel": "start of the EU safety features in Italy from 9 February 2025",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "D.Lgs. 10/2025 in force",
+        "abschnitt": null,
+        "link": "https://www.aifa.gov.it/-/caratteristiche-sicurezza-imballaggio-medicinali"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-02-05-DK-03",
+      "datum": "2025-02-05",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "New substances can be proposed for the English-only pilot list",
+      "kurz": "MAHs apply with a form",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/da/nyheder/2025/ansoegning-om-tilfoejelse-af-ny-substans-paa-listen-over-laegemidler,-der-kan-indgaa-i-pilotprojektet-med-engelsksprogede,-faelles-nordiske-pakninger/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-02-03-NO-18",
+      "datum": "2025-02-03",
+      "land": "NO",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Safety-information logos page",
+      "kurz": "URL in NO-symbols-03",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-31-AT-15",
+      "datum": "2025-01-31",
+      "land": "AT",
+      "behoerde": "BASG (RMS news)",
+      "thema": "Authority update",
+      "titel": "amended Variation Regulation applies from 01.01.2025",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "BASG (RMS news)",
+        "abschnitt": null,
+        "link": "https://www.basg.gv.at/en/companies/marketing-authorisation-life-cycle/austria-as-rms/rms-news"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-22-DK-02",
+      "datum": "2025-01-22",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Pharmaceutical companies must ensure that the labelling on the medicine packages cannot disappear",
+      "kurz": "DKMA tests packs for rub-off of print",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/news/2025/pharmaceutical-companies-must-ensure-that-the-labelling-on-the-medicine-packages-cannot-disappear/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-16-DK-01",
+      "datum": "2025-01-16",
+      "land": "DK",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "EU one step closer to electronic product information",
+      "kurz": "EU-level ePI step; only the title was read",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://laegemiddelstyrelsen.dk/en/news/"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-14-BE-09",
+      "datum": "2025-01-14",
+      "land": "BE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Updated labelling guideline",
+      "kurz": "new text on names, greenhouse gases, narcotic codes, blisters and QR codes",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.famhp.be/en/news/updated_guidelines_for_the_labelling_and_packaging_of_medicinal_products_for_human_use_0"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-01-DE-12",
+      "datum": "2025-01-01",
+      "land": "DE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "F-gas label for inhalers applies without transition",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://bfarm.de/EN/Medicinal-products/Licensing/FollowUp-procedures/Variations/Variations/variations-hinweise-en.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-01-IE-07",
+      "datum": "2025-01-01",
+      "land": "IE",
+      "behoerde": "Windsor Framework applies",
+      "thema": "Authority update",
+      "titel": "no joint IE/UK outer packs; remove UK details by 31 December 2027",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Windsor Framework applies",
+        "abschnitt": null,
+        "link": "https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/post-licensing/windsor-framework"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-01-LT-01",
+      "datum": "2025-01-01",
+      "land": "LT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Order V-596 and the Law on Pharmacy, current consolidated versions",
+      "kurz": "basis of this file",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.301861/asr"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-01-LU-09",
+      "datum": "2025-01-01",
+      "land": "LU",
+      "behoerde": "EU",
+      "thema": "Authority update",
+      "titel": "amended Variation Regulation applies, with annual update, super-grouping and mandatory worksharing",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "EU",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/fr/espace-professionnel/departement-sante/pharmacies-et-medicaments/medicaments-humains/autorisation-mise-sur-le-marche.html"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-01-UK-12",
+      "datum": "2025-01-01",
+      "land": "UK",
+      "behoerde": "Windsor Framework starts",
+      "thema": "Authority update",
+      "titel": "UK-wide licences, \"UK Only\", no EU safety features",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Windsor Framework starts",
+        "abschnitt": null,
+        "link": "https://www.gov.uk/government/collections/mhra-windsor-framework"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-AT-16",
+      "datum": "2025-01",
+      "land": "AT",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "KennV and GebrauchsinfoV amended by BGBl",
+      "kurz": "II 10/2025. Veterinary rules removed; no new duty for human products seen",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005827"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-LU-08",
+      "datum": "2025-01",
+      "land": "LU",
+      "behoerde": "DPM",
+      "thema": "Authority update",
+      "titel": "fees must be paid before submission",
+      "kurz": "",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "DPM",
+        "abschnitt": null,
+        "link": "https://santesecu.public.lu/dam-assets/fr/politique-sante/ministere-sante/direction-sante/div-pharmacie-medicaments/fees-in-relation-to-marketing-authorizations-in-luxembourg-v6-102025-human.pdf"
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-01-SE-01",
+      "datum": "2025-01",
+      "land": "SE",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "Nordic English-only pilot started, runs to 2035",
+      "kurz": "English-only packs possible on application – Pack page",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
+    },
+    {
+      "id": "2025-SI-10",
+      "datum": "2025",
+      "land": "SI",
+      "behoerde": "",
+      "thema": "Authority update",
+      "titel": "ZZdr-2B (UL 24/2025)",
+      "kurz": "Art. 87 reworded, new labelling rules announced – URL at top",
+      "herkunft": "authority_notice",
+      "inkrafttreten": null,
+      "uebergangsfrist": null,
+      "quelle": {
+        "dokument": "Authority website",
+        "abschnitt": null,
+        "link": null
+      },
+      "lexikon_ids": []
     }
   ]
 }

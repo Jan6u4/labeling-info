@@ -1,0 +1,1255 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "SI",
+    "name": "Slowenien",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/SI.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "SI-authority-01",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is JAZMP (Javna agencija Republike Slovenije za zdravila in medicinske pripomočke). Legal basis: ZZdr-2 Art. 87 (labelling and PL, new wording by ZZdr-2B), Art. 88 (safety feature), Art. 67 (old stock), and the Pravilnik.",
+      "details": "JAZMP states that its guidelines are recommendations, not legally binding. The Pravilnik stays in use until a new one is issued (ZZdr-2B Art. 47, #page=28); see SI-upcoming-01.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZZdr-2 Art. 67, 87, 88; ZZdr-2B Art. 46–47; JAZMP guidelines page",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/humana-zdravila/informacije-s-podrocja-regulative/dovoljenje-za-promet-z-zdravilom/navodila-jazmp-in-obvestila-za-imetnike/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Slovenian; other European languages allowed",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack (or immediate pack if there is no outer pack) in Slovenian. Further languages are allowed: EU languages and other European languages and scripts. On such a pack only the MAH details may differ between the countries.",
+      "details": "ZZdr-2 Art. 87(4) requires that the Slovenian text stays legible. INN is in Slovenian or Latin; on multilingual packs JAZMP may exceptionally allow the English INN. The immediate pack inside an outer pack normally carries all Art. 4 data except the safety feature (Art. 11).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4(1), 4(2), 11; ZZdr-2 Art. 87(4)",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-languages-02",
+      "thema": "Languages",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Small immediate packs and blisters in one EU language",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Small immediate packs (e.g. up to 10 ml, tubes up to 10 g): name and route, method of use, expiry, batch, content; normally also the MAH or its logo. Blisters/strips: name, MAH or logo, expiry, batch. The text may be in one EU language in Latin script if these data can be read unambiguously; other European languages may be added.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 12, 13",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf#page=40"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-languages-03",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "PL in Slovenian; same content in other languages allowed",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PL in Slovenian and in line with the SmPC (Art. 21(1)); identical content may be added in other EU or European languages (Art. 28(1)).",
+      "details": "One PL per strength and form as a rule. A combined PL needs the same indications, route and safety text; for non-prescription products always a separate PL per strength and form (Art. 28(3)–(4)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 21, 28",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-languages-04",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign pack with Slovenian sticker",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "JAZMP may allow a pack in one EU language (Latin script) with a Slovenian sticker plus Slovenian PL if annual use does not exceed 3,000 packs or EUR 40,000 turnover; above that only if no other product with the same substance, form and strength can cover the need. The name must be the same as in Slovenia.",
+      "details": "Application every calendar year on form Obr. 560-04; for the next year possible after 15 October. The sticker also needs name, active substance, warnings, storage, in-use shelf life, MAH, legal status; plus excipients, expiry, batch, precaution marks, Braille and identification code where the original pack does not show them. Application of sticker and PL only by a manufacturing-authorisation holder.",
+      "textvorgabe": "sticker includes \"Pred uporabo preberite priloženo navodilo!\" (read the enclosed leaflet before use) and \"Zdravilo shranjujte nedosegljivo otrokom!\" (keep out of the reach of children)",
+      "symbol": "precaution marks on the sticker if not on the original pack",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 14; JAZMP \"Drugačno označevanje zdravil\"",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/humana-zdravila/informacije-s-podrocja-regulative/drugacno-oznacevanje-zdravil/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-languages-05",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign pack without sticker (H, ZZ, orphans)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "For H or ZZ products administered by professionals JAZMP may allow labelling (and PL, Art. 27) in one EU language in Latin script if no other suitable product is on the market. Orphan medicines may be labelled in one EU language if EMA agrees; notify JAZMP before marketing. The MAH must supply the Slovenian PL to the user or refer in writing to the official website; orphan medicines dispensed in pharmacies need a printed Slovenian PL on dispensing.",
+      "details": "Annual application, form Obr. 561-04.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 16, 27; JAZMP page as SI-languages-04",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-legalstatus-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Full sentence for the supply status",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Full text is mandatory for all procedures (Pravilnik Art. 6(1)(2), 6(2)); an abbreviation may be added but never stands alone. Section 14 of the Slovenian labelling text. Also stated in the PL (Art. 22).",
+      "details": "",
+      "textvorgabe": "- Rp: \"Predpisovanje in izdaja zdravila je le na recept.\" (prescription only) - Rp/Spec: \"Predpisovanje in izdaja zdravila je le na recept zdravnika specialista ustreznega področja medicine ali od njega pooblaščenega zdravnika.\" (prescription of a relevant specialist or a doctor authorised by them) - H: \"Predpisovanje in izdaja zdravila je le na recept, zdravilo pa se uporablja samo v bolnišnicah.\" (prescription, used only in hospitals) - H/Rp: the H sentence plus \"Izjemoma se lahko uporablja pri nadaljevanju zdravljenja na domu ob odpustu iz bolnišnice in nadaljnjem zdravljenju.\" (exceptionally to continue treatment at home after discharge) - ZZ: \"Predpisovanje in izdaja zdravila je le na recept, zdravilo pa se uporablja samo v javnih zdravstvenih zavodih ter pri pravnih in fizičnih osebah, ki opravljajo zdravstveno dejavnost.\" (used only in public health institutions and by healthcare providers) - BRp: \"Izdaja zdravila je brez recepta v lekarnah.\" (without prescription in pharmacies) or \"Izdaja zdravila je brez recepta v lekarnah in specializiranih prodajalnah.\" (in pharmacies and specialised shops) - Only if space is short: \"Predpisovanje in izdaja zdravila je le na recept s posebnim režimom – H.\" (special regime; likewise H/Rp, Rp/Spec, ZZ)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP-Navodilo Sec. 3.1.5, , ; JAZMP form for CP products (same sentences in SI/EN)",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/obrazci/SRZH/Obrazec_bluebox.dotx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "CP products: apply for the blue-box data before launch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Before marketing a centrally authorised product in Slovenia the MAH applies to JAZMP to confirm the blue-box data: cover letter + form \"Obrazec_bluebox\". JAZMP decides within 30 days of a complete application.",
+      "details": "The form asks for national identifier and code, supply status, precaution marks, blood/plasma origin and gene-technology data. Plan this before artwork release.",
+      "textvorgabe": null,
+      "symbol": "the applicant proposes the precaution marks in the form",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 7; form URL as SI-bluebox-legalstatus-01",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-id-number-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MA number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MA number on the outer pack (Art. 4(1)(13)). In mock-ups for new MAs and new pack sizes JAZMP uses the placeholder H/YY/XXXX/ZZZ; the correct entry for other procedures is in the table of the guideline.",
+      "details": "The MA is granted per pack size (National phase p. 2).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4; JAZMP-Navodilo Sec. 3.1.6",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-id-number-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Machine-readable code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "FMD products: Data Matrix (see SI-safety-features-01). Products without safety features still need a 1D or 2D identification code with a 13-digit GTIN (Pravilnik Art. 6(1)(3), 35(2)). The MAH provides the GTIN.",
+      "details": "An additional EAN code beside the Data Matrix was accepted only for batches released until 31.3.2023; a later date needs a reasoned request to safety.features@jazmp.si. Removing the EAN code needs no separate application; submit the new mock-up with the next PI change.",
+      "textvorgabe": null,
+      "symbol": "EAN-13 or 2D code per ISO",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 6, 35; FMD Q&A, question 15,  ; CMDh/258/2012 Rev. 28, October 2026, p. 58 (EAN required on products without safety features)",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-localrep-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: MAH name and address \"and, if necessary, the name of the representative appointed by the MAH\" (Art. 4(1)(12)). PL: the representative if appropriate (Art. 21(1)(6)). No obligation to appoint or print a local representative was found.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4, 21",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-price-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price and reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Price and reimbursement conditions are not required and should not be present on the labelling.",
+      "details": "Not among the required data in the Pravilnik or the JAZMP-Navodilo either.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 56 (quellen/www.hma.eu/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=56"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Blood/plasma origin, gene technology",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Blue box states the geographic origin of blood or plasma, a statement for solely Slovenian origin, and active substances made by gene technology together with the modified organism or cell line (Art. 6(1)(4)–(6)).",
+      "details": "",
+      "textvorgabe": "\"Odobrene države izvora plazme: <navedba držav>.\" (approved countries of plasma origin) ; \"To zdravilo je pripravljeno le iz plazme, zbrane v Republiki Sloveniji.\" (made only from plasma collected in Slovenia)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 6; JAZMP-Navodilo Sec. 3.3",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-other-03",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Space for dose and pharmacy label",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Space to write the prescribed dosage is mandatory (Art. 4(1)(5)). JAZMP recommends a free area of at least 5 × 3 cm for the pharmacy label; not for H and ZZ.",
+      "details": "",
+      "textvorgabe": "\"Prostor za lekarniško signaturo\" (space for the pharmacy label; recommended)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4; JAZMP-Navodilo Sec. 3.5",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-other-04",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Cytostatics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "\"CITOSTATIK\" in capitals, in a contrasting colour and/or bold.",
+      "details": "",
+      "textvorgabe": "\"CITOSTATIK\" (cytostatic; \"CITOSTATIČNO\" or \"CITOTOKSIČNO\" also accepted)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP-Navodilo Sec. 3.4.1",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodilo%20za%20ozna%C4%8Devanje_V3.0_september%202025.pdf#page=12"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-bluebox-other-05",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Standard warnings and samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Two warnings are always required on the outer pack. Samples carry an extra statement.",
+      "details": "",
+      "textvorgabe": "\"Pred uporabo preberite priloženo navodilo!\" (read the enclosed leaflet before use) ; \"Zdravilo shranjujte nedosegljivo otrokom!\" (keep out of the reach of children) ; samples: \"Ni za prodajo\" (not for sale) ; demonstration samples: \"Vzorec brez učinkovine\" (sample without active substance)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4(1)(5)–(6), Art. 17",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Precaution marks: driving triangles, § and !",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "JAZMP assigns the marks when granting the MA (Art. 10). They are mandatory where assigned, for CP products as well.",
+      "details": "No colour code, millimetre size or image file is given by JAZMP.",
+      "textvorgabe": null,
+      "symbol": "- empty triangle Δ in the text colour = relative ban on driving (\"trigonik – relativna prepoved upravljanja vozil\") - filled red triangle ▲ = absolute ban on driving (\"trigonik – absolutna prepoved upravljanja vozil\") - \"§\" in the text colour = dispensed on a special medical prescription - \"!\" in the text colour = limited quantity per dispensing - Size: at least half the size of the product name. Position: beside name, strength and form on every side showing the name, or in the blue box; may be left out on side faces if legibility suffers. In the text file: section 7.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 10; JAZMP-Navodilo Sec. 3.3.1, ; National phase V4.2",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Black inverted triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products under additional monitoring: filled black triangle pointing down at the start of the PL, followed by the sentence and the standard explanation.",
+      "details": "No outer-pack rule found.",
+      "textvorgabe": "\"Za to zdravilo se izvaja dodatno spremljanje varnosti.\" (this medicine is subject to additional monitoring)",
+      "symbol": "black inverted triangle",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 21(2)",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-symbols-03",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Optional graphics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Additional data, symbols or marks are allowed if they match the SmPC and are not promotional (Art. 20, 30). JAZMP: only the pharmaceutical form may be shown as a photo; fruit pictures for flavour are generally not accepted; pictures of children only for exclusively paediatric products.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 20, 30; JAZMP-Navodilo",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD: GTIN, no national number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Data Matrix with PC and SN printed beside it; the abbreviations \"PC\" and \"SN\" are required. The national number (NN) is not needed on a Slovenian pack; on shared packs it may be shown for other countries.",
+      "details": "The MAH uses its own GTIN for MAs granted since 9.2.2019; older products may keep the NTIN (3837000nnnnnC) assigned by JAZMP. Report product codes to safety.features@jazmp.si. A change of the general appearance caused by the features goes under Art. 33. Foreign packs (with or without sticker) need safety features and upload to the Slovenian repository SiMVS. NMVO: Zavod za preverjanje avtentičnosti zdravil (ZAPAZ).",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix; position free; UI data not inside a QR code",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "FMD Q&A, questions 1–20,  to ; JAZMP safety-features page ; ZZdr-2 Art. 88",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/humana-zdravila/zascitni-elementi/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Braille with confirmation of the Slovenian blind association",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name in Braille on the pack; strength too if several strengths exist. Exempt: clinical-trial products and H or ZZ products administered by professionals. For NP/MRP/DCP the MAH submits a written confirmation of an organisation for the blind on JAZMP's form.",
+      "details": "Multilingual packs: Braille in all languages concerned, unless identical (e.g. invented name and strength). Up to 10 ml: contracted Braille or a label is allowed. Confirmation: ZDSSS (Zveza društev slepih in slabovidnih Slovenije). Introducing Braille only: tacit approval after 30 days (Art. 32(5)).",
+      "textvorgabe": null,
+      "symbol": "normally \"Marburg medium\"",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 19, 32, ; National phase V4.2, ; JAZMP-Navodilo",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf#page=42"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "JAZMP approves colour mock-ups before launch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Colour mock-ups must be approved before the product comes to market. One per pack size. MRP/DCP: submit after JAZMP has accepted the Slovenian text.",
+      "details": "The mock-up is a 2D copy and need not be 1:1, but the dimensions must be stated. If the MA was issued without mock-ups, the product may not be marketed until they are approved. Further pack sizes: notification without fee. CP products: only the blue-box data go to JAZMP (SI-bluebox-other-01).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP-Navodilo, , ; National phase V4.2",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodilo%20za%20ozna%C4%8Devanje_V3.0_september%202025.pdf#page=3"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-mockups-02",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Design rules",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Minimum 7 pt. Within name, strength and form JAZMP recommends a ratio of at most 2:1 between the largest and smallest characters. \"mikrogrami\" in full (\"mcg\" not allowed). \"koncentrat\" in bold. Batch and expiry terms must be the same pair on outer and inner packs and match the PL.",
+      "details": "No italics or underlining recommended. Parenterals in mg/ml also state the total amount per total volume. Unit-dose blister: every unit carries all data. Codes for other countries (e.g. India, US) are not shown on JAZMP mock-ups. Strength: avoid decimal commas (250 mikrogramov instead of 0,25 mg); combinations with \"/\" – JAZMP strength guideline V3.0. Name: JAZMP naming guideline V3.0 (18.6.2026).",
+      "textvorgabe": "\"Uporabno do\" / \"Številka serije\" or \"EXP\" / \"Lot\" (expiry / batch)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP-Navodilo,  to ; strength guideline V3.0, 10.9.2025,  ; naming guideline",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodilo_izra%C5%BEanje%20jakosti_V3.0_september%202025.pdf"
+      },
+      "weitere_links": [
+        "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodilo%20-%20Poimenovanje%20zdravil_V3.0_18.6.2026.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Text changes without SmPC change (= Art. 61(3)): 90 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Notify JAZMP: cover letter with explanation, proposed text with marked changes and clean version. May be implemented if JAZMP does not object within 90 days of the complete application.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 32",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf#page=44"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Pure artwork changes: 30 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Every change of the general appearance of the colour mock-up is notified: cover letter, last approved mock-up, proposed mock-up. Tacit approval after 30 days. Introducing Braille only: also 30 days.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 32(5), 33",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf#page=44"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changing precaution marks or supply status (\"posebne oznake\"): 60 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Application with cover letter, expert justification and updated packaging (marked and clean). JAZMP decides within 60 days; it can also act on its own initiative. The route also covers CP products.",
+      "details": "\"Posebne oznake\" (special marks) is not defined in the articles read; the reading as blue-box marks is an interpretation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 34",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Type IA / IB / II",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Submission through CESP is mandatory (MRP/DCP); web eAF on the PLM portal strongly recommended, also for NP. Classification Guideline C/2025/5045 for submissions from 15.1.2026. No extra national requirements for worksharing or super-grouping.",
+      "details": "Implementation is binding as stated in the eAF: \"ob odobritvi\" (on approval) = immediately; \"v 6 mesecih\" = within 6 months (Q4.6). For IA changes of the PI, revision date = date of internal approval of the new text for the next packaging run (Q1.9). PSUSA wording submitted as IAIN must be identical, otherwise resubmit as IB (Q1.7). EMA integrity stamp on the eAF suffices; no extra signature (Q4.8).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Variations Q&A V1.2; CMDh contact points (CMDh/245/2011 Rev. 164, Slovenia), reached from",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/human-medicines/cmdh/contact-points.html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Translations after MRP/DCP: 7 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Slovenian SmPC, PL and labelling within 7 days after the end of the procedure to mrp_dcp@jazmp.si. If no launch is planned, tell JAZMP within 10 days; the MA is then issued with the English texts, and the translations follow by national notification (assessment up to 3 months).",
+      "details": "JAZMP may reject the whole set for poor quality, e.g. machine translation.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "National phase V4.2,  to",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/obvestila_za_imetnike/National%20phase_in_SI_instruction_V4.2_oktober%202025.pdf#page=1"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-06",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Old packs may be sold until expiry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products made, brought in or imported before the variation was notified or approved may stay on the market until their expiry date, unless JAZMP decides otherwise for public health reasons. After expiry or voluntary end of the MA: until expiry of the product, at most 18 months, on request received at least two months before the MA ends.",
+      "details": "The cut-off is production before notification/approval, while the eAF date governs implementation in production (SI-text-changes-04).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZZdr-2 Art. 67,  of the gazette PDF; ZZdr-2B contains no amendment of Art. 67",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014017.pdf#page=126"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-text-changes-07",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees follow the JAZMP tariff. An invoice is sent after receipt; do not pay in advance. Super-grouping of IA: fee per MA included.",
+      "details": "Amounts not extracted.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP fees page ; CMDh contact points (as above); Variations Q&A, Q1.11",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/humana-zdravila/pristojbine-in-takse/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "PL content and user testing",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Order of contents per Art. 21. The PL must reflect consultation with target patient groups; the test may be done in any EU state. PL in or attached to the pack. Data for professionals may be added as a tear-off part or cut-off section.",
+      "details": "",
+      "textvorgabe": "tear-off part starts with \"Naslednje informacije so namenjene samo zdravstvenim delavcem:\" (the following information is intended for healthcare professionals only)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 21, 24, 26",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "PL for blind and partially sighted patients: 7 working days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH provides the last approved PL on request through the pharmacy in the requested format (Braille, audio, large print, electronic). Confirm receipt by the next working day; deliver within 7 working days.",
+      "details": "Large print: 22 pt bold. Costs are borne by the MAH under an agreement with ZDSSS and the pharmacy.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 29; JAZMP instruction V1.1, 10.9.2025,  to",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodila_za_zagotavlajnje_navodil_za_slepe_V1.1_september%202025.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-leaflet-03",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "QR codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "QR code (or NFC) allowed on pack and PL for Rx and OTC, only for content approved by JAZMP or EMA. It does not replace the printed PL. The URL must be printed beside the code.",
+      "details": "Content: SmPC, PL, labelling, risk-minimisation material, instruction videos (Slovenian dubbing or subtitles). No link to the MAH's general website. Introduce by notification or within a type IB/II. Several QR codes on multilingual packs are not recommended; use one landing page.",
+      "textvorgabe": "PL: \"Zadnje odobrene informacije […] o tem zdravilu so na voljo s skeniranjem kode QR […] s pametnim telefonom/mobilno napravo. Enake informacije so na voljo tudi na <povezavi [dodati URL]>\" (latest approved information is available by scanning the QR code with a smartphone, also at this URL; [...] = variable parts of the template)",
+      "symbol": "QR code; on small or multilingual packs preferably on the inner flap",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "JAZMP QR instruction V1.0, 28.7.2023,  to  ; Pravilnik Art. 20, 30",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/fileadmin/datoteke/dokumenti/SRZH/Navodilo_QR%20kode_28.7.2023.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Shared packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed (SI-languages-01). All Slovenian items still apply: full supply-status sentence, precaution marks, warnings, Braille in all languages concerned.",
+      "details": "NN of the other country may be shown. JAZMP names no usual partner countries.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4(2), 19(8), 28(1); FMD Q&A",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-otc-01",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Short instructions for use and dosage on the outer pack (Art. 4(1)(14)); one of the two BRp sentences; separate PL per strength and form (Art. 28(4)).",
+      "details": "",
+      "textvorgabe": "see SI-bluebox-legalstatus-01",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Pravilnik Art. 4, 28; JAZMP-Navodilo",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014057.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V entry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National reporting details from QRD Appendix V in SmPC 4.8 and PL section 4.",
+      "details": "",
+      "textvorgabe": "\"Javna agencija Republike Slovenije za zdravila in medicinske pripomočke / Sektor za farmakovigilanco / Nacionalni center za farmakovigilanco / Slovenčeva ulica 22 / SI-1000 Ljubljana / Tel: +386 (0)8 2000 500 / Faks: +386 (0)8 2000 510 / e-pošta: h-farmakovigilanca@jazmp.si / spletna stran: www.jazmp.si\" (JAZMP, pharmacovigilance sector, national centre, address, phone, fax, e-mail, website)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EMA QRD Appendix V ; Pravilnik Art. 21(3)",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-other-01",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Inhalers with fluorinated gases",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Pressurised inhalers with fluorinated greenhouse gases must have been labelled under Reg. (EU) 2024/2174 by 1.1.2025. Include the agreed text in labelling and PL with a running variation, otherwise by Art. 32 notification; add mock-ups if a Slovenian pack is marketed.",
+      "details": "",
+      "textvorgabe": "text on EMA's website (not copied here)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP notice 2.10.2024",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/2024/10/02/nove-zahteve-za-oznacevanje-zdravil-v-odmernih-inhalatorjih-pod-tlakom-ki-vsebujejo-fluorirane-toplogredne-pline/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-other-02",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Parallel import and distribution",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Parallel import: changes to SmPC/PL within 60 days after the change in the source country or in the Slovenian reference product; packaging changes at least 90 days before implementation. Parallel distribution: notify JAZMP before start, with Slovenian labelling, national identifier, supply status and precaution marks.",
+      "details": "Pravilnik UL 26/2018 not read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "JAZMP page",
+        "abschnitt": null,
+        "link": "https://www.jazmp.si/humana-zdravila/informacije-s-podrocja-regulative/paralelni-uvoz-in-distribucija-zdravil/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "SI-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "New labelling Pravilnik due",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "ZZdr-2B obliges the minister to issue new rules under Art. 87(7) (labelling and PL) within six months of its entry into force. Until then Pravilnik 57/2014 applies.",
+      "details": "No new Pravilnik was found; JAZMP's guidelines of 2025–2026 still refer to UL 57/2014. Monitor.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZZdr-2B Art. 46(2), 47",
+        "abschnitt": null,
+        "link": "https://pisrs.si/api/uradni-list/objava/u2014017.pdf#page=28"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

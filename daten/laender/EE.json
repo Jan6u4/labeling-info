@@ -1,0 +1,1010 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "EE",
+    "name": "Estland",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Baltics"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/EE.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "EE-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is Ravimiamet (State Agency of Medicines, Nooruse 1, Tartu). Labelling and leaflet content is laid down in Reg. 28, § 4(8)–(16). No separate labelling regulation was found; the regulation title given in an earlier version of this file was wrong. RavS contains the language rule, the misleading-design rule, safety features and exemptions.",
+      "details": "RavS § 10: a medicine is defective if packaging, labelling or leaflet do not meet requirements. Reg. 28 consolidated text in force since 17.02.2024 (RT I, 14.02.2024, 5), marked as currently valid. RavS consolidated text valid 01.10.2026–31.12.2026 (RT I, 11.07.2026, 37).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4 ; RavS §§ 10, 13, 64",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-languages",
+      "thema": "Languages",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Estonian language; foreign-language packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC, PL and labelling must be in Estonian (Reg. 28 § 4(1)); the medicine must be marketed and dispensed in Estonian-language packaging (RavS § 13(4)). Additional official EU languages are allowed if the information is the same in all languages.",
+      "details": "Exemption (RavS § 64(3¹)): Ravimiamet may allow omission of some particulars, or packs and leaflets in the language of another EEA state, if the product is not marketed directly to patients, or if products with the same active substance, strength, form and pack size are not marketed in Estonia and uninterrupted supply matters for human health.",
+      "textvorgabe": "– (legal text: \"Ravimi turustamisel ja väljastamisel peab ravim olema eestikeelses pakendis ning ravimiga peab kaasas olema eestikeelne teave selle koostise, toimeainete sisalduse ning kasutamise ja säilitamise kohta\")",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RavS §§ 13(4), 64(3¹) ; Reg. 28 § 4(1) ; Ravimiamet \"Pakendimärgistus ja Balti protseduur\"",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html",
+        "https://www.ravimiamet.ee/ravimid-ja-ohutus/muugiload/pakendimargistus-ja-balti-protseduur"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-languages-foreign-pack",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "How to apply for a foreign-language pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Signed application of the MAH (or holder of a power of attorney) plus the mock-up of the foreign outer pack by e-mail to documentation@ravimiamet.ee. State pack language, reason, and quantity or period; list differences from the approved Estonian labelling. Permanent permission is possible.",
+      "details": "Ravimiamet has 30 days. Products reaching patients directly normally need an Estonian leaflet added to each pack (at a site in the dossier or, by agreement, at another holder of a manufacturing licence). Hospital products: paper leaflet, or electronic information to the hospital pharmacies/institutions with the current Estonian PIL and the link to the register. Over-stickering is accepted on the same conditions; for CP products only at a site in the dossier and agreed with EMA. Packs imported while the permission was valid may be sold until used up. Not available for parallel-import authorisations. The web page names \"same active substance and strength\" as condition; the Act is stricter (also form and pack size).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ravimiamet \"Exemptions to the labelling and package leaflet obligations in Estonia\" ; MAH information day slides 19.11.2024, pp. 4–8",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/exemptions-labelling-and-package-leaflet-obligations-estonia"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/sites/default/files/documents/2024-11/8_V%C3%B5%C3%B5rkeelse%20pakendim%C3%A4rgistusega%20ravimite%20turustamise%20taotlemisest.pdf#page=4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Particulars on the outer pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. 28 § 4(11) lists the outer-pack particulars (inner pack if there is no outer pack). National points: active substance names in Estonian or Latin if the product has up to three active substances; expiry as month and year in the form kk/aaaa (mm/yyyy); OTC: indication and instructions for use; conditions of supply.",
+      "details": "All excipients for injectable, topical and eye products; excipients of Annex 6 of Reg. 28 must be named.",
+      "textvorgabe": "– (legal text: \"selgelt väljendatud kõlblikkusaeg (kuu ja aasta, kujul kk/aaaa)\" = clearly expressed expiry date, month and year; pack sentences come from the QRD template)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(11), (16)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Conditions of supply",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack must state the conditions of supply.",
+      "details": "The CMDh blue box document lists no specific requirements for Estonia, so no extra blue-box wording is needed beyond Reg. 28.",
+      "textvorgabe": "The regulation names the categories \"retseptiravim\" (prescription medicine) and \"käsimüügiravim\" (OTC medicine): \"ravimi väljastamistingimused (retseptiravim/käsimüügiravim)\". It does not prescribe a full sentence.",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(11) point 15",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MA number yes, pack code no",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MA number is mandatory on the outer pack. The Estonian pack code (pakendikood, six digits plus check digit), given per pack size by the Register of Medicinal Products, is not printed on the pack.",
+      "details": "Use of the pack code is mandatory for MAHs in data exchange (RavS § 80). Ravimiamet: pack codes stay in databases; they are neither part of the safety features nor printed.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(11) point 12 ; RavS § 80 ; Ravimiamet \"Turvaelemendid\" ; Regulation No 38 of 20.05.2016 §§ 2–3 (version valid until 30.09.2018; later version not read)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html",
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html",
+        "https://www.ravimiamet.ee/ravimid-ja-ohutus/ravimi-kaitlemine/turvaelemendid",
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/125052016003/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL must give name and address of the MAH's representative in Estonia where applicable. The representative is not in the outer-pack list.",
+      "details": "Change of representative details needs no variation; see EE-text-changes-minor.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(8) point 5 and § 4(11)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-bluebox",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "price / EE-bluebox-reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Neither price nor reimbursement status is listed among the outer-pack particulars; no requirement found. No reimbursement number is required in the Data Matrix.",
+      "details": "Finding rests on the absence of such an item in the texts read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(11) ; Ravimiamet \"Turvaelemendid\"",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html",
+        "https://www.ravimiamet.ee/ravimid-ja-ohutus/ravimi-kaitlemine/turvaelemendid"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-other-inner",
+      "thema": "Other",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Small immediate packs and blisters",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Small immediate pack: name + strength + form (and active substances if up to three), route and if needed method, expiry kk/aaaa, batch, contents. Blister/strip: name + strength + form (and active substances if up to three), expiry kk/aaaa, batch, name and seat of the MAH.",
+      "details": "For blisters the Estonian text reads \"nimi või ärinimi ja elu- või asukoht\" (name and residence/seat). The Common Baltic Package Guidance asks for the MAH name only. Clarify with labelling@ravimiamet.ee if space is short.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(13), (14) ; Common Baltic Package Guidance 2015",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://www.ravimiamet.ee/sites/default/files/documents/2022-03/annex_bp.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols and additional warnings",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No nationally mandatory pictogram (driving, pregnancy, narcotics, recycling) was found in RavS or Reg. 28. Symbols and pictograms that explain the particulars are allowed if in line with the SmPC and not promotional. Ravimiamet may demand an additional warning marking.",
+      "details": "The narcotics act was not checked for pack marking.",
+      "textvorgabe": "\"Käesoleva ravimi suhtes kohaldatakse täiendavat järelevalvet\" (this medicine is subject to additional monitoring; in SmPC and PL, after the black symbol and followed by the standard sentence)",
+      "symbol": "black symbol as in Implementing Reg. (EU) 198/2013; no national design rule",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 16 – (no specific national requirements for labelling or leaflet, NP/MRP/DCP) ; Reg. 28 § 4(9¹), (11¹) ; RavS § 13(5)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=16"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html",
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-other-design",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Name and design must not mislead",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Product name and pack design must not mislead about composition and general effects and must distinguish the product from others. Strength and form should not be part of the name; symbols such as ®, ™, + are not recommended in the name.",
+      "details": "INN in a product name must be in Estonian, Latin or English; several strengths are separated by a slash.",
+      "textvorgabe": "– (legal text § 13(5): \"Ravimi nimetus ja pakendi kujundus ei tohi koostist ja üldisi toimeid silmas pidades olla eksitav\")",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RavS § 13(5) ; Ravimiamet \"Juhend ravimite nimede valimiseks\" (updated 09.07.2025)",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/ravimiameti-juhend-ravimite-nimede-valimiseks"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Safety features only on the products in scope of Reg. (EU) 2016/161; Estonia does not extend the unique identifier and requires no national number in the Data Matrix. A tamper-evident device on OTC is allowed if the MAH confirms it is needed for patient safety; Ravimiamet may also demand one (RavS, provision (5¹) on granting the MA).",
+      "details": "National system: EtMVS, run by Ravimite Ehtsuse Kontrolli Sihtasutus (REKS, www.reks.ee). The template line \"NN\" exists, but Ravimiamet states that no national number is needed. For Baltic packs check the needs of LV and LT.",
+      "textvorgabe": "labelling item 17: \"Lisatud on 2D-vöötkood, mis sisaldab ainulaadset identifikaatorit.\" (2D barcode carrying the unique identifier included)",
+      "symbol": "2D Data Matrix; an extra linear bar code, or a 2D code on packs without unique identifier, is allowed if legibility and labelling rules are kept",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ravimiamet \"Turvaelemendid\" ; RavS",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/ravimid-ja-ohutus/ravimi-kaitlemine/turvaelemendid"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EE-braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and strength in Braille, Latin alphabet. If only one strength is marketed, the name alone is enough. Exempt: radiopharmaceuticals, vaccines and products used only in inpatient care.",
+      "details": "Adding Braille to an existing pack is not a variation; no application needed.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(12) ; Ravimiamet \"Müügiloa muudatused\", FAQ (updated 24.09.2026)",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/ravimid-ja-ohutus/muugiload/muugiloa-muudatused"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "EE-mockups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "(1) Mock-ups of outer and inner pack in Module 1 of the MA application. (2) Mock-up of the pack to be marketed with the notification of actual placing on the market (Reg. 29 § 2(3)). (3) Common Baltic procedure: mock-ups within 15 calendar days after agreement on the text. (4) Foreign-language pack application: mock-up of the foreign pack.",
+      "details": "Launch, supply interruption and end of marketing are reported via the customer portal (kliendiportaal.ravimiamet.ee) or e-mail. No national font-size or colour rules and no request for physical specimens were found in the sources read; the EU readability guideline applies in the Baltic procedure.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(10) ; Reg. 29 § 2(3) ; Annex 1 Common Baltic Package Procedure, 3.10 ; \"Müügilubade taotlemine\"",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024006/blob-html",
+        "https://www.ravimiamet.ee/sites/default/files/documents/2022-03/Annex_1_procedure.pdf#page=2",
+        "https://www.ravimiamet.ee/ravimid-ja-ohutus/muugiload/muugilubade-taotlemine"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Variations with changed texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reg. (EC) 1234/2008 applies to national, MRP and DCP authorisations. Changed Estonian texts are submitted in Word with track changes, based on the version in the Register of Medicinal Products. IA/IAIN/IB and national type II: together with the application, in a separate folder \"xxxx-workingdocuments\" beside the eCTD. MRP type II: by e-mail after the RMS confirmation (see EE-text-changes-translation).",
+      "details": "Web-based eAF (PLM portal) strongly recommended since 29.09.2025; interactive PDF eAF for technical problems. eCTD EU M1 v3.1.1 / validation criteria 8.2 mandatory since 01.12.2025. The same IB/II change to several MAs of one MAH goes through worksharing (letter of intent at least 2 weeks before the start; for Estonia to mrp@ravimiamet.ee). MAH transfer: national type II, code E.z (also for MRP/DCP products), with texts and the date when newly labelled packs reach the market; the English page still shows the old code A.z. QRD update without other change planned: type IB, C.1.z. State fee: EUR 16 per variation application. Mock-ups are not mentioned among the variation documents.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ravimiamet \"Müügiloa muudatused\" (updated 24.09.2026) ; MAH information day 31.03.2026, p. 4 ; \"Fees\"",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/ravimid-ja-ohutus/muugiload/muugiloa-muudatused"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/sites/default/files/documents/2026-04/2_RA%20Infop%C3%A4ev%20ML%20hoidjatele%20-%20ML%20muudatused_31.03.2026.pdf#page=4",
+        "https://www.ravimiamet.ee/en/agency-and-contact/fees"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-text-changes-translation",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Translation deadline",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Final Estonian texts after the end of an MRP/DCP (initial application, renewal, type II): 5 working days by e-mail according to \"Ravimiinfode esitamine\"; the variations FAQ says 7 days after the RMS's confirmation for MRP type II. The two pages conflict; plan for 5 working days.",
+      "details": "For PRAC signal and PSUSA outcomes the published Estonian translation must be used. CP: no national step found; see eu-framework.md.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ravimiamet \"Ravimiinfode esitamine\" (updated 01.06.2022) ; \"Müügiloa muudatused\" FAQ (updated 24.09.2026) ; \"Variations\"",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/ravimiinfode-esitamine"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/ravimid-ja-ohutus/muugiload/muugiloa-muudatused",
+        "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/variations"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-text-changes-61-3",
+      "thema": "Text changes",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Art. 61(3) changes to the label",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The Common Baltic Package Procedure is expressly applicable to labelling changes under Art. 61(3) of Dir. 2001/83/EC.",
+      "details": "Baltic ePIL Q&A: adding a voluntary QR code needs an appropriate variation or notification; a blank paper insert instead of the leaflet needs none.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Annex 1 Common Baltic Package Procedure, 1.1 ; ePIL Q&A (2025)",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/sites/default/files/documents/2022-03/Annex_1_procedure.pdf#page=1"
+      },
+      "weitere_links": [
+        "https://www.ravimiamet.ee/sites/default/files/documents/2025-12/epil_qa_amended_clean_2025_corr.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-text-changes-artwork",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Estonian-only 61(3) notification and design-only changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No Ravimiamet guidance found on the filing of national Art. 61(3) notifications outside the Baltic procedure, or on changes that touch only the design.",
+      "details": "Ask labelling@ravimiamet.ee.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "EE-text-changes-minor",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative, editorial corrections",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Change of the local representative: no variation; send the updated PL with the next text-changing variation or by e-mail with explanation to documentation@ravimiamet.ee. Editorial corrections: with the next text-changing variation of at least type IB.",
+      "details": "Revision date in the texts: IA/IAIN = implementation date on the form; national IB/II = approval date; MRP/DCP and worksharing = RMS approval date.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MAH information day 31.03.2026, pp. 14–15",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/sites/default/files/documents/2026-04/2_RA%20Infop%C3%A4ev%20ML%20hoidjatele%20-%20ML%20muudatused_31.03.2026.pdf#page=15"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Implementation and old packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "With Estonia as CMS the MAH may implement all changes as soon as the RMS has informed of its decision; the national update of the MA (up to 6 months for IA/IB, 2 months for II) need not be awaited. Only one version of the product information is valid at a time: batches with old and new texts must not be released alternately.",
+      "details": "To obtain a specific publication date in the register, state it in the application (at least the month) or e-mail variations@ravimiamet.ee early; otherwise texts are published at once. A general sell-off period for packs already released is not stated in the sources read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MAH information day 31.03.2026, p. 14 ; information day 19.11.2024, p. 11",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/sites/default/files/documents/2026-04/2_RA%20Infop%C3%A4ev%20ML%20hoidjatele%20-%20ML%20muudatused_31.03.2026.pdf#page=14"
+      },
+      "weitere_links": [
+        "https://ravimiamet.ee/sites/default/files/documents/2024-11/1_Myygilubade_muudatused_MLHinfopaev_2024.pdf#page=11"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PL content per Reg. 28 § 4(8); results of consultation with target patient groups must be reflected, or a justification submitted; on request of patient organisations the PL must be available in formats for blind and partially sighted people.",
+      "details": "",
+      "textvorgabe": "– (the PL must contain an instruction on reporting side effects; see EE-adr-reporting)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(8), (8¹)",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Paperless leaflet (Baltic ePIL project)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "The printed leaflet may be omitted for accepted products administered by health professionals; in Estonia also products supplied via community pharmacies but administered by professionals. The project continues beyond 31.12.2026 without interruption until the new EU directive is transposed and applies.",
+      "details": "Application to labelling@ravimiamet.ee; review within a month; digitally signed decision per MA. Inform Ravimiamet of the first batch without paper leaflet. The pack must be in Estonian or in Estonian, Latvian and/or Lithuanian. Batches released during the exemption period may stay on the market until expiry.",
+      "textvorgabe": null,
+      "symbol": "no QR code required",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ravimiamet \"Paperless package leaflet (ePIL) pilot project\" ; Q&A 2025 ; slides 19.11.2024, p. 10",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/en/paperless-package-leaflet-epil-pilot-project"
+      },
+      "weitere_links": [
+        "https://www.ravimiamet.ee/sites/default/files/documents/2025-12/epil_qa_amended_clean_2025_corr.docx",
+        "https://ravimiamet.ee/sites/default/files/documents/2024-11/8_V%C3%B5%C3%B5rkeelse%20pakendim%C3%A4rgistusega%20ravimite%20turustamise%20taotlemisest.pdf#page=10"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Baltic packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Common EE/LV/LT packs via the voluntary Common Baltic Package Procedure; contact labelling@ravimiamet.ee. Same name in all three states; no SmPC differences that prevent a common label; no ongoing variation or renewal affecting the labelling.",
+      "details": "Switching active substance/excipient names from national languages to Latin needs no application form, only an e-mail request. Timetable: see _baltic-packages.md.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Annex 1 Common Baltic Package Procedure ; \"Baltic package procedure\"",
+        "abschnitt": null,
+        "link": "https://www.ravimiamet.ee/sites/default/files/documents/2022-03/Annex_1_procedure.pdf"
+      },
+      "weitere_links": [
+        "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/baltic-package-procedure"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "EE-otc",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "OTC outer pack: indication and instructions for use, and the status \"käsimüügiravim\".",
+      "details": "A change of legal status is a separate national application, not a variation; text changes caused by it are submitted separately as variations.",
+      "textvorgabe": "see EE-bluebox-legalstatus",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(11) points 14, 15 ; Ravimiamet \"Classification of medicinal products\"",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://www.ravimiamet.ee/en/medicines/marketing-authorisations/classification-medicinal-products"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Appendix V entry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National reporting details in SmPC 4.8 and PL section 4.",
+      "details": "",
+      "textvorgabe": "\"Ravimiamet / Koduleht: www.ravimiamet.ee\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "QRD Appendix V, EMA/67830/2013 Version 36, 27.10.2026",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-other-samples",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Free samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Samples must carry a \"not for sale\" statement; the pack must correspond to the MA and the SmPC must be supplied with it.",
+      "details": "",
+      "textvorgabe": "\"Mitte müügiks\" (not for sale)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "RavS, provision on medicine samples, para (5)",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-other-parallel-import",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import (\"secondary\" authorisation)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack additionally names the manufacturer releasing the batch and the repackager, and must state differences in appearance (e.g. colour, score line) from the directly imported product. The application includes the Estonian labelling and the PL draft.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Reg. 28 § 4(11) points 17–18 ; Regulation No 18 of 17.02.2005 § 2",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024005/blob-html"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/114022024004/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-other-vet",
+      "thema": "Other",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Human medicines supplied to veterinarians",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Human medicines supplied to a veterinarian must carry a special marking (applied in distribution).",
+      "details": "Wholesale only.",
+      "textvorgabe": "\"Ainult veterinaarseks kasutamiseks\" (for veterinary use only)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "RavS § 27(1)",
+        "abschnitt": null,
+        "link": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "EE-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "EE-upcoming",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "EU pharma reform: the Ministry's provisional timetable (may change) shows publication on 3.12.2026, entry into force on 24.12.2026 and full application on 24.12.2028; a draft amending the Medicines Act is planned for Q4 2027/Q1 2028.",
+      "details": "The RavS text read is valid until 31.12.2026 only, which points to an amendment on 01.01.2027; its content was not identified. EU dates are as reported by the Ministry and were not checked in the Official Journal.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Ministry of Social Affairs slides \"Euroopa ravimireformi üle võtmine Eestis\", 11.12.2026, p. 6 ; RavS header",
+        "abschnitt": null,
+        "link": "https://ravimiamet.ee/sites/default/files/documents/2026-12/Euroopa%20ravimireformi%20%C3%BCle%20v%C3%B5tmine%20Eestis_0.pdf#page=6"
+      },
+      "weitere_links": [
+        "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026037/blob-html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

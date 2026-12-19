@@ -1,0 +1,934 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "RO",
+    "name": "Rumänien",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/RO.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "RO-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is ANMDMR (Agenția Națională a Medicamentului și a Dispozitivelor Medicale din România). Labelling and leaflet: Law 95 Art. 774–791; classification for supply: Art. 792–796. Details are in HCS decisions, many of them old but still listed by ANMDMR.",
+      "details": "Under its 2026 organisation regulation, ANMDMR checks the Romanian translations medically and linguistically and approves the Romanian blue-box information of centrally authorised products. If labelling does not comply and a notification has no effect, ANMDMR can suspend the MA (Art. 786).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 774–796 ; OMS 708/2026, Monitorul Oficial 212 bis/19.03.2026, p. 30",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/ORGANIZAREA%20SI%20FUNCTIONAREA%20INSTITUTIEI/Monitorul%20Oficial%20Partea%20I%20nr.%20212%20Bis%20-Ordinul%20ministrului%20s%C4%83n%C4%83t%C4%83%C8%9Bii%20nr.%20708-2026%20-%20Regulamentul%20de%20organizare%20si%20func%C8%9Bionare%20al%20ANMDMR.pdf#page=30"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Romanian language",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and leaflet must be in Romanian. Further languages are allowed if the same information appears in all languages. For certain orphan medicines the outer-pack particulars may, on justified request, appear in only one official EU language.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 785(1)–(2)",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-languages-exemption",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign-language packs and missing particulars",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "ANMDMR may waive particulars and grant a full or partial derogation from Romanian on label and leaflet, if the product is not for direct supply to the patient or if there are significant availability problems (Law 95 Art. 785(3)).",
+      "details": "(a) Products not supplied directly to patients: application with the MA application, or later as a \"design change\" application; state which particulars and why. If the leaflet need not be Romanian, it must be in English and/or French; another EU language only for good reasons (HCS 23/2006). (b) One-off derogation for non-conforming packs: application stating pack size, batch numbers, expiry dates and quantity; mock-up or sample; relabelling proposal and contract with an authorised manufacturer where applicable; estimated date of compliant supply. Accepted only for non-conformities the applicant reports itself, and for listed product groups (e.g. only product with that INN, hospital-only, oncology, rare diseases, therapeutic necessity). Critical non-conformities lead to recall (HCS 7/2011).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 785(3) ; HCS 23/22.05.2006, Annex Art. 1–3 ; HCS 7/22.02.2011, Art. 1–4",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_23_2006.rar",
+        "https://www.anm.ro/_/HCS/HCS_7_2011.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "PRF, P6L, PS, PR",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The sub-category of prescription status is mandatory on the outer pack. CP: in the blue box. National/MRP/DCP: in the normal labelling text (section \"general classification for supply\" of the national template).",
+      "details": "Spelling: the Romanian original of HCS 13/2010, the national template (HCS 12/2013) and ANMDMR notices of 2023 write the codes without hyphens. Only ANMDMR's English translation of HCS 13/2010 writes \"P-RF\", \"P-6L\", \"P-TS\", and \"PR\" in one place and \"P-RF/R\" in another. CMDh/258/2012 Rev. 28 (October 2026) also writes PRF, P6L, PS, PR; use these forms. A product reclassified to PS must carry PS on all batches released after the change of Annex 3 (see RO-text-changes-selloff).",
+      "textvorgabe": "- \"PRF\" – prescription kept by the pharmacy, not renewable - \"P6L\" – prescription valid for 6 months, may stay with the patient, renewable - \"PS\" – special (secured) prescription, narcotics and psychotropics - \"PR\" – restrictive prescription (hospital-only, hospital diagnosis, or specialist supervision) - Full sentences of the CMDh blue box: \"Medicament eliberat pe bază de prescripţie medicală – PRF\" ; \"Medicament eliberat pe bază de prescripţie medicală – P6L\" ; \"Medicament eliberat pe bază de prescripţie medicală specială – PS\" ; \"Medicament eliberat pe bază de prescripţie medicală restrictivă – PR\" (medicinal product subject to medical / special medical / restrictive medical prescription) - Short form in an ANMDMR notice: \"Medicament eliberat pe bază de prescripție medicală PS\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52 ; HCS 13/07.06.2010, Annex Art. 8 and Annex 1 (Romanian) ; English translation ; HCS 12/22.04.2013, templates ; Law 95 Art. 792 ; notice 18.10.2023",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar",
+        "https://www.anm.ro/en/_/HCS/Decision%2013%2007.06.2010%20and%20Annex.pdf",
+        "https://www.anm.ro/en/_/HCS/SCD%20no.%2012_22.04.2013%20and%20Annexes.pdf",
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/anunt-important-18-10-2023/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Space for the price",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The price does not have to be printed. Under national law the pharmacist places it in the blue box, so leave space.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52 ; HCS 13/07.06.2010, Annex 1 \"Preţul\"",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Reimbursement conditions are not required on the pack.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52 ; HCS 13/07.06.2010, Annex 1 \"Condiţiile de rambursare\"",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MA number; bar code optional",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MA number is mandatory on the outer pack. National numbers have three groups of digits: MA number / year of authorisation / number of the pack size (example in an ANMDMR notice: \"11562/2019/01-08\" for eight pack sizes). A linear bar code is allowed, not required.",
+      "details": "No rule was found that the national product code CIM must be printed; the complete list in Law 95 Art. 774 does not contain it.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52 – (bar code) ; OMS 895/2006 (consolidated with OMS 551/2021), Art. 24(2), p. 8 ; Law 95 Art. 774(l) ; HCS 13/2010, Annex 1 ; notice 23.12.2025",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/ORDINE/Ordin%20895-2006.pdf#page=8",
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar",
+        "https://www.anm.ro/anunt-important-23-12-2025/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: name of the representative designated by the MAH, where applicable (Law 95 Art. 774(k)). CP blue box: local representative allowed, not mandatory; give name, telephone and/or e-mail; the address only if there is space and it is in the leaflet. Leaflet: names of the representatives designated in Romania, where applicable.",
+      "details": "NP/MRP/DCP, CMDh blue box: the local representative may be given in the leaflet by name and telephone and/or e-mail; postal address if there is space. The Act names the representative for the outer pack \"where applicable\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 53 ; Law 95 Art. 774(k), 781(1)(f)(vi) ; HCS 13/2010, Annex 1",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=53"
+      },
+      "weitere_links": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-bluebox-other",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Outer-pack particulars with national points",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Law 95 Art. 774 (a)–(o). Points to check in artwork: INN included if the product has up to 3 active substances; all excipients for injectable, topical and eye products; space for the prescribed dose; expiry as month/year; reference to existing collection systems for disposal, where applicable.",
+      "details": "Blisters in a compliant outer pack: name per Art. 774(a), MAH name, expiry, batch. Small immediate packs: name and, if necessary, route; method of administration; expiry; batch; contents (Art. 776). Radiopharmaceuticals Art. 788–789. Homeopathics: \"medicament homeopat\" and the Art. 791 list only.",
+      "textvorgabe": "– (legal text: \"se lasă spațiu pentru indicarea dozei prescrise\" = space is left to indicate the prescribed dose)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 774, 776, 788–791",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-symbols-driving",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Red warning triangle for drivers",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The outer pack of every product contraindicated for drivers must carry the distinctive sign.",
+      "details": "Position is not prescribed. The trigger is a contraindication for drivers; a mere caution is not mentioned. The Council based the sign on the traffic ordinance OUG 195/2002 and MoH Order 87/2003 (psychoactive substances contraindicated for drivers). ANMDMR offers no image file; the drawing is embedded in the decision.",
+      "textvorgabe": "– (no text)",
+      "symbol": "Equilateral triangle, apex up, white, with red sides 10 mm long and 1.5 mm thick, black exclamation mark in the centre, inside a white square of 15 mm side.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52 – (same design and dimensions) ; HCS 25/13.06.2003, Art. 1 ; HCS 13/2010, Annex Art. 9 and Annex 1",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_25_2003.rar",
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-symbols-hazard",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Flammable products and radiopharmaceuticals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products containing flammable materials and radiopharmaceuticals must carry the respective international warning symbol.",
+      "details": "Other symbols and pictograms are allowed if they clarify SmPC-compatible information and are not promotional (Law 95 Art. 784).",
+      "textvorgabe": null,
+      "symbol": "International warning symbol for flammable materials; international radiation symbol. No size or colour given.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 52–53 ; HCS 13/2010, Annex Art. 9 and Annex 1 ; Law 95 Art. 784",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=52"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_13_2010.rar",
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Unique identifier without national number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Rx products carry safety features, OTC products do not, apart from the EU lists. Romania requires four data elements: product code, serial number, batch, expiry. No national reimbursement or identification number is needed.",
+      "details": "Product code = 14 digits, 0 + GTIN-13. Human-readable characters in OCR-B. Each element on one line; product code and serial number on the same side where possible; the prefix need not stand next to the element. Other information in the Data Matrix only if ANMDMR has allowed it. A new product code is needed when name, INN, form, strength, pack size or pack type changes. Verification organisation: OSMR (Organizația de Serializare a Medicamentelor din România), system SNVM; MAHs must connect (Law 95 Art. 775(6), in force since 24.10.2023). ANMDMR may extend the unique identifier to other Rx or reimbursed products (Art. 775(5)).",
+      "textvorgabe": "Human-readable prefixes: \"PC\" ; \"SN\" ; \"Lot\" or \"Serie\" ; \"EXP\" or \"Data expirării\"",
+      "symbol": "Data Matrix ECC 200",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "OMS 1473/2018, Norms Art. 6, 7, 10–12, Annex 1 (pp. 4–8) ; ANMDMR FAQ, Q10 and Q16 ; Law 95 Art. 775 ; \"Despre OSMR\"",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/_/ORDINE/ORDIN%20Nr.%201473%20din%202018.pdf"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/ANUNTURI%20IMPORTANTE/Raspunsuri%20la%20intrebari%20frecvente%20ref%20implementare%20Dir%202011_62.pdf",
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/_/SERIALIZARE/Despre%20OSMR.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-braille",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The product name must be on the outer pack in Braille. ANMDMR guideline: (invented) name followed by the strength; if only one strength is authorised, the name alone is acceptable.",
+      "details": "\"Marburg Medium\" recommended; uncontracted Braille, contracted only for packs up to 10 ml. Multilingual packs: Braille name in all languages concerned. Herbals: name only. Not needed for products given by healthcare professionals (vaccines, radiopharmaceuticals, infusions, anaesthetics) or free samples; insulins and peritoneal dialysis solutions do need it. No Braille needed on inner packs; a Braille sticker at the point of dispensing is not acceptable. A signed \"Declaraţie privind inscripţionarea Braille\" is required per strength; show the Braille position on the ordinary mock-up.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 778 ; HCS 12/15.06.2007, guideline Art. 3–17 and Annex 1",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_12_2007.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP: send the Romanian mock-ups before launch in Romania to mrp-dcp.translations@anm.ro. National applications: one or more mock-ups of outer and inner pack with the draft leaflet, with the MA application.",
+      "details": "The e-mail document has no approval step or waiting period for MRP/DCP mock-ups. OMS 895/2006 Art. 21(2) asks for the translated texts \"together with the mock-ups\"; the more specific e-mail document allows sending mock-ups later, before launch. For CP products ANMDMR approves the Romanian blue-box information (OMS 708/2026, p. 30); the procedure is not described.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "ANMDMR \"Centralizator adrese de e-mail MRP-DCP\" (undated, actualised version) ; Law 95 Art. 783(1) ; OMS 895/2006 Art. 21(2), p. 8",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/_/Centralizator%20adrese%20de%20e-mail%20MRP-DCP-actualizat.pdf"
+      },
+      "weitere_links": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/_/ORDINE/Ordin%20895-2006.pdf#page=8"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-mockups-design",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Design and readability of packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "ANMDMR readability guideline (HCS 8/2009, adaptation of the EC guideline 2009). Pack particulars at least 7 pt (or x-height at least 1.4 mm); leaflet at least 9 pt Times New Roman, not narrowed.",
+      "details": "Line spacing at least 3 mm. Different colours to distinguish strengths are strongly recommended; several colours within the invented name are not recommended. Carry the outer-pack colours over to the inner pack. Multilingual packs: clear separation of the languages. Blisters: particulars should stay available until the last dose; batch and expiry at the end of the blister are acceptable.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "HCS 8/26.06.2009, guideline Art. 17 ff., 54, 67–69, 76",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/_/HCS/HCS_8_2009.rar"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-text-changes-route",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Which route for which change",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "- Type IA/IB/II: Reg. (EC) 1234/2008; new EU guideline and new eAF since 15.01.2026. - Not linked to the SmPC (Art. 61(3)): Law 95 Art. 783(3): submit to ANMDMR; if it does not object within 90 days, the change may be implemented. - Design and inscription of the pack, leaflet or SmPC changes outside IA/IB/II: own national procedure, HCS 31/2006 (approved by OMS 1205/2006). It expressly covers all changes of pack design, so pure artwork changes are not free of notification.",
+      "details": "Documents under HCS 31/2006: application with a summary of changes, fee form, current and proposed leaflet and SmPC (paper and electronic, changes underlined; English plus translation if not in Romanian), mock-ups current/proposed. Assessment 60 days from confirmed payment; no request in that time = notification may be regarded as accepted. Reply to questions within 60 days, otherwise rejected. ANMDMR issues amended annexes within 30 days. Conflict: 60 days (2006 decision) and 90 days (law); plan with 90. The route is in use: the 2024 activity report counts \"Modificare design și inscripționare ambalaj\" as its own file type, and its 2026 organisation regulation keeps the task for \"purely national\" products.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 783(3) ; HCS 31/14.07.2006, Art. 1–8 ; notice 18.12.2025 ; OMS 708/2026, p. 23 (URL see RO-authority) ; activity report 2024",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/_/HCS/HCS_31_2006.rar",
+        "https://www.anm.ro/anunt-important-18-12-2025/",
+        "https://www.anm.ro/_/RAPORT%20ACTIVITATE/Raport%20de%20activitate%20ANMDMR%202024.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-text-changes-translations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "National phase after MRP/DCP",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Romanian versions of the agreed Annexes 1 (PL), 2 (SmPC) and 3 (labelling) within 5 working days after the end of the European procedure.",
+      "details": "New MA, extension, renewal: mrp-dcp.translations@anm.ro. Variations: var.translations@anm.ro (no day limit is stated for this address). Responses: mrp-dcp.responses@anm.ro or var.responses@anm.ro. Initial dossier and validation answers: CESP, mandatory for MRP/DCP and their variations. Payment form and cover letters: registratura@anm.ro. CP: ANMDMR checks the Romanian annexes after the CHMP opinion (EMA timetable applies).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ANMDMR \"Centralizator adrese de e-mail MRP-DCP\" ; OMS 708/2026, pp. 30–31 (URL see RO-authority)",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/_/Centralizator%20adrese%20de%20e-mail%20MRP-DCP-actualizat.pdf"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Implementation of IA/IAIN changes and revision date",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "For IA and IAIN variations ANMDMR enters as revision date of leaflet and SmPC the implementation date declared in the eAF. If the labelling (Annex 3) is affected, the artwork may be implemented on the same date.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "notice 18.12.2025 (2)",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-18-12-2025-2/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-text-changes-selloff",
+      "thema": "Text changes",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Sell-off of old packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "No general national sell-off period was found. Only a case rule: after reclassification of narcotic/psychotropic products to \"PS\", packs already made with PR/PRF may be sold until stocks run out; batches released after the change of Annex 3 must comply.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "notices 18.10.2023 – – and 20.11.2023",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-18-10-2023/"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/anunt-important-20-11-2023/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-text-changes-fees",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Fees follow OMS 888/2014. Payment forms are on the page \"Formulare și tarife\". Example: submission of a readability test = EUR 500.",
+      "details": "Amount for a design-change application not read.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ANMDMR \"Lizibilitate\" ; \"Formulare și tarife\"",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/medicamente-de-uz-uman/lizibilitate/"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/medicamente-de-uz-uman/formulare-si-tarife/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-leaflet-expired",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Mandatory capital-letter warning on expired medicines",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Every leaflet must contain a national warning on returning expired and unused medicines. Introduce it with the first leaflet change, at the latest by 31.12.2028.",
+      "details": "Design: Times New Roman, bold, capitals; not more than 2 pt smaller than the product name; no other text in the leaflet may be as large as or larger than the warning, except the product name. Position: section 5, above the last QRD paragraph (\"Nu aruncaţi niciun medicament pe calea apei menajere …\"). SmPC 6.6: \"Orice medicament neutilizat sau material rezidual trebuie eliminat în conformitate cu reglementările locale.\" No separate submission for authorised products: include it in the next variation or other activity changing the texts. New MAs and renewals: at the text stage. Application to CP leaflets is not addressed in the notice.",
+      "textvorgabe": "\"MEDICAMENTELE EXPIRATE ȘI/SAU NEUTILIZATE TREBUIE RETURNATE LA SPITALE PUBLICE SAU PRIVATE\" (Expired and/or unused medicines must be returned to public or private hospitals)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 781(1)(f)(ii^1), inserted by Law 269/2023 ; notice 20.05.2024",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/anunt-important-20-05-2024/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-leaflet-usertest",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet and readability test",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A leaflet in every pack, unless all information is on the pack (Art. 780). It must reflect consultation with target patient groups (Art. 781(3)). A test submitted after authorisation is filed as a type IB variation, category C.11.",
+      "details": "Testing should use an ANMDMR-approved leaflet; ANMDMR accredits test companies. The ANMDMR page gives \"C.11\"; it does not say to which version of the guideline the code refers – check against the guideline applicable since 15.01.2026. Leaflets for blind or partially sighted people on request of patient organisations; for partially sighted: sans serif, 16–20 pt, black on white.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 778(2), 780, 781(3) ; ANMDMR \"Lizibilitate\" ; HCS 12/2007, Art. 14",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/medicamente-de-uz-uman/lizibilitate/",
+        "https://www.anm.ro/_/HCS/HCS_12_2007.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multi-country packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed if all languages carry the same information (Law 95 Art. 785). CP: preferably one blue box with the information of all countries; otherwise boxes of about the same size on the same side of the outer pack. The blue box is in Romanian and names the country (\"ROMÂNIA\").",
+      "details": "Romanian items to accommodate: PRF/P6L/PS/PR, space for price, space for prescribed dose, Braille name in all languages, capital-letter warning in the leaflet.",
+      "textvorgabe": "\"ROMÂNIA\" (heading of the blue box)",
+      "symbol": "Driving triangle must fit on the shared pack if applicable.",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "HCS 13/2010, Annex Art. 3–5 and Annex 1 ; Law 95 Art. 785 ; HCS 12/2007, Art. 8",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/_/HCS/HCS_13_2010.rar"
+      },
+      "weitere_links": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/_/HCS/HCS_12_2007.rar"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-otc",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Outer pack must carry instructions for use (Art. 774(n)) and, by the national template, the status sentence. No safety features unless listed.",
+      "details": "",
+      "textvorgabe": "English template text: \"Medicinal product not subject to medical prescription.\" The Romanian sentence was not read in a primary source – take it from the current Romanian QRD template.",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 774(n), 775(2) ; HCS 12/22.04.2013, label template",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/en/_/HCS/SCD%20no.%2012_22.04.2013%20and%20Annexes.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "ADR reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Romanian contact details of QRD Appendix V.",
+      "details": "When the details were last changed (2022), ANMDMR asked for the update with the next variation, no separate submission.",
+      "textvorgabe": "\"Agenţia Naţională a Medicamentului şi a Dispozitivelor Medicale din România / Str. Aviator Sănătescu nr. 48, sector 1 / Bucureşti 011478- RO / e-mail: adr@anm.ro / Website: www.anm.ro\"",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "QRD Appendix V, EMA/67830/2013 Version 36, 27.10.2026 ; Law 95 Art. 781(1)(e) ; notice 26.01.2022",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+        "https://www.anm.ro/anunt-important-26-01-2022/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-other",
+      "thema": "Other",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Educational and advertising materials",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Not labelling, but often updated in parallel: educational and advertising materials for approval are uploaded through https://uploadsp.anm.ro/, which is available until 01.01.2027.",
+      "details": "The notice does not name the successor platform.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "notice 28.10.2026",
+        "abschnitt": null,
+        "link": "https://www.anm.ro/anunt-important-28-10-2026/"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "RO-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Dates to watch",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "31.12.2028: latest date for the capital-letter warning in all leaflets. 01.01.2027: end of the current upload platform for educational materials.",
+      "details": "No published plan for a national electronic leaflet was found in the sources read.",
+      "textvorgabe": "see RO-leaflet-expired",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "Law 95 Art. 781 ; notice 28.10.2026",
+        "abschnitt": null,
+        "link": "https://legislatie.just.ro/Public/DetaliiDocument/71139"
+      },
+      "weitere_links": [
+        "https://www.anm.ro/anunt-important-28-10-2026/"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

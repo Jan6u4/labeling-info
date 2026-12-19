@@ -1,0 +1,980 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "LV",
+    "name": "Lettland",
+    "region": "EU/EWR",
+    "gruppen": [
+      "Baltics"
+    ]
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/LV.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "LV-authority-01",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "ZVA authorises texts and checks the Latvian translations (MK 57 p. 31). The Health Inspectorate (Veselības inspekcija) supervises the market (p. 33).",
+      "details": "MK 57 covers labelling and PL; MK 376 registration and variations; MK 416 old stock.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 1–3, 31–33",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-languages-01",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Latvian; other languages with identical content",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack, inner pack and PL in the state language. Further languages are allowed if the information is identical in all of them. Orphan medicines: on reasoned request one official EU language.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 3, 7.4, 7.5",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-languages-02",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Latvian sticker on foreign-language packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "If an imported product has no Latvian text: sticker with the translation of the labelling, and Latvian PL in or attached to the pack. Sticker or attached PL must not cover name, expiry date, batch number or safety features. Adding them counts as repackaging and needs a licensed manufacturer.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 5, 7.9",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-languages-03",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "EU/EEA foreign packs by notification",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Registered products in packs of another EU/EEA country may be supplied without repackaging after a notification to ZVA if the Latvian conditions are met. Supply may start only after ZVA has published the notification; ZVA publishes within 3 working days.",
+      "details": "Healthcare institutions: at least one Latvian PL and label translation per consignment. Pharmacies: at most 3 months, one translation set per pack, and one of: (a) reimbursed product (lists A, B, C) with identical registration documentation, no equivalent reimbursed product available; (b) CP product, no equivalent product available in Latvia; (c) the only product with this substance, strength and form in the Latvian register, with identical registration documentation (since 20.3.2024). Otherwise a permit is needed (p. 7.6). ZVA has a decision flowchart: https://www.zva.gov.lv/sites/default/files/inline-files/citas_valsts_iepakojumi_v1_ENG.jpg",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 6.2–6.4, 6^1–6^7, 7.6; ZVA \"Foreign country packaging in Latvia\"",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/post-authorisation/foreign-country-packaging-latvia"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-legalstatus-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Legal status required on the pack (conflict with MK 57)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "CMDh Rev. 28: \"The legal status for supply is required on the labelling.\" The list of outer-pack particulars in MK 57 (p. 10.1–10.16) contains no such statement. Keep the status on the pack for MRP/DCP/NP products.",
+      "details": "CMDh gives no Latvian phrase. \"Recepšu zāles\" is common wording, but no source for it as an obligation was found: confirm the phrase with ZVA. The 2013 revision still said \"accepted but not required\".",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 40 (quellen/www.hma.eu/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf) ; MK 57 p. 10",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=40"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-price-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price and reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Price: accepted, not required. Reimbursement conditions: not required. EAN code: accepted, not required.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 40 (quellen/www.hma.eu/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf) ; not in the MK 57 p. 10 list",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=40"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-id-number-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Registration number",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Number in the Latvian Medicinal Product Register, or the EU number for CP products.",
+      "details": "No national article code found in MK 57.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 10.12",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-localrep-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "MAH and representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MAH name and address, and the name of the MAH's representative if one has been appointed.",
+      "details": "Appointing a representative is optional (MK 416 p. 153.1).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 10.11; MK 416 p. 153.1",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-other-01",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Outer-pack particulars with national points",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Beyond the usual EU items: - INN if the product has up to three active substances (10.1) - excipients listed in the annex; all excipients for injectable, topical and eye products (10.4) - space for the prescribed dose or for the pharmacy label (10.5) - child-safety warning (10.6) - expiry as month and year (10.8) - return of unused medicines to a pharmacy, if special disposal is needed (10.10)",
+      "details": "Hospitals may add their own ownership mark (9^1).",
+      "textvorgabe": "no fixed sentence; content: keep out of the sight and reach of children (\"bērniem nepieejamā un neredzamā vietā\")",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 9^1, 10",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-bluebox-other-02",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Blisters and small inner packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Blister: name, MAH name, expiry, batch. Small units: name and, if needed, route; method of use; expiry; batch; content.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 11",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-symbols-01",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols and black triangle",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols and pictograms are allowed on outer pack and PL if they explain SmPC-consistent information and are not promotional. Additional monitoring: black symbol and statement in the PL.",
+      "details": "MK 57 requires no driving-warning triangle; driving information belongs in the PL (15.2).",
+      "textvorgabe": "\"Šīs zāles tiek papildus uzraudzītas\" (this medicine is subject to additional monitoring)",
+      "symbol": "inverted black triangle (EU design)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 7.3, 14^1.1, 15.2",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-symbols-02",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Optional symbols and GMO phrases",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols and pictograms are accepted, not required, if they contain no advertising. Examples named: warning triangle for driving (red on white), international symbol for flammable material, GMO phrases.",
+      "details": "",
+      "textvorgabe": "optional: \"Šo zāļu sastāvā ir ģenētiski modificēti organismi (ĢMO)\" (contains genetically modified organisms) / \"Šo zāļu sastāvā var būt ģenētiski modificēti organismi (ĢMO)\" (may contain them)",
+      "symbol": "red triangle on white background; international flammability symbol (both optional)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 40 (quellen/www.hma.eu/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf)",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=40"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-symbols-02-2",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Common Baltic pregnancy warning",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "If risk-minimisation measures ask for a visual reminder of teratogenic or foetotoxic risk, place pictogram and boxed warning side by side on an area of the outer pack that carries no other labelling. Agreed for Baltic packs; ZVA invites all other MAHs (NP, MRP, DCP) in Latvia to use the same.",
+      "details": "Size adapted to the pack; must be legible. No image file offered by ZVA.",
+      "textvorgabe": "boxed warning in the same languages as the labelling (text per product)",
+      "symbol": "red triangle on white background, at least 1 cm, with a pregnant woman in black",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA pharmacovigilance news, 18.5.2018",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/pharmacovigilance/news"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-safety-features-01",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "FMD: no national additions",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Data Matrix and anti-tampering device per Delegated Regulation 2016/161. ZVA: no additional national requirements for unique identifier or anti-tampering device.",
+      "details": "Manufacturers may add an anti-tampering device to other products (12^3). Name of the national verification organisation not confirmed on an official page.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA page ; MK 57 pp. 10.16, 12^1–12^3",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/post-authorisation/implementation-safety-features-packaging-medicinal-products-human-use"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-braille-01",
+      "thema": "Braille",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and strength in Braille; only the invented name if just one strength is authorised. Exempt: products administered by a healthcare professional in a healthcare institution, for example vaccines.",
+      "details": "Correction: the exemption is wider than vaccines. PL in a suitable format for blind and partially sighted people on request of patient organisations (p. 16).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 12, 16",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-mockups-01",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Mock-ups not assessed, but required with one application type",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Since 14.11.2016 ZVA does not assess or publish mock-ups; they may be sent for information. Only the Word labelling text is approved. ZVA may ask for mock-ups at any time, and the MAH is responsible for their accuracy.",
+      "details": "The regulations still name mock-ups: MK 376 p. 17.14 (registration dossier) and MK 57 p. 30 (labelling or PL change without SmPC change). Enclose them in the latter case unless ZVA waives it. Machine-readable codes: the 2016 notice limits them to data needed for manufacturing quality; it predates the safety features and the ePIL Q&A, which allows voluntary QR codes (see LV-leaflet-02).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA news 10.11.2016 ; MK 57 p. 30; MK 376 p. 17.14",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/changes-assessment-and-publication-information-mock-ups-medicinal-products-0"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-01",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes without SmPC change (= Art. 61(3)): 90 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Application to ZVA with a sample or mock-up of inner and outer pack and the PL draft. ZVA reviews within one month; final decision within 90 days. If ZVA raises no objection within 90 days, the change may be implemented.",
+      "details": "No separate rule for pure artwork changes was found; under the 2016 notice ZVA does not assess mock-ups.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 30; ZVA news 10.11.2016",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-02",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Type IA / IB / II submission",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "CESP, eCTD, electronic application form. Web eAF strongly recommended for all non-CP products since 29.9.2025. New EU classification guideline from 15.1.2026.",
+      "details": "Type IA: no cover letter needed since 1.7.2026 (CMDh decision). ZVA's IA checklist of March 2026 for national products still lists one; the later notice should prevail, but ask ZVA. PI as Word file, with tracked changes and clean. Approval is published on the ZVA website; only refusals (NP, LV as RMS) are sent as a letter. MRP/DCP e-mail: Variations_MRP-DCP@zva.gov.lv.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA news 1.7.2026 ; checklist 03/2026 ; ZVA variations page ; ZVA news 1.10.2025 (see Authority updates); CMDh contact points",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/deletion-requirement-provide-cover-letters-type-ia-variations"
+      },
+      "weitere_links": [
+        "https://www.zva.gov.lv/sites/default/files/inline-files/IA%20tipa%20izmainu%20checlist_03.2026_clean_0.pdf",
+        "https://www.zva.gov.lv/en/industry/marketing-authorization-holders/post-authorization/variations-marketing-authorisation-documentation",
+        "https://www.hma.eu/human-medicines/cmdh/contact-points.html"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-03",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Implementation: at most 6 months after approval",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The MAH must keep the implementation date entered in the application form. ZVA accepts for IB/II: next production run; a stated period (e.g. 3 months); a date not more than 6 months after approval (12 months for quality changes). Not accepted: \"after approval\", empty fields, two fields filled in, or \"when the last Baltic state approves\".",
+      "details": "Until that date, batches may still be made and released with the old texts. Next production run is compulsory if the product was never marketed or ZVA restricted the old stock. A group of IA and IB counts as IB. MAH transfer: within 6 months or with the next batch.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 416 p. 78; ZVA FAQ",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/159645"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-04",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Old stock until expiry",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Wholesalers and pharmacies may sell old stock until its expiry date, unless ZVA sets a deadline or forbids it for safety reasons.",
+      "details": "Forbidden, for example, after removal of an indication, substantial dosing change, new contraindication, or restriction for a patient group. Deadline, for example, after shortened shelf life or a switch from OTC to Rx. After voluntary withdrawal of the MA: 6 months, or until expiry if sooner; ZVA cannot extend this.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 416 pp. 78^1, 79, 81; ZVA FAQ",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/159645"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-05",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Translations: 7 days",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Latvian SmPC, PL and labelling within 7 days after the end of an MRP or DCP to translations_mrp-dcp@zva.gov.lv. National applications and renewals: Latvian Word texts at the same time as the application to NP_PI@zva.gov.lv.",
+      "details": "The page speaks of first and repeat-use MRP and of DCP. No separate deadline for translations after variations was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA – , …/decentralised-procedure , …/national-procedure",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/pre-authorisation/mutual-recognition-procedure"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-06",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Revision date in the texts",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC section 10 and PL section 6: type IA = implementation date (entered by the MAH). MRP/DCP type IB and II = RMS approval date. NP type IB and II = date set by ZVA.",
+      "details": "The MRP/DCP rule is agreed by all three Baltic agencies (since 1.11.2020); the NP rule applies since 5.3.2024. ZVA accepts no separate corrections for the date alone.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA news 29.10.2020 ; ZVA news 4.3.2024",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/notification-marketing-authorisation-holders-updated-after-comments-received"
+      },
+      "weitere_links": [
+        "https://www.zva.gov.lv/en/news-and-publications/news/notification-marketing-authorisation-holders-regarding-last-revision-date-product-information-within"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-text-changes-07",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Fees (pointer)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Variations are covered by the annual maintenance fee. Extra fee only with Latvia as RMS: type II EUR 1,000; IB EUR 500; IA EUR 513.81 per procedure number.",
+      "details": "MAH transfer is free of charge according to ZVA. Invoices: rekini@zva.gov.lv.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA price list (items 4.4–4.6, 5)",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/357532"
+      },
+      "weitere_links": [
+        "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/post-authorisation"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-leaflet-01",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "PL in every pack unless all information is on the pack. Must reflect consultation with target patient groups. Printing the PL inside the carton is prohibited. Names in other member states must be listed if they differ (MRP).",
+      "details": "Excipients per the annex of MK 57. Part for professionals at the end of the PL may be torn off (7.7).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 4, 7.7, 7.8, 7.10, 14–15",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-leaflet-02",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "ePIL pilot, ends 31.12.2026",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Listed pilot products for use in inpatient healthcare institutions may be supplied without a paper PL. The regulation limits the pilot to 31.12.2026; batches released by then may be used until expiry.",
+      "details": "The Baltic Q&A describes a wider scope for phase 2 (products given by professionals outside hospitals), but the Latvian regulation names inpatient institutions only. Apply by one e-mail to the agencies concerned (LV: info@zva.gov.lv); review within a month. Inform ZVA of all batches without paper PL. Latest product list: 19.11.2026.",
+      "textvorgabe": null,
+      "symbol": "no QR code required; voluntary QR code to the leaflet needs a variation or notification",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 43, 49, 50; ZVA pilot page ; Q&A",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/healthcare-professionals-and-institutions/medicines/pilot-project-electronic-package-information-leaflets-e-pil"
+      },
+      "weitere_links": [
+        "https://www.zva.gov.lv/sites/default/files/inline-files/DUK%20ePIL.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-multi-country-packs-01",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Common Baltic packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Common EE/LV/LT labelling is agreed in one procedure with one reference agency, by e-mail application with attachments. LV contact: baltic_labelling@zva.gov.lv.",
+      "details": "See _baltic-packages.md.",
+      "textvorgabe": null,
+      "symbol": "pregnancy pictogram: LV-symbols-02",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "ZVA",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/industry/marketing-authorisation-holders/post-authorisation/multilingual-packaging"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-otc-01",
+      "thema": "OTC",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "Instructions for use on the outer pack.",
+      "details": "A change from OTC to Rx normally brings a sales deadline for old stock (LV-text-changes-04).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 10.14; ZVA FAQ",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-adr-reporting-01",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Side-effect reporting",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "The PL asks patients to report side effects to a doctor, dentist, doctor's assistant, nurse or pharmacist, or directly to ZVA, and says how.",
+      "details": "",
+      "textvorgabe": "\"Zāļu valsts aģentūra / Jersikas iela 15 / Rīga, LV 1003 / Tīmekļa vietne: www.zva.gov.lv\" (State Agency of Medicines, address, website)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 14^1.2; EMA QRD Appendix V",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-other-01",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Samples, donations, parallel import, homeopathics, herbals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Special texts for particular product groups, see wording.",
+      "details": "Traditional herbal products: additional statements in p. 21.",
+      "textvorgabe": "- Samples: \"Zāļu bezmaksas paraugs – nav paredzēts pārdošanai\" (free sample, not for sale) or the same meaning (p. 8) - Donations: \"Bez maksas\" (free of charge) (p. 9) - Parallel import: \"Paralēli importētas zāles\" (parallel-imported medicine), plus permit number, permit holder, repackaging batch and repackager, differences from the Latvian product (p. 7^1) - Homeopathics: \"Homeopātiskās zāles\" (homeopathic medicine) and \"Homeopātiskās zāles bez apstiprinātām terapeitiskām indikācijām\" (without approved therapeutic indications) (p. 17)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 pp. 7^1, 8, 9, 17, 21",
+        "abschnitt": null,
+        "link": "https://likumi.lv/ta/id/126348"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": true,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LV-upcoming-01",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Electronic leaflet after 31.12.2026",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "The current text of MK 57 (read on 19.12.2026) still ends the pilot on 31.12.2026. No amendment for a phase 3 was found. Do not release packs without paper PL after that date before ZVA confirms.",
+      "details": "A Baltic Q&A published by the Lithuanian agency announces phase 3 from 1.1.2027 (_baltic-packages.md). ZVA also reports the EMA draft roadmap: ePI for new MAs at authorisation, for existing products within three years after the new EU law starts to apply.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "MK 57 p. 49; ZVA news 19.6.2026",
+        "abschnitt": null,
+        "link": "https://www.zva.gov.lv/en/news-and-publications/news/ema-provides-information-implementation-electronic-product-information-european-union"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}

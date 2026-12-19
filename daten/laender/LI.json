@@ -1,0 +1,614 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/LI.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "LI-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Amt für Gesundheit and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "EWR-AMG and EWR-AMV implement EEA medicines law (Directive 2001/83/EC); the AG enforces them (Art. 45 EWR-AMG). Swiss medicines law applies in parallel under the customs treaty.",
+      "details": "AG, Äulestrasse 51, 9490 Vaduz; pharminfo@ag.llv.li (CMDh contact list, Rev. 164, Nov 2026).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 1, 2, 45 ; EWR-AMV Art. 1 ; AG \"Fachbereich Arzneimittel\" (updated 01.09.2026)",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/2011439000#page=1",
+        "https://www.llv.li/de/unternehmen/branchen-berufe-verbaende/gesundheitsberufe-und-heilmittel/arzneimittel/fachbereich-arzneimittel"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-authority-route-ch",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Swissmedic-authorised products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Products authorised by Swissmedic are automatically allowed in LI. Exception: products with new active substances are put on the \"NCE-Negativliste\" and are not authorised in LI until removed, as a rule after 12 months (earlier or, exceptionally, later is possible).",
+      "details": "The date of removal from the list is the authorisation date in LI. The list is updated continuously; version read: 10 December 2026. The bilateral arrangement was renewed with effect from 1 June 2025 (LGBl. 2025 Nr. 283). The pack is the Swiss pack.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AG \"Zugelassene Arzneimittel\" (updated 11.12.2026) ; NCE-Negativliste 10.12.2026 ; LGBl. 2025 Nr. 283",
+        "abschnitt": null,
+        "link": "https://www.llv.li/de/unternehmen/branchen-berufe-verbaende/gesundheitsberufe-und-heilmittel/arzneimittel/zugelassene-arzneimittel"
+      },
+      "weitere_links": [
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-gesundheit/negativliste-20261210.pdf",
+        "https://www.gesetze.li/konso/pdf/2025283000"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-authority-route-at",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "MRP/DCP through Austria",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "LI takes part in MRP/DCP only through Austria. Austrian MRP/DCP authorisations are automatically valid in LI if the applicant asked for it. LI applies the Austrian decisions on SmPC, labelling, package leaflet, legal status and pharmacovigilance (Art. 4(1) AT–LI agreement).",
+      "details": "Application to BASG with both AT and LI ticked in the application form, or later by repeat-use procedure; LI alone is not possible. The AG must be informed by letter beforehand. The Austrian MA number and the Austrian versions of SmPC, PL and labelling apply: „Es gelten die österreichische Zulassungsnummer wie auch die jeweilige österreichische Fassung der Texte für Fachinformation, Patienteninformation, Etikettierung und Kennzeichnung.\" Withdrawal in AT also ends the LI authorisation; LI alone can be withdrawn. LI-recognised products are found in the Austrian register (aspregister.basg.gv.at).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "AT–LI agreement Art. 1–4 ; EWR-AMG Art. 11b ; AG \"Mitteilung zum Abkommen\" ; BASG \"MRP/DCP authorisation\", section \"Liechtenstein as CMS\"",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2010339000#page=3"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/1998045000#page=9",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-gesundheit/il-mitteilung_pharma_20210629.pdf",
+        "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/mrp/dcp-authorisation"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-authority-route-cp",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Centralised procedure",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "LI adopts EU central authorisations for its market; EEA-EFTA states take the corresponding decision within 30 days of the Commission decision.",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AG \"Zugelassene Arzneimittel\" (updated 11.12.2026) – URL above ; EEA Joint Committee Decision No 371/2021, LGBl. 2026 Nr. 76, Art. 1",
+        "abschnitt": null,
+        "link": "https://gesetze.li/chrono/pdf/2026076000"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "German",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and package leaflet of EEA-route products must be in German.",
+      "details": "Centrally authorised products distributed in parallel may only be placed on the market with German labelling and PL (Art. 3(2) EWR-AMV). The ordinance does not mention multilingual packs or language exemptions. Swiss-route packs follow Swiss language rules (see CH.md).",
+      "textvorgabe": "Art. 9 EWR-AMV: \"1) Die Kennzeichnung der Arzneimittel hat in deutscher Sprache zu erfolgen. 2) Die Packungsbeilage muss in deutscher Sprache abgefasst sein.\" (Labelling and package leaflet must be in German.)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EWR-AMV Art. 9 ; Art. 3(2)",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2011439000#page=7"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/2011439000#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-bluebox",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "No Liechtenstein-specific particulars found",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No national item for price, reimbursement, legal status, article number, local representative or others was found in EWR-AMG/EWR-AMV or the AG pages. For MRP/DCP packs the Austrian texts, number and Austrian decisions apply (see AT.md).",
+      "details": "Covers LI-bluebox-price, -reimbursement, -legalstatus, -id-number, -localrep, -other. CMDh/258/2012 Rev. 28 (October 2026, p. 41) says \"No specific requirements\" for labelling and PL. The Commission packaging guideline for CPs (Rev. 14.8, Sept 2023) has no Liechtenstein entry. The legal status is taken over from Austria (Art. 4(1) AT–LI agreement) or, for parallel imports, set by the AG in the decision (Art. 4(4) EWR-AMV).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 23 ; EWR-AMV Art. 4, 9 ; CMDh/258/2012 Rev. 28, October 2026, p. 41 (quellen/www.hma.eu/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf)",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000#page=18"
+      },
+      "weitere_links": [
+        "https://health.ec.europa.eu/system/files/2023-09/2018_packaging_guidelines_en_1.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-symbols",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Symbols",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No LI-specific symbol found. Products under additional monitoring carry the black triangle (EWR products). Austrian or Swiss symbols follow the route (AT.md, CH.md).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": "black inverted triangle (EU rules)",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AG \"Arzneimittelüberwachung\" (updated 21.01.2026)",
+        "abschnitt": null,
+        "link": "https://www.llv.li/de/unternehmen/branchen-berufe-verbaende/gesundheitsberufe-und-heilmittel/arzneimittel/arzneimittelueberwachung"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Safety features on Rx packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "The outer pack (or immediate pack if there is none) of prescription medicines must carry the particulars of Directive 2001/83/EC, in particular the safety features.",
+      "details": "The CMDh overview of national guidance on the Falsified Medicines Directive (Rev. 7, Sept 2026) says for Liechtenstein only \"Information in preparation\". Not found: which verification system serves LI and how Swiss packs are treated.",
+      "textvorgabe": null,
+      "symbol": "2D Data Matrix + anti-tampering device (EU rules)",
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 23(1) ; CMDh/363/2017 Rev. 7 (file in quellen/www.hma.eu)",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000#page=18"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-braille",
+      "thema": "Braille",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No own rule; details of labelling and PL follow Directive 2001/83/EC (Art. 23(2) EWR-AMG), so Art. 56a applies to EEA-route packs.",
+      "details": "Swiss-route packs: see CH.md.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 23(2)",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000#page=18"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "packungsbeilage",
+        "prozess"
+      ],
+      "angabe": "Mock-ups and samples",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "One or more samples or models of outer and immediate packaging and a draft PL must be submitted to the AG with the application for authorisation (Art. 3(3) EWR-AMV, in the chapter on parallel import).",
+      "details": "Original: \"Ein oder mehrere Muster oder Modelle der äusseren Umhüllung und der Primärverpackung sowie ein Entwurf der Packungsbeilage sind dem Amt für Gesundheit bei der Beantragung der Genehmigung für das Inverkehrbringen vorzulegen.\" For MRP/DCP products the procedure runs entirely through BASG – see AT-mockups; no separate LI mock-up step was found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "EWR-AMV Art. 3(3) ; BASG page as above",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2011439000#page=4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-text-changes",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Changes to SmPC, PL, labelling and artwork",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP products: every change goes to BASG with a joint application form on which AT and LI are both ticked; Reg. (EC) 1234/2008 applies (Art. 11b(2) EWR-AMG). CP: EMA procedure. Swiss route: Swissmedic procedure.",
+      "details": "- IA/IB/II/61(3)/artwork: no separate LI route; use the Austrian route and timelines (AT-text-changes). The notice for industry states that the whole life-cycle management runs through Austria. - Translation: no separate LI text; the Austrian German text applies. - Mock-ups: no LI step found; see AT-mockups. - Fees: BASG charges one additional one-off amount for LI, which also covers later variations; no separate LI fee. - Parallel import: the holder must follow changes needed to keep conformity within six months of approval and notify the AG (Art. 6 EWR-AMV). - Implementation / sell-off: no LI-specific period found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "BASG \"MRP/DCP authorisation\", \"Liechtenstein as CMS\" ; EWR-AMG Art. 11b(2), 12(4) ; EWR-AMV Art. 6 ; AG notice",
+        "abschnitt": null,
+        "link": "https://basg.gv.at/en/companies/marketing-authorisation-life-cycle/marketing-authorisation-procedure/mrp/dcp-authorisation"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/1998045000#page=9",
+        "https://www.gesetze.li/konso/pdf/2011439000#page=6",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-gesundheit/il-mitteilung_pharma_20210629.pdf"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Package leaflet",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and PL must contain complete and understandable information; details per Directive 2001/83/EC; German language.",
+      "details": "SmPC and PL of MRP/DCP products are not published separately in LI; the official list refers to the Austrian publication (Art. 3 AT–LI agreement). No LI rule on an electronic leaflet found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 23 ; EWR-AMV Art. 9(2) ; AT–LI agreement Art. 3",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000#page=18"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/2010339000#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "AT and CH packs side by side",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Swiss packs and Austrian packs may be on the LI market at the same time. An Austrian MRP/DCP pack with the Austrian number and texts is the LI pack; no LI number is added.",
+      "details": "Only Austrian products with a valid authorisation for LI may be imported.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AG notice (as above) ; AG \"Vertriebskanäle\" (updated 29.04.2026)",
+        "abschnitt": null,
+        "link": "https://www.llv.li/de/unternehmen/branchen-berufe-verbaende/gesundheitsberufe-und-heilmittel/arzneimittel/vertriebskanaele"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-otc",
+      "thema": "OTC",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "OTC products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No OTC-specific labelling rule found. Pharmacies may obtain non-authorised products from another EEA state for individual customers (max. three trade packs for personal need).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 15",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "Reporting of side effects",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Suspected reactions in LI to products authorised through Austria are reported to the AG, on the Austrian or the Swiss form; the AG forwards them to BASG within seven days. Products under the customs treaty: to the Swiss regional pharmacovigilance centre.",
+      "details": "MAHs report electronically to EudraVigilance.",
+      "textvorgabe": "– (no Liechtenstein entry in QRD Appendix V; since the Austrian texts apply, the Austrian entry is in the PL)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "AT–LI agreement Art. 5 ; AG \"Arzneimittelüberwachung\" – URL above ; EWR-AMV Art. 11, 15 ; EMA QRD Appendix V",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2010339000#page=4"
+      },
+      "weitere_links": [
+        "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-other-parallel-import",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "AG authorisation needed. The texts of outer pack, immediate pack, PL and SmPC must not differ from those of the product authorised in LI, apart from company-specific particulars and changes needed to avoid nonsense.",
+      "details": "The application must describe the relabelling or repackaging and name the company doing it. Centrally authorised products: notification to EMA and AG.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMV Art. 3(1) k–m, 3(2) ; EWR-AMG Art. 11c",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/2011439000#page=3"
+      },
+      "weitere_links": [
+        "https://www.gesetze.li/konso/pdf/1998045000#page=9"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-other-no-re-export",
+      "thema": "Other",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "No transfer to Switzerland",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Whoever supplies products that do not meet Swiss rules must tell the recipient that they may not be taken to Switzerland (Art. 43 EWR-AMG). Either staff can give the information on request or the packs are marked.",
+      "details": "It concerns the trade, not the approved artwork. Importers must notify imports to the AG within 30 days (Art. 16 EWR-AMV).",
+      "textvorgabe": "example given by the AG for a label: „Diese Ware darf nicht in die Schweiz verbracht werden!\" (These goods must not be taken to Switzerland.)",
+      "symbol": null,
+      "herkunft": "legislation",
+      "quelle": {
+        "dokument": "EWR-AMG Art. 43 ; AG Merkblatt \"Import von Arzneimitteln aus Österreich nach Liechtenstein\", status 19.09.2017, p. 3",
+        "abschnitt": null,
+        "link": "https://www.gesetze.li/konso/pdf/1998045000#page=40"
+      },
+      "weitere_links": [
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-gesundheit/il-pdf-llv-ag-merkblatt_import_gh__121212.pdf#page=3"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "LI-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Announced changes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No announced LI change to labelling rules was found. New EU pharmaceutical legislation needs incorporation into the EEA Agreement first (see IS-upcoming).",
+      "details": "",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    }
+  ]
+}

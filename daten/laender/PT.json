@@ -1,0 +1,1053 @@
+{
+  "format": "labeling-info-land",
+  "format_version": 1,
+  "land": {
+    "code": "PT",
+    "name": "Portugal",
+    "region": "EU/EWR",
+    "gruppen": []
+  },
+  "datenstand": {
+    "kennung": "2026-12-19a",
+    "zuletzt_aktualisiert": "2026-12-19",
+    "basis": "Knowledge base wissen/laender/PT.md (research 2026-12-19)"
+  },
+  "angaben": [
+    {
+      "id": "PT-authority",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Competent authority and legal basis",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP",
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Competent authority is INFARMED – Autoridade Nacional do Medicamento e Produtos de Saúde, I.P. Labelling and leaflet: DL 176/2006 Chapter V, Art. 104–110. INFARMED may issue special labelling rules (Art. 109).",
+      "details": "Sanction (Art. 108): INFARMED sets a time limit of not more than 45 days to correct non-compliant labelling; after that the MA is suspended and the product withdrawn.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 104–110, pp. 64–70 ; PGDL copy",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=64"
+      },
+      "weitere_links": [
+        "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1884A0105&nid=1884&tabela=leis&pagina=1&ficha=1"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-authority-design",
+      "thema": "Authority and legal basis",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Design rule: strengths and forms must be easy to tell apart",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Texts, formatting, drawings and colours must not make it hard to identify the product or to distinguish strengths and forms. If several strengths or forms exist, the outer pack must show the strength in a different colour or different characters from the other strengths.",
+      "details": "Relevant for family designs. INFARMED's MA checklist asks for separate designs per strength and/or form.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 10, p. 16 ; Art. 105(5), p. 65 ; CMDh/258/2012 Rev. 28, October 2026, p. 51 ; Checklist M-AIM-002/002, p. 11",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=16"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=51",
+        "https://www.infarmed.pt/documents/15786/17838/Lista_verific_pedido_AIM_PN.pdf/fe628d7e-9a47-4510-bc32-c43a7dacfce8#page=11"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-languages",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Portuguese",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling and leaflet in Portuguese, indelible, easily legible and clear. Other languages may be added.",
+      "details": "Orphan products: labelling may be in one EU language only, on justified request (Art. 107(3)).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 107, p. 69",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=69"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-languages-exemption",
+      "thema": "Languages",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Foreign-language batches in case of shortage",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "INFARMED may waive particulars and the Portuguese language for products given by healthcare professionals or with serious availability problems. In a supply gap without therapeutic alternative the MAH (or a manufacturer/wholesaler representing the MAH) may apply for single batches labelled in another language.",
+      "details": "Application: reason for the gap, evidence that no alternative exists, batch numbers and quantities, certificates of analysis, declaration that the batches match the Portuguese MA except for labelling, MA certificate of the country of origin, declaration that the approved Portuguese leaflet goes with the batch, customers. The authorisation ends when the units are used up. In two 2026 cases with Spanish packs the Portuguese registration number was kept.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 104(2), p. 64 ; Deliberação 76/CD/2015, Annex Art. 18–20, p. 11 ; Circular 077/CD/100.20.200, 28.07.2026",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=64"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/1219386/Del_076_CD_2015_3.pdf/0f9a4641-ce1e-40be-a78d-b9697008771a#page=11",
+        "https://www.infarmed.pt/documents/15786/12277909/Flutiform+-+Circular+Informativa/241f98ac-4f9b-5380-0732-1764e2b8ffde"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-legalstatus",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Classification for supply",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Legal status is required on the labelling of prescription and non-prescription products.",
+      "details": "Classes are defined in Art. 113.",
+      "textvorgabe": "- \"Medicamento não sujeito a receita médica\" (not subject to medical prescription) - \"Medicamento sujeito a receita médica\" (subject to medical prescription) - \"Medicamento de receita médica restrita, de utilização reservada a certos meios especializados\" (restricted prescription, reserved for certain specialised settings) - \"Medicamento de receita médica renovável\" (renewable prescription) - \"Medicamento de receita médica especial\" (special prescription; narcotics and psychotropics) - Pharmacy-only OTC: \"Medicamento não sujeito a receita médica de dispensa exclusiva em farmácia\" (supply in pharmacies only) – in the Statute, not in the CMDh blue box",
+      "symbol": "see PT-symbols-narcotics",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 50 ; INFARMED copy, Art. 105(1)(g), (v), pp. 64–65, Art. 113, p. 71",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=71"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-price",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Price no longer on the pack",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Since 02.01.2024 the retail price (PVP) is not required on any pack. Art. 105(1)(o) was repealed by DL 128/2023.",
+      "details": "Conflict: the CMDh blue box (October 2026) still asks for this sentence \"for regulatory actions regarding price\"; INFARMED's circular of 2024 says new MAs contain no price statement in the labelling. Follow the circular, or ask INFARMED. Existing products: no separate Art. 31(4) application; remove the price with the next change that affects the labelling. Packs with and without price may be on the market side by side for a transition period.",
+      "textvorgabe": "\"PVP, se aplicável e de acordo com os critérios e legislação em vigor\" (retail price, if applicable and under the criteria and law in force) – only in the submitted labelling texts, according to the CMDh blue box",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Circular Informativa 003/CD/100.20.200, 05.01.2024 ; INFARMED copy, Art. 105(1)(o), p. 65 ; CMDh/258/2012 Rev. 28, October 2026, p. 50",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/9677612/Retirada+do+PVP+nas+embalagens+dos+Medicamentos%C2%A0/2630fbb7-eea1-d657-c12f-9880a1a258e8"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-reimbursement",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Reimbursement",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No mandatory reimbursement statement in Art. 105; the CMDh blue box refers to the latest national law. Reimbursed products may carry further elements if justified or laid down in special rules (Art. 105(9)).",
+      "details": "Pack sizes of reimbursed products are subject to limits set by ministerial order (Art. 105(8)). The phrase \"PVP consultável em: tel. 800222444 ou em www.infarmed.pt\" (Circular 225/CD of 23.12.2010) belongs to the price rules of 2010 and is not in the current Art. 105.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(8)–(9), pp. 65–66 ; CMDh/258/2012 Rev. 28, October 2026, p. 50",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=65"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-id-number",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Registration number, digital code and bar code",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A digital code, a bar code and the MA number must appear on the label.",
+      "details": "INFARMED assigns registration numbers per presentation; they can be requested together with the launch notification. In INFARMED circulars of 2026 the number has seven digits (example: 5488242).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 50 ; INFARMED copy, Art. 105(1)(q), p. 65 ; Variation FAQ, July 2024 ; Circular 077/CD/100.20.200",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=65",
+        "https://www.infarmed.pt/documents/15786/2013278/FAQs+Alteracoes+Nacionais+PT+EME+022024_EN+July/a289454a-1ffb-c914-6ade-96d1f5ec6da4",
+        "https://www.infarmed.pt/documents/15786/12277909/Flutiform+-+Circular+Informativa/241f98ac-4f9b-5380-0732-1764e2b8ffde"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-localrep",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Local representative",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Name and address of the MAH and, where applicable, of the local representative – on the outer pack and in the leaflet (Statute).",
+      "details": "The CMDh blue box is softer: the name of the local representative may be added to the pack if it is in the leaflet.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(1)(p), p. 65, Art. 106(3)(h)(vi), p. 68 ; CMDh/258/2012 Rev. 28, October 2026, p. 51",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=65"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=51"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-other-generics",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Letters \"MG\" for generics",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Generics carry the letters \"MG\" after name, strength and form.",
+      "details": "The Statute names the outer pack only; the CMDh blue box extends it to immediate pack and leaflet. In Braille \"MG\" is not used (risk of confusion with milligram); the word \"genérico\" follows the name. Size and position are not laid down.",
+      "textvorgabe": "\"MG\" (medicamento genérico, generic medicine)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(10), p. 66 ; CMDh/258/2012 Rev. 28, October 2026, p. 51 ; Deliberação 169/CD/2009, criterion l), p. 9",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=66"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=51",
+        "https://www.infarmed.pt/documents/15786/17838/0169_DMD_Braille.PDF/0ab72914-1aff-457e-a233-ce6ccc7bde7f#page=9"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-other-particulars",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National wording and dosage space",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Child warning in fixed wording; blank space for the pharmacist to write the dosage; \"Uso externo\" in a red area; all excipients for injectables, topical products and eye drops.",
+      "details": "Compare the child warning with the current Portuguese QRD template. Blisters: name, MAH name, expiry date, batch. Ampoules and small units: name and route, batch, expiry, content.",
+      "textvorgabe": "- \"Manter fora do alcance e da vista das crianças\" (keep out of the reach and sight of children) - \"Uso externo\" (external use), where applicable - Samples: \"Amostra gratuita\" (free sample), \"Proibida a venda ao público\" (sale to the public forbidden)",
+      "symbol": "red background behind \"Uso externo\"",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(1)(e), (f), (j), (s), (3), (4), pp. 64–65 ; CMDh/258/2012 Rev. 28, October 2026, p. 50–51",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=64"
+      },
+      "weitere_links": [
+        "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-other-types",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Homeopathics, herbals, radiopharmaceuticals",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Special wording by product type.",
+      "details": "Radiopharmaceuticals, immediate pack: MA number, designation or chemical symbol of the radionuclide, batch and expiry, name and address of the manufacturer, activity per dose.",
+      "textvorgabe": "\"Medicamento Homeopático\" (homeopathic medicine) on blue background ; \"Medicamento tradicional à base de plantas\" (traditional herbal medicine)",
+      "symbol": "radiopharmaceuticals: international radioactivity symbol",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 51",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=51"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-bluebox-other-cp",
+      "thema": "Blue box / national particulars",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Blue box for centrally authorised products",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "CP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "A current Portuguese blue box list for CP products was not found on infarmed.pt. The CMDh blue box document covers NP/MRP/DCP only.",
+      "details": "A circular of 2010 shows that INFARMED checked blue box drafts for CP products at that time (https://www.infarmed.pt/documents/15786/1151579/8670818.PDF/34d79215-2f79-4a71-9194-33c0a8d972a4?version=1.0, pp. 2–3).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "PT-symbols-narcotics",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "primaerpackmittel"
+      ],
+      "angabe": "Double red line",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Products on special prescription with narcotic or psychotropic substances of tables I and II of Decreto-Lei 15/93 carry a double red line on the immediate packaging.",
+      "details": "Note the difference to Bulgaria, where the double line is on the outer pack.",
+      "textvorgabe": "\"Medicamento de receita médica especial\" (special prescription)",
+      "symbol": "double red line; width, shade and direction not given",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "CMDh/258/2012 Rev. 28, October 2026, p. 51",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=51"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-symbols-driving",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Pictogram for driving and using machines",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "An \"adequate pictogram\" warning of effects on the ability to drive or use machines is mandatory on the outer pack whenever applicable (Statute). It must also accompany the driving text in the leaflet.",
+      "details": "The CMDh blue box does not mention this pictogram, but INFARMED's MA checklist does. Propose a design in the mock-up and ask INFARMED.",
+      "textvorgabe": null,
+      "symbol": "\"Pictograma adequado\"; the law gives no design, colour, size or position. INFARMED may define the pictogram (Art. 109(1)(g)); no such definition was found.",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(1)(i), p. 64, Art. 106(4)(b), p. 68, Art. 109(1)(g), p. 70 ; Checklist, p. 10",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=64"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/17838/Lista_verific_pedido_AIM_PN.pdf/fe628d7e-9a47-4510-bc32-c43a7dacfce8#page=10"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-symbols-other",
+      "thema": "Symbols and pictograms",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Other symbols, disposal, QR codes",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Symbols that explain SmPC-compatible, useful information are allowed, not promotional ones. Special precautions for disposal must refer to the collection system. QR codes follow the EMA guidance (CP) and the CMDh position paper (MRP/DCP/NP).",
+      "details": "QR code: request in the MA application or later by Art. 61(3) notification. No logo of a take-back system is named in Art. 105 or the CMDh blue box.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(1)(n), (2), p. 65 ; INFARMED page \"Autorização de introdução no mercado\", section on QR codes",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/web/infarmed/entidades/medicamentos-uso-humano/autorizacao-de-introducao-no-mercado"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-safety-features",
+      "thema": "Safety features",
+      "bereich": [
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Safety features, national number in the unique identifier",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Rx products carry safety features unless exempted by the Commission list. The unique identifier must contain five elements: product code, serial number (max. 20 characters), batch, expiry date and the national registration number, coded in a DataMatrix.",
+      "details": "OTC must not carry safety features, except if on the Commission list or if reimbursed (Art. 105-A(2)). Deviations in the DataMatrix: INFARMED may exceptionally authorise batches; it looks at market supply. Introduction of the identifier was handled by Art. 31(4) notification in SMUH-ALTER (QRD sections 17 and 18).",
+      "textvorgabe": null,
+      "symbol": "DataMatrix per Reg. (EU) 2016/161",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105-A(1), (2), (7), p. 66 ; INFARMED page for MA holders ; Circular 003/CD/100.20.200, 03.01.2019",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=66"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/web/infarmed/entidades/medicamentos-uso-humano/inspecao-medicamentos/titulares-de-aim",
+        "https://www.infarmed.pt/documents/15786/2897018/Circular+Informativa++003_CD_100.20.200+de+03012019/02641fb7-4eb2-4b0d-98e6-6f9346b13f7b"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-braille",
+      "thema": "Braille",
+      "bereich": [
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Braille",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Outer pack: product name (or INN plus brand or holder) followed by the strength. Strength may be left out if only one strength is authorised.",
+      "details": "No capital letters, no abbreviations, uncontracted Portuguese Braille, Marburg Medium. Front panel or a blank area advised; not over the bar code. Space between figure and unit recommended. Multilingual packs: name in Braille for all languages. Form, INN, MAH, expiry and warnings optional. Not needed: products given only by healthcare professionals, products for exclusive hospital use, hospital medical gases. Module 1: text in 1.3.1, dots in the mock-up 1.3.2, text or justification in 1.3.6. Annexes list special characters. CP: Commission readability guideline applies.",
+      "textvorgabe": "generics: \"genérico\" after the name; parallel import: \"IP\" ; QRD section 16 for exempted products: \"A justificação para não incluir a informação em Braille foi aceite\" (justification for not including Braille accepted)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(7), p. 65 ; Deliberação 169/CD/2009, 09.12.2009, pp. 6, 8–11 ; FAQ Braille",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/17838/0169_DMD_Braille.PDF/0ab72914-1aff-457e-a233-ce6ccc7bde7f#page=8"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/web/infarmed/entidades/medicamentos-uso-humano/autorizacao-de-introducao-no-mercado/norma_orientadora_braille/faq_braille"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-mockups",
+      "thema": "Mock-ups and artwork",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Flat colour mock-ups",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "National MA application: flat labelling design in colour in Module 1.3.2, with different designs per strength and/or form; samples in 1.3.3 if appropriate. Art. 31(4) applications must contain the proposed drafts (\"projetos\").",
+      "details": "MAH transfer: Module 1.3.1–1.3.3 with the new holder, plus a signed declaration that nothing else was changed in SmPC, leaflet and cartons. Whether INFARMED as CMS asks for coloured mock-ups in MRP/DCP was not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Checklist M-AIM-002/002, p. 11 ; INFARMED page on variations and transfers",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/17838/Lista_verific_pedido_AIM_PN.pdf/fe628d7e-9a47-4510-bc32-c43a7dacfce8#page=11"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/web/infarmed/entidades/medicamentos-uso-humano/autorizacao-de-introducao-no-mercado/alteracoes_transferencia_titular_aim"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-text-changes-notification",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "Labelling/leaflet change without SmPC change (Art. 61(3))",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Application under Art. 31(4) DL 176/2006 (called \"notificação\") with the drafts. Decision within 90 days; after that tacitly approved.",
+      "details": "Since 01.02.2017 only through the portal SMUH-ALTER, for all procedure types. INFARMED checks the electronic form and the revised labelling and/or leaflet. Own number sequence, separate from variations. Fee: shown in the portal. A special rule for pure artwork changes (same text, new design) was not found.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "PGDL copy, Art. 31 ; INFARMED copy, p. 29 ; Circular 188/CD/100.20.200, 30.12.2016 ; Instructions to applicants, section 2.4",
+        "abschnitt": null,
+        "link": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1884A0031&nid=1884&tabela=leis&pagina=1&ficha=1"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=29",
+        "https://www.infarmed.pt/documents/15786/1147844/CI_188_CD_100.20.200.pdf/b18f9cee-818a-41c5-acf4-7e39373ea033",
+        "https://www.infarmed.pt/documents/15786/8645206/Instru%C3%A7%C3%B5es+aos+requerentes+de+pedidos+de+altera%C3%A7%C3%A3o%2C+renova%C3%A7%C3%A3o+e+transfer%C3%AAncia+de+titular+de+AIM+%28+altera%C3%A7%C3%B5es+destacadas%29/6fb059a8-1239-e511-60ea-ac8c64a8c0e6"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-text-changes-variations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung",
+        "prozess"
+      ],
+      "angabe": "IA, IB, II",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "NP",
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "All variations through SMUH-ALTER. From 15.01.2026 only the new EU categories are accepted; single IA variations outside the exceptions are refused and must go into the annual update.",
+      "details": "National IB/II submitted after 29.04.2025: only one validation question round; no answer within 10 working days = invalid; no answer to assessment questions within 30 days (IB) or 60 days (II) = refused; no extension. SmPC and leaflet texts in Portuguese go into the portal area \"RCM/FI\" as Word with tracked changes and clean PDF: at first submission for national IA/IB/II and MRP IA/IB, at the start of the national phase for MRP type II. Labelling texts are filed with the application documents; they are not published. Wrong category or missing documents lead to refusal without fee refund (Circular 124/CD/100.20.200, 25.09.2017).",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Circular 136/CD/100.20.200, 02.12.2025 ; Circular 047/CD/100.20.200, 16.04.2025 ; Circular 093/CD/100.20.200, 31.10.2024 ; Circular 124/CD/100.20.200",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10773025/Implementa%C3%A7%C3%A3o+das+novas+orienta%C3%A7%C3%B5es+para+altera%C3%A7%C3%B5es+aos+termos+da+AIM/547ed2e9-46b0-5bbd-236d-82e46e5f8848"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/10384820/Melhorias+ao+processo+de+altera%C3%A7%C3%B5es+nacionais+IB+e+II/c8a097c2-265a-5376-8605-6a4feb81b375",
+        "https://www.infarmed.pt/documents/15786/9677612/Altera%C3%A7%C3%A3o+%C3%A0+publica%C3%A7%C3%A3o+de+textos+de+RCM+e+FI+no+Infomed/709148b6-fd12-38e1-99ae-583b13dd6409",
+        "https://www.infarmed.pt/documents/15786/1878988/Circular+Informativa+n%C2%BA+124CD100.20.200+de+25092017.pdf/e061fe5b-5000-45af-8861-5c2b4af9db8b"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-text-changes-translations",
+      "thema": "Text changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "National translations; launch at least 4 months ahead",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "MRP/DCP: send the Portuguese SmPC, leaflet and labelling with a \"Declaration of compliance of national translations of the product information\". If no launch is planned, send a \"Declaration of non-commercialization of the medicinal product\" instead; then approval of the Portuguese texts must be requested 4 months before launch.",
+      "details": "INFARMED reviews translations on a risk basis. Launch request: national notification in SMUH-ALTER, with the last English texts, the Portuguese translation, the list of approved procedures and the declaration. Category C variations and renewals with PT as CMS: send consolidated national texts, declaration and list to infomed_cms.post@infarmed.pt (since 01.01.2021). A day limit for sending translations after the end of procedure was not found in these documents.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Circular 143/CD/100.20.200, 30.07.2015 ; Circular 191/CD/100.20.200, 16.12.2020 ; Variation FAQ, July 2024",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1152758/Submission+of+translations+%28Marketing+Authorisation%2C+Renewal+and+Variation+procedures%29/bca0fd7a-5f28-451e-86cd-cbd32d3ead82"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/281/3759008/Publication+of+SmPCs+and+PLs+in+Infomed+from+clinical+variations+and+renewals+with+Portugal+as+Concerned+Member+State/bdacc729-41a0-59b1-c5d3-db34c4a87c93",
+        "https://www.infarmed.pt/documents/15786/2013278/FAQs+Alteracoes+Nacionais+PT+EME+022024_EN+July/a289454a-1ffb-c914-6ade-96d1f5ec6da4"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-text-changes-implementation",
+      "thema": "Text changes",
+      "bereich": [
+        "prozess"
+      ],
+      "angabe": "Implementation date",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": [
+        "MRP",
+        "DCP"
+      ],
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "With PT as CMS, type IB and II variations may be implemented once the RMS decision is communicated; there is no need to wait for closure in SMUH-ALTER. Type IA: implemented before submission.",
+      "details": "INFARMED sends no own end-of-procedure letter as CMS.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Variation FAQ, July 2024, questions on PT as CMS",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/2013278/FAQs+Alteracoes+Nacionais+PT+EME+022024_EN+July/a289454a-1ffb-c914-6ade-96d1f5ec6da4"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-text-changes-selloff",
+      "thema": "Text changes",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Sell-off of old packs (escoamento)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "No general sell-off period for old packs after a labelling change was found.",
+      "details": "A different case is regulated: if an MA lapses because the product was not marketed for three years, stock may be sold for 90 working days after publication (Art. 77(5), https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=47). State the changeover plan in the application.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Source missing",
+        "abschnitt": null,
+        "link": null
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "zu_pruefen"
+    },
+    {
+      "id": "PT-leaflet",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Leaflet content and readability test",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Leaflet required unless all information is on the pack; one leaflet per medicine. Content and order: Art. 106(3). Readability results are part of every MA application, also for generics, hospital-only products and products given by professionals.",
+      "details": "Test language: preferably Portuguese, any official EU language accepted; results in Portuguese or English. Bridging is accepted. New test also for changes such as a new indication or a change of supply status. INFARMED asked for \"efeitos indesejáveis\" instead of \"efeitos secundários\" in leaflets and corrects texts to the current Portuguese spelling (Acordo Ortográfico). Conflict: Deliberação 232/CD/2008 Art. 6 allows a waiver request; the FAQ page says no waiver is possible.",
+      "textvorgabe": "additional monitoring: \"Medicamento sujeito a monitorização adicional\" (medicine subject to additional monitoring), with the black symbol before it",
+      "symbol": "driving pictogram where it exists on the pack, see PT-symbols-driving",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 106–107, pp. 67–69 ; FAQ Legibilidade ; Deliberação 232/CD/2008 ; Circular 051/CD/100.20.200, 01.03.2019",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=67"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/web/infarmed/perguntas-frequentes-area-transversal/legibilidade_folheto_informativo",
+        "https://www.infarmed.pt/documents/15786/1219429/Deliberacao_232_2009.pdf/ddd070ac-ddf8-4852-ad70-b67f33840208",
+        "https://www.infarmed.pt/documents/15786/2885798/Atualiza%C3%A7%C3%A3o+da+Informa%C3%A7%C3%A3o+de+Medicamentos+%C2%BF+Altera%C3%A7%C3%B5es+C.I.z.+IAIN/2adbafff-d02f-4ea6-a34e-82f0f8845223"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-leaflet-epil",
+      "thema": "Package leaflet",
+      "bereich": [
+        "packungsbeilage"
+      ],
+      "angabe": "Hospital packs without paper leaflet (eFI pilot)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "rx"
+      ],
+      "multipack": "je_land",
+      "kurz": "Medicines used in hospitals and given by healthcare professionals can be supplied without paper leaflet in the pilot. Extended until October 2027.",
+      "details": "Start 15.09.2023. Apply at any time by online form; contact eFolhetoInformativo@infarmed.pt. For each batch supplied inform INFARMED and the hospital pharmacy of name, form, strength and batch number. Batches released in the pilot may stay on the market until expiry. The electronic leaflet is on Infomed.",
+      "textvorgabe": null,
+      "symbol": "no QR code and no extra pack element needed",
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Circular 134/CD/100.20.200, 25.11.2025 ; eFI page ; eFI FAQ",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/10773025/Prolongamento+projeto+piloto+eFI/6af6a25e-9a0d-3852-56cb-a445c3cba6b5"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/web/infarmed/efi",
+        "https://www.infarmed.pt/documents/15786/2013278/Perguntas+Frequentes+%28FAQs%29+eFI/660ddb0b-bfab-1dc5-308f-6c7a99e8ad83"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-multi-country-packs",
+      "thema": "Multi-country packs",
+      "bereich": [
+        "packungsbeilage",
+        "primaerpackmittel",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Multi-country packs",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Allowed if Portuguese is one of the languages.",
+      "details": "Plan space for registration number, digital code and bar code, \"MG\", classification sentence, driving pictogram, dosage space, Braille name in all languages, and the Portuguese number in the DataMatrix.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 107(2), p. 69 ; Deliberação 169/CD/2009, criterion p), p. 9",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=69"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/17838/0169_DMD_Braille.PDF/0ab72914-1aff-457e-a233-ce6ccc7bde7f#page=9"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-otc",
+      "thema": "OTC",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Non-prescription products (MNSRM, MNSRM-EF)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": [
+        "otc"
+      ],
+      "multipack": "je_land",
+      "kurz": "The outer pack of OTC products states the indications (Statute). Pharmacy-only OTC products carry the fixed phrase of Art. 105(1)(v).",
+      "details": "The CMDh blue box says indications \"may be added\"; the Statute lists them as mandatory. Pack size must follow the supply protocol.",
+      "textvorgabe": "- Pack: \"Medicamento não sujeito a receita médica\" ; pharmacy-only: \"Medicamento não sujeito a receita médica de dispensa exclusiva em farmácia\" - Leaflet of Rx products that pharmacies may temporarily supply without prescription (MSRM-EF): \"Este medicamento poderá ser dispensado em farmácias sem receita médica, de acordo com as condições do Protocolo de dispensa exclusiva em farmácia\" (may be supplied in pharmacies without prescription under the protocol)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 105(1)(h), (v), pp. 64–65 ; CMDh/258/2012 Rev. 28, October 2026, p. 50–51 ; FAQ MNSRM-EF, pp. 1–3",
+        "abschnitt": null,
+        "link": "https://www.hma.eu/fileadmin/dateien/Human_Medicines/CMD_h_/procedural_guidance/Application_for_MA/CMDh_258_2012_Rev28_2026_10_clean_-_BlueBox_requirements.pdf#page=50"
+      },
+      "weitere_links": [
+        "https://www.infarmed.pt/documents/15786/17838/Quest%C3%B5es+Frequentes+sobre+Medicamentos+de+dispensa+exclusiva+em+farm%C3%A1cia.pdf/18997b7e-b015-47e3-bc3a-4ad0f6d1e241?version=1.0"
+      ],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-adr-reporting",
+      "thema": "ADR reporting (Appendix V)",
+      "bereich": [
+        "smpc",
+        "packungsbeilage"
+      ],
+      "angabe": "ADR reporting details",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "SmPC 4.8 and PL section 4 carry the Portuguese contact details of QRD Appendix V.",
+      "details": "Take line breaks from the Appendix.",
+      "textvorgabe": "\"Sítio da internet: http://www.infarmed.pt/web/infarmed/submissaoram (preferencialmente) ou através dos seguintes contactos: Direção de Gestão do Risco de Medicamentos, Parque da Saúde de Lisboa, Av. Brasil 53, 1749-004 Lisboa, Tel: +351 21 798 73 73, Linha do Medicamento: 800222444 (gratuita), e-mail: farmacovigilancia@infarmed.pt\"",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "QRD Appendix V, EMA/67830/2013 Version 36, 27.10.2026",
+        "abschnitt": null,
+        "link": "https://www.ema.europa.eu/en/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details_en.docx"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-other",
+      "thema": "Other",
+      "bereich": [
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Parallel import",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "Labelling also states the product name, the indication \"IP\", name and address of the parallel importer and the registration number assigned by INFARMED.",
+      "details": "\"IP\" also in Braille after the name.",
+      "textvorgabe": "\"IP\" (importação paralela, parallel import)",
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "INFARMED copy, Art. 86, p. 52",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/1068535/035-E_DL_176_2006_12ALT/d2ae048e-547e-4c5c-873e-b41004b9027f#page=52"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    },
+    {
+      "id": "PT-upcoming",
+      "thema": "Upcoming changes",
+      "bereich": [
+        "smpc",
+        "packungsbeilage",
+        "aeussere_umhuellung"
+      ],
+      "angabe": "Electronic product information (ePI)",
+      "anforderung": "siehe_text",
+      "kategorie": "nationale_vorgabe",
+      "verfahren": null,
+      "abgabestatus": null,
+      "multipack": "je_land",
+      "kurz": "INFARMED will accept voluntary ePI submissions from the second half of 2027. Portugal is in the first group of countries.",
+      "details": "EMA opened voluntary ePI submission for centrally authorised vaccines on 14.12.2026; oncology products follow in 2027. Submission via the PLM portal, together with the current documents; the paper leaflet stays.",
+      "textvorgabe": null,
+      "symbol": null,
+      "herkunft": "authority_guidance",
+      "quelle": {
+        "dokument": "Circular 119/CD/100.20.200, 15.12.2026",
+        "abschnitt": null,
+        "link": "https://www.infarmed.pt/documents/15786/12277909/Entrada+em+funcionamento+da+iniciativa+ePI+%28electronic+Product+Information%29+e+respetiva+calendariza%C3%A7%C3%A3o+de+implementa%C3%A7%C3%A3o/0b38b194-ac6b-8c6b-1f46-c01910dc08e9"
+      },
+      "weitere_links": [],
+      "link_abgeleitet": false,
+      "stand": "2026-12",
+      "zuletzt_geprueft": "2026-12-19",
+      "geaendert_am": "2026-12-19",
+      "status": "belegt"
+    }
+  ]
+}
